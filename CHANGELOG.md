@@ -4,6 +4,18 @@
 
 Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spreadsheet Rescue, and custom business dashboards, operated by Robert Thomas. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without Robert's OK). Cold email is on hold.
 
+## 2026-11-29
+
+### Added
+
+- Homepage: FAQPage structured data (JSON-LD) carrying 13 of the 14 visible `#faq` questions and answers word for word as plain text (turnaround, who can see my files, file types, revisions, missing numbers, what to remove, accuracy, contractor bills, donor lists, rent rolls, other currencies, bigger piles, already paid). Search engines can now show these answers under the result, so the questions that hold buyers back are answered before the click. The time-limited Founding Bundle upkeep question (offer ends Dec 1, 2026) is left out so the markup doesn't go stale.
+- `/rent-roll/` and `/mixed-currency/`: Service JSON-LD, same shape as `/job-cost/` and `/donor-list/` (name, service type, audience, provider with robert@agentops.studio, the $150 Starter offer). The descriptions repeat only what each page and the FAQ already say. All four vertical pages now carry it.
+- `sitemap.xml` lastmod 2026-11-29 for the homepage, `/rent-roll/`, and `/mixed-currency/`.
+
+### Unchanged
+
+- Visible copy, prices (Starter $150 is the only amount the Square link charges; Standard $350, Premium $750, retainer from $750/mo email first), the Square links (including the $10 / $25 / $50 links on `/excel-formula-fix/`), `CNAME`, Pages settings, and DNS. No address, phone, or secret was added.
+
 ## 2026-11-28
 
 ### Added

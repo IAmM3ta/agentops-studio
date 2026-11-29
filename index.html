@@ -159,6 +159,122 @@
   ]
 }
 </script>
+<!-- FAQPage structured data (added 2026-11-29): the same questions and answers as the visible
+     #faq section, as plain text, so search results can show them. Keep it in sync when an FAQ entry
+     changes (Google requires the markup to match what is on the page). The time-limited Founding Bundle
+     upkeep question (offer ends Dec 1, 2026) is left out on purpose so this block does not go stale. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "I already paid. How do I send my file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Follow the steps on the send-your-file page: email the file to robert@agentops.studio with the name on your Square receipt in the subject line. The 48-hour clock starts when the file arrives."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How fast is the turnaround?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Spreadsheet Rescue, the Starter package, comes back within 48 hours of receiving the file. That is the turnaround on the Square checkout. Standard, Premium, and a retainer are timed when we confirm the price, before you pay. A person reviews every delivery, so the clock includes that review."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Who can see my files?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your files are used to do the job you hired us for, and for nothing else. We do not sell them, and we do not reuse them for another client. The cleanup is AI-assisted, so the text of the file may be processed by that tool to do the work. Robert Thomas reviews the result before it is sent back. Working copies are deleted within 14 days of delivery, or sooner if you ask. We can sign your NDA."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What file types do you take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "CSV and Excel (.xlsx and .xls). Invoice or receipt text pasted from email or notes is fine. Scanned images and PDFs without a text layer need a quote first. We would rather quote a blurry stack than guess at a total."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if something needs a revision?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The report is there so you can check the work. If we misread a figure that was in the file, or mistagged a job or cost type, email us and we will correct that delivery. A new stack of bills is a new job. We will not fill in numbers that were never in the file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will missing numbers be filled in?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. If the file does not say it, the cell stays blank and the report tells you why. Doubtful items, like a tax note that says \"maybe 7 percent,\" or a quantity that could be the unit price or the total, are flagged for you rather than guessed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I take out before I send a file?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Please remove Social Security numbers, full card or bank numbers, passwords, and tax-return packets before sending. Job names, vendor names, dates, and amounts are what the cleanup needs."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it 100% accurate? Is this accounting advice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No cleanup is perfect, and we will not claim that. What you get is a file where every change is labeled and every doubtful item is flagged, so you know what to double-check. Results are for your review before use. They are not accounting, tax, or legal advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you sort contractor bills by job when half of them aren't tagged?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send the supplier bills, yard tickets, sub invoices, credit memos, and even texts about bills. A job is kept only where the bill writes it, and each line on a two-job invoice keeps its own job. A line with no job written is flagged for you to assign; it is never guessed from the vendor or the bill next to it. Jobs are grouped only by a matching job number or PO, and every grouping is printed. Cost by job adds up written or computed amounts only, credits subtract, and a job with an unvalued line says \"at least.\" See the job-cost sample."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you clean donor lists for nonprofits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send the donor or gift export as CSV or Excel. Possible duplicate donors and households are linked with a reason and never merged. Pledges, unclear amounts, missing names, and unclear dates are left blank and flagged. Each row says whether it is ready for a receipt, and if not, what is missing. We do not write the receipts or change your donor database. You get a clean file to check and import. See the donor sample or the full donor-list page."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you clean rent rolls for property managers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send the rent roll or tenant ledger export as CSV or Excel. Rent is checked against paid for each unit, and short or over payments are flagged. Duplicate units and tenants on two units are pointed out, never merged. Figures are only read from the column that names them, so a deposit is never booked as rent. Ended leases are not rolled to month-to-month unless your file says so. We clean the file; we do not change your property-management software. See the rent-roll sample."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Some of my bills are in euros, pounds, or Canadian dollars. Is that a problem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Each bill keeps the currency it was billed in, and the report totals open balances, billed amounts, and credits separately for each currency. Nothing is converted, and EUR is never added to USD, so you won't see a made-up grand total. \"$612.50 CAD\" stays Canadian dollars. If a bill doesn't show its currency, check that row's currency column. See the mixed-currency sample."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if my pile is bigger than the package?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tell us roughly how many files or rows. We will quote it before you pay."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

@@ -43,6 +43,36 @@
 <meta name="twitter:image" content="https://agentops.studio/assets/og.png">
 <meta name="twitter:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
 <link rel="stylesheet" href="/css/styles.css">
+<!-- Service structured data (added 2026-11-29), same shape as /job-cost/ and /donor-list/. The description
+     repeats only what this page and the FAQ already say the profile does. The offer is the $150 Starter, the
+     only amount the Square link charges; higher tiers are email-first and not listed as offers. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Mixed-currency bill cleanup (Spreadsheet Rescue)",
+  "serviceType": "Supplier bill cleanup with per-currency totals",
+  "url": "https://agentops.studio/mixed-currency/",
+  "description": "Supplier bills in USD, EUR, GBP, and CAD cleaned into one CSV and Excel file. Each bill keeps the currency it was billed in, and open balances, billed amounts, and credits are totaled separately for each currency. Nothing is converted and currencies are never added together.",
+  "provider": {
+    "@type": "Organization",
+    "name": "Agent Ops Studio",
+    "url": "https://agentops.studio/",
+    "email": "robert@agentops.studio"
+  },
+  "audience": {
+    "@type": "Audience",
+    "audienceType": "Small businesses, studios, and importers paying bills in more than one currency"
+  },
+  "offers": {
+    "@type": "Offer",
+    "name": "Spreadsheet Rescue Starter",
+    "price": "150",
+    "priceCurrency": "USD",
+    "url": "https://square.link/u/rX4tuObB"
+  }
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
