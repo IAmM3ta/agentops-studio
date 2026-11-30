@@ -4,6 +4,18 @@
 
 Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spreadsheet Rescue, and custom business dashboards, operated by Robert Thomas. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without Robert's OK). Cold email is on hold.
 
+## 2026-11-30
+
+### Added
+
+- Homepage `#teardown`: a collapsible "See a SAMPLE teardown reply (fictional rent roll, 15 rows)" under the teardown list, so a visitor sees exactly what comes back before sending rows: six findings with row numbers (possible duplicate rows shown, not merged; hedged and two-figure cells left blank; a planted instruction ignored; an impossible date), three mechanical date fixes, and the fixed price. Labeled SAMPLE, fictional, links `/rent-roll/#sample`. The text comes from the private engine's new offline teardown drafter run on the fictional rent-roll sample, so it shows only checks the drafter actually runs.
+- `css/styles.css`: styles for the example (left rule, keyboard focus outline on the summary).
+- `sitemap.xml`: homepage lastmod 2026-11-30.
+
+### Unchanged
+
+- Prices (Starter $150 is the only amount the Square link charges; Standard $350, Premium $750, retainer from $750/mo email first), the Square links (including the $10 / $25 / $50 links on `/excel-formula-fix/`), `CNAME`, Pages settings, and DNS. No address, phone, or secret was added.
+
 ## 2026-11-29
 
 ### Added

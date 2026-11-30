@@ -1144,6 +1144,13 @@ section {
 /* Free teardown section (2026-11-24) */
 .teardown-list { margin: 1rem 0 1.25rem; padding-left: 1.2rem; max-width: 60rem; }
 .teardown-list li { margin: .4rem 0; }
+/* SAMPLE teardown reply on the homepage (2026-11-30): a collapsible example under the teardown list. */
+.teardown-example { margin: 0 0 1.25rem; max-width: 60rem; }
+.teardown-example summary { cursor: pointer; font-weight: 600; padding: .5rem 0; }
+.teardown-example summary:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+.teardown-note { border-left: 4px solid #9f2d20; background: rgba(255,255,255,.6); padding: .75rem 1rem; margin-top: .5rem; }
+.teardown-note ul { padding-left: 1.2rem; margin: .4rem 0 .8rem; }
+.teardown-note li { margin: .3rem 0; }
 
 /* Before/after proof (2026-11-24) */
 .proof-figure { margin: 1.25rem 0; }
