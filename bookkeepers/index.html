@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Overflow Spreadsheet Cleanup for Bookkeepers: Vendor Lists, Bills, Client Exports | Agent Ops Studio</title>
+<meta name="description" content="For bookkeepers with a messy client file: vendor lists, pasted bills, and contact exports cleaned into import-ready CSV and Excel in 48 hours. Duplicates flagged, never merged. Nothing guessed. Free 20-row teardown. From $150.">
+<!--
+  Bookkeepers page (added 2026-12-01). Most of the cold-email list is small bookkeeping and
+  accounting firms, and the touch-2 follow-ups go out this week, so a bookkeeper who clicks
+  through needs one page written for them, not for their clients. It holds no sample data of
+  its own: every "see it" link goes to a page that already shows a fictional SAMPLE.
+  Claims rule: only what the LedgerWright engine does today.
+    - invoices core: vendor, dates, line items, totals; credits subtract; hedged tax and
+      quantity x price lines that read two ways are flagged, not computed (2026-11-20).
+    - leads core: likely duplicates get a match key and a reason, never merged.
+    - profiles: jobcost, donors, rentroll; per-currency totals (2026-11-24).
+  Do NOT add "white-label", "1099 prep", "reconciliation", or "we categorize transactions"
+  until the engine and a sample exist for it. We never log in to QuickBooks, Xero, or a
+  client system. Prices match /#pricing: Starter $150 (the only amount the Square link
+  charges), Standard $350, Premium $750, retainer from $750/mo (email first).
+-->
+<meta name="author" content="Robert Thomas">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#9f2d20">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://agentops.studio/bookkeepers/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agent Ops Studio">
+<meta property="og:url" content="https://agentops.studio/bookkeepers/">
+<meta property="og:title" content="Overflow Spreadsheet Cleanup for Bookkeepers | Agent Ops Studio">
+<meta property="og:description" content="Messy client vendor lists, bills, and exports cleaned into import-ready CSV and Excel in 48 hours. Nothing guessed. Free 20-row teardown. From $150.">
+<meta property="og:image" content="https://agentops.studio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Overflow Spreadsheet Cleanup for Bookkeepers | Agent Ops Studio">
+<meta name="twitter:description" content="Messy client vendor lists, bills, and exports cleaned into import-ready CSV and Excel in 48 hours. Nothing guessed. Free 20-row teardown. From $150.">
+<meta name="twitter:image" content="https://agentops.studio/assets/og.png">
+<meta name="twitter:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
+<link rel="stylesheet" href="/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Service",
+  "name": "Spreadsheet Rescue for bookkeepers",
+  "serviceType": "Spreadsheet and data cleanup",
+  "url": "https://agentops.studio/bookkeepers/",
+  "description": "Messy client vendor lists, pasted bills, and contact exports cleaned into import-ready CSV and Excel within 48 hours, with a report of every repair and every item that needs a person.",
+  "audience": {"@type": "BusinessAudience", "audienceType": "Bookkeepers and small accounting firms"},
+  "provider": {"@type": "Organization", "name": "Agent Ops Studio", "url": "https://agentops.studio/", "email": "robert@agentops.studio"},
+  "offers": {"@type": "Offer", "name": "Starter", "price": "150", "priceCurrency": "USD", "url": "https://square.link/u/rX4tuObB"}
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- Same header as the homepage. Nav targets are root-absolute. -->
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="/">
+      <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect width="32" height="32" rx="7" fill="currentColor"/>
+        <path d="M8 11.5h16M8 16h16M8 20.5h11" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span>
+        <span class="brand-name">Agent Ops Studio</span>
+        <span class="brand-sub">Memetic Media</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="/samples/">Samples</a></li>
+        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-small header-cta" href="https://square.link/u/rX4tuObB" target="_blank" rel="noopener noreferrer">Pay / Book<span class="sr-only">, opens the Square payment page for the $150 Starter in a new tab</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <header class="hero">
+    <div class="wrap">
+      <p class="kicker">LedgerWright · Spreadsheet Rescue · For bookkeepers</p>
+      <h1>The messy client file, cleaned before you start the books.</h1>
+      <p class="lede">A new or catch-up client hands you a vendor list with the same supplier spelled four ways, a pile of bills pasted from email, or a contact export full of duplicates. Send that file here first. Within 48 hours you get back a clean CSV and Excel file and a short report of every repair and every item that still needs a person. Nothing is guessed. You review it and import it yourself. Robert Thomas reviews every file before it comes back.</p>
+      <div class="hero-actions">
+        <a class="btn" href="mailto:robert@agentops.studio?subject=Bookkeeper%20overflow%20file">Email a client file</a>
+        <a class="btn btn-ghost" href="/#teardown">Free 20-row teardown first</a>
+      </div>
+      <p class="fine">All examples linked from this page use fictional data.</p>
+    </div>
+  </header>
+
+  <section id="files">
+    <div class="wrap">
+      <p class="kicker">What bookkeepers send</p>
+      <h2>Client files that slow down setup and catch-up work</h2>
+      <div class="service-grid">
+        <article class="service-card">
+          <h3>Vendor bills and invoice scraps</h3>
+          <p>Bills pasted from email, PDFs turned into text, partial exports. One row per line with vendor, dates, and totals. Credits subtract. A line like &ldquo;Toner (x4), 59.99&rdquo; that could be the unit price or the total is flagged, not computed.</p>
+          <p class="fine">The job-cost and mixed-currency samples below are built from bills like these.</p>
+        </article>
+        <article class="service-card">
+          <h3>Vendor and contact lists with duplicates</h3>
+          <p>The same vendor or client on several rows with small spelling or email differences. Likely duplicates are shown side by side with the reason, never merged, so you decide which record survives.</p>
+          <p class="fine">The donor-list and rent-roll samples below show how duplicates are flagged.</p>
+        </article>
+        <article class="service-card">
+          <h3>Contractor clients' supplier bills</h3>
+          <p>Bills sorted by job only where the bill writes the job. Lines with no job are flagged for you or the client to assign.</p>
+          <p><a href="/job-cost/#sample">See the job-cost sample</a></p>
+        </article>
+        <article class="service-card">
+          <h3>Clients who pay in more than one currency</h3>
+          <p>Billed, open, and credit totals kept separately for each currency. Nothing is converted, and EUR is never added to USD.</p>
+          <p><a href="/mixed-currency/#sample">See the mixed-currency sample</a></p>
+        </article>
+        <article class="service-card">
+          <h3>Nonprofit clients' donor lists</h3>
+          <p>Before year-end receipts: duplicates and households linked with a reason, never merged; pledges and unclear amounts left blank; each row says whether it is ready for a receipt.</p>
+          <p><a href="/donor-list/#sample">See the donor-list sample</a></p>
+        </article>
+        <article class="service-card">
+          <h3>Property-management clients' rent rolls</h3>
+          <p>Rent checked against paid for every unit, duplicate units and tenants pointed out, and an ended lease never rolled to month-to-month.</p>
+          <p><a href="/rent-roll/#sample">See the rent-roll sample</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="workflow">
+    <div class="wrap">
+      <p class="kicker">How it fits your work</p>
+      <h2>You keep the client. We hand back a file you can check.</h2>
+      <div class="service-grid">
+        <div class="service-card">
+          <h3>What you send</h3>
+          <ul class="mark-list">
+            <li>The client's file as it is: a spreadsheet export, pasted bills, or a list.</li>
+            <li>A line on where it is going, for example a QuickBooks or Xero import, or job costing.</li>
+            <li>Remove Social Security numbers, full card or bank numbers, and passwords first.</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>What you get back</h3>
+          <ul class="mark-list">
+            <li>A clean CSV and an Excel file, with a review column that marks the rows a person needs to check.</li>
+            <li>A short report: every repair, every computed figure, and every blank left on purpose.</li>
+            <li>Back within 48 hours of receiving the whole file.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footnote">We don't log in to or change QuickBooks, Xero, or any client system; you import the file after you review it. We don't categorize transactions or reconcile accounts. Not accounting, tax, or legal advice.</p>
+    </div>
+  </section>
+
+  <section id="bookkeepers-pricing">
+    <div class="wrap">
+      <p class="kicker">Pricing</p>
+      <h2>Fixed prices, quoted before any work starts</h2>
+      <ul class="mark-list">
+        <li><strong>Free teardown:</strong> email up to 20 rows (dummy data is fine). Within one business day you get the problems found, a few fixed rows, and a fixed price. <a href="/#teardown">How the teardown works</a>.</li>
+        <li><strong>Starter, $150:</strong> one messy client file or pile. <a href="https://square.link/u/rX4tuObB" target="_blank" rel="noopener noreferrer">Pay / Book on Square<span class="sr-only">, opens in a new tab</span></a>.</li>
+        <li><strong>Standard, $350:</strong> several files or a month of bills brought into one. Email first; we confirm the amount before you pay.</li>
+        <li><strong>Premium, $750:</strong> a larger or messier backlog and a closer pass. Email first.</li>
+        <li><strong>Monthly retainer, from $750/mo:</strong> the same cleanup on a schedule, for a firm that gets these files every month. Ask for a quote.</li>
+      </ul>
+      <p class="footnote">The Square link only charges the $150 Starter. For Standard, Premium, or a retainer, email <a href="mailto:robert@agentops.studio?subject=Bookkeeper%20quote">robert@agentops.studio</a> first.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="kicker">Contact</p>
+        <h2>Have a client file on your desk right now?</h2>
+        <p class="lede">Email what it is and roughly how many rows or bills. You will get the package that fits, or send 20 rows first for the free teardown.</p>
+        <ul class="identity">
+          <li><strong>Robert Thomas</strong></li>
+          <li>Memetic Media · Agent Ops Studio</li>
+        </ul>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-light" href="mailto:robert@agentops.studio?subject=Bookkeeper%20overflow%20file">Email robert@agentops.studio</a>
+        <p>Already paid? Use <a href="/start/">the send-your-file page</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="copyright">© 2026 Memetic Media · Agent Ops Studio</p>
+    <p class="legal">LedgerWright / Spreadsheet Rescue is a data-desk service of Memetic Media, run by Robert Thomas. Examples on this page are fictional. Delivered files are for your review before use. Not accounting, tax, or legal advice.</p>
+    <p class="legal"><a href="mailto:robert@agentops.studio">robert@agentops.studio</a></p>
+    <ul class="footer-links">
+      <li><a href="/#how">How it works</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/#sample">Job-cost sample</a></li>
+      <li><a href="/job-cost/">Job-cost bills</a></li>
+      <li><a href="/donor-list/">Donor lists</a></li>
+      <li><a href="/rent-roll/">Rent rolls</a></li>
+      <li><a href="/mixed-currency/">Mixed-currency bills</a></li>
+      <li><a href="/excel-formula-fix/">Excel formula fix</a></li>
+      <li><a href="/samples/">All samples</a></li>
+      <li><a href="/bookkeepers/" aria-current="page">For bookkeepers</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

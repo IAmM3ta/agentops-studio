@@ -4,6 +4,17 @@
 
 Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spreadsheet Rescue, and custom business dashboards, operated by Robert Thomas. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without Robert's OK). Cold email is on hold.
 
+## 2026-12-01
+
+### Added
+
+- `/bookkeepers/`: a page written for bookkeepers and small accounting firms (most of the cold-email list, whose follow-ups go out this week). What they send (vendor bills and invoice scraps, vendor and contact lists with duplicates, contractor, multi-currency, nonprofit, and property-management client files), what comes back in 48 hours, how it fits their work (they keep the client and import after review; we never log in to QuickBooks, Xero, or a client system; no categorizing or reconciling), the free 20-row teardown, and the same prices. Each file type links the fictional SAMPLE page that already shows it. Service JSON-LD with a BusinessAudience. A source comment lists the engine features the copy relies on and the claims it must not make (no white-label, 1099 prep, reconciliation, or categorizing).
+- Footer link "For bookkeepers" on the homepage and `/samples/`; `sitemap.xml` entry (lastmod 2026-12-01).
+
+### Unchanged
+
+- Prices (Starter $150 is the only amount the Square link charges; Standard $350, Premium $750, retainer from $750/mo email first), the Square links, `CNAME`, Pages settings, and DNS. No address, phone, or secret was added.
+
 ## 2026-11-30
 
 ### Added

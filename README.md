@@ -163,7 +163,7 @@ The A lookup should list the four addresses above. The CNAME lookup should end a
 
 This repo follows a daily-commit practice. When you change the site, add a dated entry at the top of `CHANGELOG.md` for that day, then commit. Newest entries go first. One entry can cover several commits made on the same day.
 
-Latest (2026-11-30): the homepage `#teardown` section shows a collapsible SAMPLE teardown reply on the fictional rent roll. Keep it in sync with the private engine's `teardown/rentroll_export.email.md`; it must only show checks the drafter runs.
+Latest (2026-12-01): new `/bookkeepers/` page for bookkeepers and small accounting firms (copy limited to what the engine does today; see the comment at the top of the page). Previous (2026-11-30): the homepage `#teardown` section shows a collapsible SAMPLE teardown reply on the fictional rent roll. Keep it in sync with the private engine's `teardown/rentroll_export.email.md`; it must only show checks the drafter runs.
 
 ## What this repo is not
 
