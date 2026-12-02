@@ -4,6 +4,16 @@
 
 Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spreadsheet Rescue, and custom business dashboards, operated by Robert Thomas. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without Robert's OK). Cold email is on hold.
 
+## 2026-12-02
+
+### Changed
+
+- Founding Bundle ($295, https://square.link/u/gGVNbm1B) window extended from Dec 1 to Dec 9, 2026 (first 5 clients), so the homepage no longer shows an expired offer next to a live checkout. Visible line, Offer JSON-LD description, and the source comments updated. Decided by Monetizer during the 2026-12-02 revenue audit.
+
+### Unchanged
+
+- Prices, Square links, Gumroad links, `CNAME`, Pages settings, and DNS. No address, phone, or secret was added.
+
 ## 2026-12-01
 
 ### Added
