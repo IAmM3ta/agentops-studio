@@ -18,6 +18,10 @@ Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spre
 - Founding Bundle ($295, https://square.link/u/gGVNbm1B) window extended from Dec 1 to Dec 9, 2026 (first 5 clients), so the homepage no longer shows an expired offer next to a live checkout. Visible line, Offer JSON-LD description, and the source comments updated. Decided by Monetizer during the 2026-12-02 revenue audit.
 - Scope note above: cold email is no longer on hold.
 
+### Fixed
+
+- Removed the dead LiTHOS footer link (`https://iamm3ta.github.io/lithos-studio/` returns 404 because the lithos-studio repo is private) from the Memetic Media network list on the homepage, `/start/`, and `/dashboard-intake/`. No other links, prices, or copy changed.
+
 ### Unchanged
 
 - Prices (Starter $150 is the only amount the Square link charges; Standard $350, Premium $750, retainer from $750/mo email first), Square links (including the $10 / $25 / $50 links on `/excel-formula-fix/`), Gumroad links, `CNAME`, Pages settings, and DNS. No address, phone, or secret was added.
