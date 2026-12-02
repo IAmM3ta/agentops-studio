@@ -17,6 +17,7 @@ This repository is the website only. It is plain HTML and CSS, served free from 
 | `mixed-currency/index.html` | Mixed-currency bills page (`/mixed-currency/`, added 2026-11-25): per-currency totals with no conversion, a fictional SAMPLE before/after in USD, CAD, EUR, and GBP, pricing, contact. In the sitemap. Keep claims in sync with the engine's per-currency totals |
 | `donor-list/index.html` | Donor-list page (`/donor-list/`, added 2026-11-26): nonprofit donor and gift list cleanup before year-end receipts, a fictional SAMPLE before/after from the engine's donors profile, pricing, contact, Service JSON-LD. In the sitemap. Keep claims in sync with the engine's `donors` profile |
 | `job-cost/index.html` | Job-cost page for contractors (`/job-cost/`, added 2026-11-27): supplier bills sorted by job with jobs kept only where written, a fictional SAMPLE before/after from the engine's jobcost profile, pricing, contact, Service JSON-LD. In the sitemap. Keep claims in sync with the engine's `jobcost` profile |
+| `contact-list/index.html` | Lead and contact list page (`/contact-list/`, added 2026-12-02): emails repaired only from the same row, suspect and missing emails flagged, duplicates shown and never merged, a fictional SAMPLE before/after from the engine's leads sample, live-run footnote for that sample only, pricing, contact, Service JSON-LD. In the sitemap. Keep claims in sync with the engine's `leads` mode |
 | `samples/index.html` | Samples hub (`/samples/`, added 2026-11-28): one card per fictional SAMPLE before/after (job cost, donor list, rent roll, mixed currency) plus the Excel formula fix, each with who it's for and a link to that page's `#sample`; what you send / what you get back in 48 hours; pricing; contact; CollectionPage JSON-LD. In the sitemap. Only say "checked against a live run" on cards whose page says so |
 | `start/index.html` | Post-payment intake page (`/start/`): tells a paid Spreadsheet Rescue buyer what to send and how. `noindex`, not in the sitemap |
 | `css/styles.css` | All presentation. Mobile-first |
@@ -25,7 +26,7 @@ This repository is the website only. It is plain HTML and CSS, served free from 
 | `assets/apple-touch-icon.png` | Icon for phones saving the site to the home screen |
 | `assets/og.png` | Image used when the link is shared (1200×630) |
 | `favicon.ico` | Fallback icon requested at the site root |
-| `sitemap.xml` | Sitemap: homepage, `/dashboard-intake/`, `/rent-roll/`, `/mixed-currency/` (added 2026-11-25), `/donor-list/` (added 2026-11-26), `/job-cost/` (added 2026-11-27), `/samples/` (added 2026-11-28), and `/excel-formula-fix/` (`/start/` is noindex and left out) |
+| `sitemap.xml` | Sitemap: homepage, `/dashboard-intake/`, `/rent-roll/`, `/mixed-currency/` (added 2026-11-25), `/donor-list/` (added 2026-11-26), `/job-cost/` (added 2026-11-27), `/samples/` (added 2026-11-28), `/bookkeepers/`, `/contact-list/` (added 2026-12-02), and `/excel-formula-fix/` (`/start/` is noindex and left out) |
 | `robots.txt` | Crawler rules, points at the sitemap |
 | `CNAME` | Custom domain. The file contains exactly `agentops.studio` |
 | `.github/workflows/pages.yml` | Deploys the site to GitHub Pages on every push to `main` |
@@ -163,7 +164,7 @@ The A lookup should list the four addresses above. The CNAME lookup should end a
 
 This repo follows a daily-commit practice. When you change the site, add a dated entry at the top of `CHANGELOG.md` for that day, then commit. Newest entries go first. One entry can cover several commits made on the same day.
 
-Latest (2026-12-01): new `/bookkeepers/` page for bookkeepers and small accounting firms (copy limited to what the engine does today; see the comment at the top of the page). Previous (2026-11-30): the homepage `#teardown` section shows a collapsible SAMPLE teardown reply on the fictional rent roll. Keep it in sync with the private engine's `teardown/rentroll_export.email.md`; it must only show checks the drafter runs.
+Latest (2026-12-02): new `/contact-list/` page for lead sheets and contact lists (event venues, agencies, real estate teams, small offices), a sixth card on `/samples/`, and a footer link on every page; claims limited to the engine's `leads` mode (see the comment at the top of the page). Previous (2026-12-01): new `/bookkeepers/` page for bookkeepers and small accounting firms (copy limited to what the engine does today; see the comment at the top of the page). Previous (2026-11-30): the homepage `#teardown` section shows a collapsible SAMPLE teardown reply on the fictional rent roll. Keep it in sync with the private engine's `teardown/rentroll_export.email.md`; it must only show checks the drafter runs.
 
 ## What this repo is not
 

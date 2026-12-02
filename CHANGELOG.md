@@ -2,17 +2,25 @@
 
 ## Scope
 
-Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spreadsheet Rescue, and custom business dashboards, operated by Robert Thomas. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without Robert's OK). Cold email is on hold.
+Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spreadsheet Rescue, and custom business dashboards, operated by Robert Thomas. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without Robert's OK). Cold email goes out at 2 first touches per day, sent by Robert (drafts prepared in the private kit).
 
 ## 2026-12-02
+
+### Added
+
+- `/contact-list/`: a page for lead sheets and contact lists, written for the next cold-email targets (event venues, marketing agencies, real estate teams, small offices). Who sends these, what the cleanup repairs (only from the same row, labeled "repaired") and what it flags instead of guessing (suspect or missing emails, duplicates shown with a shared match key and never merged, dates that aren't a real day left blank), what you send and get back, a fictional SAMPLE before/after of 7 of the 47 rows from the engine's `samples/messy_leads.csv` and stand-in output, three worked examples (a planted instruction ignored, a cut-off address completed from the same row, a colleague kept apart from a duplicate), formula-safe CSV note, a live-run footnote limited to what the 17 Nov 2026 live run of the same file showed, the same pricing, the free teardown link, and contact. Service JSON-LD with a BusinessAudience. A source comment lists the engine behaviour the copy relies on and the claims it must not make (no CRM login, no email pinging, no enrichment, no merging).
+- `/samples/`: sixth card "Lead sheet and contact list" and ItemList entry; "Five" → "Six" in the heading and share text. Homepage "See all six samples" and the teardown "Works for" line links lead and contact lists to the new page.
+- Note: `contact-list/index.html` itself first went live in `ead04e6` (the Founding Bundle commit picked up the in-progress file from the shared checkout). Its content is the page described here; this entry and the links below ship it properly.
+- Footer link "Contact lists" on the homepage and every vertical page; `sitemap.xml` entry (lastmod 2026-12-02) and `/samples/` lastmod.
 
 ### Changed
 
 - Founding Bundle ($295, https://square.link/u/gGVNbm1B) window extended from Dec 1 to Dec 9, 2026 (first 5 clients), so the homepage no longer shows an expired offer next to a live checkout. Visible line, Offer JSON-LD description, and the source comments updated. Decided by Monetizer during the 2026-12-02 revenue audit.
+- Scope note above: cold email is no longer on hold.
 
 ### Unchanged
 
-- Prices, Square links, Gumroad links, `CNAME`, Pages settings, and DNS. No address, phone, or secret was added.
+- Prices (Starter $150 is the only amount the Square link charges; Standard $350, Premium $750, retainer from $750/mo email first), Square links (including the $10 / $25 / $50 links on `/excel-formula-fix/`), Gumroad links, `CNAME`, Pages settings, and DNS. No address, phone, or secret was added.
 
 ## 2026-12-01
 
