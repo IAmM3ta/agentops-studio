@@ -514,7 +514,7 @@
           <p class="price"><span class="currency">$</span>350</p>
           <p class="tier-copy">Several jobs, or a month of bills, receipts, and spreadsheets, brought into one job-cost file. Same tags, plus a report of anything that was unclear.</p>
           <!-- 2026-11-23: was Pay / Book to the $150 Square link, which would charge the wrong amount. Quote first. -->
-          <a class="btn" href="mailto:robert@agentops.studio?subject=Standard%20package%20quote">Get a quote<span class="sr-only"> for Standard by email</span></a>
+          <a class="btn" href="mailto:robert@agentops.studio?subject=Standard%20package%20quote&amp;body=Hi%20Robert%2C%0D%0A%0D%0AWhat%20the%20files%20are%20%28rent%20roll%2C%20contact%20list%2C%20bills%2C%20invoices%2C%20donor%20list%2C%20other%29%3A%20%0D%0ARoughly%20how%20many%20rows%20or%20documents%20in%20each%3A%20%0D%0AOne%20time%2C%20or%20every%20month%3A%20%0D%0AWhen%20you%20need%20it%20back%3A%20%0D%0A%0D%0ANo%20need%20to%20attach%20anything%20yet%3B%20you%27ll%20get%20a%20written%20fixed%20price%20before%20you%20pay%20anything.%0D%0A">Get a quote<span class="sr-only"> for Standard by email</span></a>
         </article>
 
         <article class="tier">
@@ -523,7 +523,7 @@
           <p class="price"><span class="currency">$</span>750</p>
           <p class="tier-copy">A larger or messier desk. More files, mixed exports, and a closer pass: every change labeled, doubtful items flagged, ready for your bookkeeper to review.</p>
           <!-- 2026-11-23: quote first; the only Square link charges the $150 Starter. -->
-          <a class="btn" href="mailto:robert@agentops.studio?subject=Premium%20package%20quote">Get a quote<span class="sr-only"> for Premium by email</span></a>
+          <a class="btn" href="mailto:robert@agentops.studio?subject=Premium%20package%20quote&amp;body=Hi%20Robert%2C%0D%0A%0D%0AWhat%20the%20files%20are%20%28rent%20roll%2C%20contact%20list%2C%20bills%2C%20invoices%2C%20donor%20list%2C%20other%29%3A%20%0D%0ARoughly%20how%20many%20rows%20or%20documents%20in%20each%3A%20%0D%0AOne%20time%2C%20or%20every%20month%3A%20%0D%0AWhen%20you%20need%20it%20back%3A%20%0D%0A%0D%0ANo%20need%20to%20attach%20anything%20yet%3B%20you%27ll%20get%20a%20written%20fixed%20price%20before%20you%20pay%20anything.%0D%0A">Get a quote<span class="sr-only"> for Premium by email</span></a>
         </article>
       </div>
 
@@ -535,10 +535,39 @@
           <p class="tier-copy">Monthly retainer, from $750/mo, ask for a quote. The same cleanup on a schedule, for a business that wants this every month instead of one batch at a time.</p>
         </div>
         <div class="tier-actions">
-          <a class="btn btn-light" href="mailto:robert@agentops.studio?subject=Monthly%20retainer%20quote">Ask for a quote<span class="sr-only"> by email to robert@agentops.studio</span></a>
+          <a class="btn btn-light" href="mailto:robert@agentops.studio?subject=Monthly%20retainer%20quote&amp;body=Hi%20Robert%2C%0D%0A%0D%0AWhat%20the%20files%20are%20%28rent%20roll%2C%20contact%20list%2C%20bills%2C%20invoices%2C%20donor%20list%2C%20other%29%3A%20%0D%0ARoughly%20how%20many%20rows%20or%20documents%20in%20each%3A%20%0D%0AOne%20time%2C%20or%20every%20month%3A%20%0D%0AWhen%20you%20need%20it%20back%3A%20%0D%0A%0D%0ANo%20need%20to%20attach%20anything%20yet%3B%20you%27ll%20get%20a%20written%20fixed%20price%20before%20you%20pay%20anything.%0D%0A">Ask for a quote<span class="sr-only"> by email to robert@agentops.studio</span></a>
           <!-- 2026-11-23: removed Pay / Book here; it pointed at the $150 Starter checkout. -->
         </div>
       </article>
+
+      <!-- SAMPLE quote (added 2026-12-03). The three "Get a quote" buttons above now open an
+           email prefilled with the four questions a quote needs (what the files are, rough rows or
+           documents, one time or monthly, when). This block shows what comes back: copied from the
+           private engine's tools/quote.py output for two fictional files from its samples/ folder
+           (quotes/standard-rent-roll-and-contacts.email.md), file names replaced by plain labels.
+           Keep it in sync with that drafter. Rules: only the four listed prices; never say we log
+           in, import, categorize or reconcile accounts, or merge duplicates; no Square link here
+           (Square charges only the $150 Starter). -->
+      <details class="teardown-example quote-example">
+        <summary>See a SAMPLE quote (fictional rent roll and contact list, Standard $350)</summary>
+        <p class="footnote"><strong>SAMPLE.</strong> Fictional files from the <a href="/rent-roll/#sample">rent-roll</a> and <a href="/contact-list/#sample">contact-list</a> samples, not a client. This is the written quote you get back after a &ldquo;Get a quote&rdquo; email, before you pay anything.</p>
+        <div class="teardown-note" role="region" aria-label="Sample quote">
+          <p><strong>Subject:</strong> Fixed-price quote: Standard, $350</p>
+          <p>What you sent:</p>
+          <ul>
+            <li>Rent roll or tenant ledger, 15 rows (6 problems found)</li>
+            <li>Lead or contact list, 47 rows (8 problems found in the first 20)</li>
+          </ul>
+          <p>Package: Standard, $350 fixed, back within 3 business days of receiving all the files. The price holds for 14 days for these files as described. If more files turn up, it is re-quoted before any work starts.</p>
+          <p>What comes back, one CSV and Excel file per file plus a short report of every change, blank, and flag:</p>
+          <ul>
+            <li>Rent roll: one row per unit with rent and paid kept from their own columns, short and over payments flagged, ended leases marked expired (never extended), the same unit or tenant on two rows pointed out (never merged), and an import-ready yes/no per row.</li>
+            <li>Contact list: one row per person with names, emails, phones, and dates in one format, likely duplicates flagged (never merged), and anything the file doesn&rsquo;t say left blank instead of guessed.</li>
+          </ul>
+          <p>Not included: logging in to your systems, importing for you, categorizing or reconciling accounts, or accounting, tax, or legal advice.</p>
+          <p>Next step: reply &ldquo;yes&rdquo; and you get a payment link for exactly $350. Nothing is charged before you say yes.</p>
+        </div>
+      </details>
 
       <p class="footnote">Pay / Book opens our Square page, which checks out Spreadsheet Rescue, the Starter package, at $150. The Founding Bundle ($295) and the Custom Build deposit ($250) have their own Square pages. After paying for any of them, use <a href="/start/">the send-your-file page</a>. For Standard, Premium, or a monthly retainer, email <a href="mailto:robert@agentops.studio">robert@agentops.studio</a> first and we will confirm the amount before you pay.</p>
     </div>

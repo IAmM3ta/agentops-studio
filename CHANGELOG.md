@@ -4,6 +4,21 @@
 
 Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spreadsheet Rescue, and custom business dashboards, operated by Robert Thomas. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without Robert's OK). Cold email goes out at 2 first touches per day, sent by Robert (drafts prepared in the private kit).
 
+## 2026-12-03
+
+### Added
+
+- Homepage `#pricing`: a collapsible "See a SAMPLE quote (fictional rent roll and contact list, Standard $350)" under the tiers, so a visitor who is bigger than Starter sees exactly what a quote looks like before writing in: what was sent, the package and fixed price, timing, a 14-day price hold, what comes back per file, what is not included (no logging in, importing, categorizing or reconciling accounts, or advice), and the next step (a payment link for exactly that amount after a yes). Labeled SAMPLE, fictional, links `/rent-roll/#sample` and `/contact-list/#sample`. The text comes from the private engine's new offline quote drafter (`tools/quote.py`) run on the fictional samples, with file names replaced by plain labels. Reuses the teardown example styles (keyboard focus outline on the summary).
+
+### Changed
+
+- The Standard, Premium, and Monthly retainer "Get a quote" buttons now open an email prefilled with the four questions a quote needs (what the files are, roughly how many rows or documents, one time or every month, when it's needed back) and a line saying no attachment is needed yet. Before, they opened a blank email with only a subject, which made the visitor guess what to write.
+- `sitemap.xml`: homepage lastmod 2026-12-03.
+
+### Unchanged
+
+- Prices (Starter $150 is the only amount the Square link charges; Standard $350, Premium $750, retainer from $750/mo email first), Square links (including the $10 / $25 / $50 links on `/excel-formula-fix/`), the Founding Bundle line, Gumroad links, `CNAME`, Pages settings, and DNS. No address, phone, or secret was added.
+
 ## 2026-12-02
 
 ### Added
