@@ -8,6 +8,8 @@ Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spre
 
 ### Added
 
+- Security hardening (branch `security-hardening`, not live until merged): `/.well-known/security.txt` (contact `robert@agentops.studio`, expires 2027-11-30), a Content-Security-Policy meta tag and a `referrer` meta on every HTML page, and `include-hidden-files: true` on the Pages artifact upload so the well-known file is actually published. Intake form CSS moved from an inline `<style>` block into `css/styles.css` so the policy can use `style-src 'self'`. `script-src` still allows `'unsafe-inline'` for JSON-LD and the intake mailto helper. No third-party scripts, fonts, or analytics. `target=_blank` links already had `rel="noopener noreferrer"`. Real HTTP security headers (HSTS, X-Frame-Options, X-Content-Type-Options, header CSP, Referrer-Policy, Permissions-Policy) cannot be set on GitHub Pages and are unchanged.
+
 ### Changed
 
 - Homepage hero: added a third ghost button, "One broken formula? Fixed from $10, pay after you see it", linking `/excel-formula-fix/`. Before, the hero's only paid button was "Pay / Book" to the $150 Spreadsheet Rescue Square link, and the $10/$25/$50 pay-after-preview offer was reachable only from the teardown section and the footer. Square cannot be shown as "working" without a real payment; the four formula-fix Square links were fetched on Dec 3 and each loads a checkout with `storeIsAcceptingPayments: true` ($10 / $25 / $50 / $150). Revert: delete the one button line.

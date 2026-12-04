@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Google Sheets KPI Dashboard Build: Intake Form | Agent Ops Studio</title>
 <meta name="description" content="Get a one-page Google Sheets and Looker Studio KPI dashboard built from the exports you already have. Tell us your data and the numbers you want. Starter $750, Pro $1,500.">
@@ -33,20 +35,6 @@
 <meta name="twitter:image" content="https://agentops.studio/assets/og.png">
 <meta name="twitter:image:alt" content="Agent Ops Studio. Messy bills in. A clean job-cost file out. LedgerWright, Spreadsheet Rescue.">
 <link rel="stylesheet" href="/css/styles.css">
-<style>
-  /* Form styles only; everything else comes from the site stylesheet. */
-  .intake-form { display: grid; gap: 22px; margin-top: 24px; max-width: 760px; }
-  .intake-form fieldset { border: 1px solid var(--line, #e4ddd2); border-top: 3px solid var(--red, #9f2d20); border-radius: 12px; padding: 16px 18px 18px; background: var(--white, #fff); }
-  .intake-form legend { font-weight: 700; padding: 0 6px; }
-  .intake-form label { display: block; font-weight: 600; margin: 12px 0 4px; }
-  .intake-form .hint { font-weight: 400; opacity: .75; font-size: .9rem; }
-  .intake-form input[type=text], .intake-form input[type=email], .intake-form input[type=date], .intake-form select, .intake-form textarea {
-    width: 100%; box-sizing: border-box; font: inherit; padding: 9px 10px; border: 1px solid #cfc6b8; border-radius: 8px; background: #fff; }
-  .intake-form textarea { min-height: 84px; resize: vertical; }
-  .intake-form .row { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
-  .intake-form .choice { font-weight: 400; display: flex; gap: 8px; align-items: baseline; margin: 6px 0; }
-  .pay-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
-</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>

@@ -50,9 +50,11 @@ jobs:
       - name: Upload site artifact
         uses: actions/upload-pages-artifact@v5
         with:
-          # Root of the repo. Dotfiles such as .github are left out by this
-          # action. CNAME is not a dotfile, so the custom domain file is included.
+          # Root of the repo. include-hidden-files is required so
+          # /.well-known/security.txt is published. The action still omits
+          # .git and .github. CNAME is not a dotfile and is included either way.
           path: .
+          include-hidden-files: true
 
   deploy:
     needs: build
