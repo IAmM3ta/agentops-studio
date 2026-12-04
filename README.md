@@ -2,7 +2,7 @@
 
 Public marketing site for [agentops.studio](https://agentops.studio).
 
-Agent Ops Studio is a sub-brand of Memetic Media. The site offers **LedgerWright / Spreadsheet Rescue**: AI-assisted bookkeeping and data-desk work for small businesses (contractors, trades, property managers, and similar). Supplier bills, receipts, and messy spreadsheets are cleaned, categorized, and tagged by job and cost type, then returned as CSV and Excel.
+The site offers **LedgerWright / Spreadsheet Rescue**: AI-assisted bookkeeping and data-desk work for small businesses (contractors, trades, property managers, and similar). Supplier bills, receipts, and messy spreadsheets are cleaned, categorized, and tagged by job and cost type, then returned as CSV and Excel.
 
 This repository is the website only. It is plain HTML and CSS, served free from GitHub Pages. There is no build step, no application source, and no secrets.
 
@@ -78,10 +78,9 @@ Search for `square.link` and replace each one if the link changes. As of 2026-11
 **Naming.** Public copy uses only these names:
 
 - Agent Ops Studio
-- Memetic Media
 - LedgerWright / Spreadsheet Rescue (product names)
 
-**Brand-only (2026-12-04).** Per the owner's Dec 3, 2026 rule, the site is not publicly tied to any person. No personal name in copy, `meta name="author"` (it is "Agent Ops Studio"), schema.org (no `Person` / `founder`), or mailto greetings ("Hi,", not "Hi <name>,"). Review wording says "a person reviews every file", which stays true: the work is AI-assisted and human-reviewed. `robert@agentops.studio` stays only as the contact mailbox address. The fictional sample donor "Robert Hale" (Bob = Robert) is sample data, not a person behind the site.
+**Brand-only (2026-12-04).** Per the owner's Dec 3, 2026 rule, the site is not publicly tied to any person. No personal name in copy, `meta name="author"` (it is "Agent Ops Studio"), schema.org (no `Person` / `founder` / `parentOrganization`), or mailto greetings ("Hi,", not "Hi <name>,"). Review wording says "a person reviews every file", which stays true: the work is AI-assisted and human-reviewed. `robert@agentops.studio` stays only as the contact mailbox address. The fictional sample donor is "Jordan Hale" (Jordy = Jordan), not a person behind the site. Public pages do not mention or link a parent brand.
 
 Do not add a phone number, a street address, testimonials, client names, statistics, or certifications. Do not add third-party scripts, fonts, or trackers. The page loads one stylesheet and no JavaScript on purpose.
 
@@ -104,13 +103,12 @@ Keep the scope line on `/start/` (one source, about 200 rows or 25 documents, 1 
 - `/dashboard-intake/` cannot receive posts or files (GitHub Pages is static). On submit, an inline script builds a plain-text email to the intake address, and the buyer attaches exports in their mail app. Answers over about 1,700 characters are copied to the clipboard instead of going into the mailto URL.
 - Keep prices in three places in sync: the `#dashboards` cards, the JSON-LD offers "Ops Dashboard Build, Starter/Pro", and `/dashboard-intake/`.
 
-## Memetic Media network and LedgerWright templates (added 2026-11-23)
+## LedgerWright templates (added 2026-11-23)
 
-- Footer on every page (`index.html`, `start/`, `dashboard-intake/`): "Agent Ops Studio is part of Memetic Media" plus a `footer-links` list to Memetic Media, LedgerWright templates, Memetic Visuals, LiTHOS and MORPHOS. Keep it in sync with `NET` in `memetic-media/builder/build.py`. When memeticmedia.studio is bought, replace the `iamm3ta.github.io/memetic-media/` URLs.
+- Footer on the homepage, `/start/`, and `/dashboard-intake/`: a "Related sites" list to LedgerWright templates and MORPHOS. Do not add a parent-brand line or a link that ties the business to a person.
 - `index.html#templates` (between `#dashboards` and `#sample`): teaser for the do-it-yourself templates (Cash Flow $14, Bundle $24, Job-Cost $14). Each card has a "Buy on Gumroad" button (Cash Flow https://ledgerwright.gumroad.com/l/cashflow-tracker, Bundle https://ledgerwright.gumroad.com/l/ledgerwright-bundle, Job-Cost https://ledgerwright.gumroad.com/l/job-cost-tracker) and keeps the "See the … tracker" link to https://iamm3ta.github.io/ledgerwright-templates/. These are not the Square Spreadsheet Rescue / dashboard links; do not place template Gumroad buttons next to those Square checkouts. Prices stay $14 / $24 / $14. GitHub Pages publishes only from `main`.
-- JSON-LD `parentOrganization` now carries the Memetic Media URL. As of 2026-11-24, homepage `makesOffer` also lists the three Gumroad templates (same names, prices, and URLs as the `#templates` buttons). Square service offers stay in that list too.
+- As of 2026-11-24, homepage `makesOffer` also lists the three Gumroad templates (same names, prices, and URLs as the `#templates` buttons). Square service offers stay in that list too. JSON-LD has no `parentOrganization`.
 - Social preview meta (2026-11-24): homepage and `/rent-roll/` have `twitter:image:alt` matching `og:image:alt`. `/dashboard-intake/` has Open Graph and Twitter card tags (it previously had none).
-- Source of these snippets: `/workspace/memetic-sites/agentops-patch.md`.
 
 ## Deploy
 

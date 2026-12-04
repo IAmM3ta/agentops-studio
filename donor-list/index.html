@@ -11,7 +11,7 @@
   Donor-list page (added 2026-11-26), for nonprofits cleaning gift exports before year-end
   receipts and the Giving Tuesday / December appeal rush. Every claim here must match the
   LedgerWright `donors` profile (ledgerwright-desk: profiles/donors.py, on the `leads` command):
-  likely duplicate donors (same email; same name and address or ZIP; Bob = Robert) share a
+  likely duplicate donors (same email; same name and address or ZIP; a nickname and a formal first name) share a
   match key with a reason and are NEVER merged or deleted; households at one address are linked,
   not merged; pledges, hedged amounts ("$50 or $100?"), two amounts on a row, and dates that are
   not a full written day are left blank and flagged; hard vs soft credit is "unclear" when a row
@@ -80,7 +80,6 @@
       </svg>
       <span>
         <span class="brand-name">Agent Ops Studio</span>
-        <span class="brand-sub">Memetic Media</span>
       </span>
     </a>
     <nav class="nav" aria-label="Primary">
@@ -101,7 +100,7 @@
     <div class="wrap">
       <p class="kicker">LedgerWright · Spreadsheet Rescue · Nonprofit donor lists</p>
       <h1>Clean the donor list before the year-end receipts go out.</h1>
-      <p class="lede">December gifts pile onto an export that already has Bob and Robert Hale as two donors, a smudged check typed as "$50 or $100?", and a pledge entered like money received. We clean the donor and gift list you already have into one CSV and Excel file. Likely duplicates and households are linked with a reason and never merged. Doubtful amounts and dates stay blank. Every row says whether it is ready for a receipt, and if not, why. A person reviews every file before it comes back.</p>
+      <p class="lede">December gifts pile onto an export that already has Jordy and Jordan Hale as two donors, a smudged check typed as "$50 or $100?", and a pledge entered like money received. We clean the donor and gift list you already have into one CSV and Excel file. Likely duplicates and households are linked with a reason and never merged. Doubtful amounts and dates stay blank. Every row says whether it is ready for a receipt, and if not, why. A person reviews every file before it comes back.</p>
       <div class="hero-actions">
         <a class="btn" href="https://square.link/u/rX4tuObB" target="_blank" rel="noopener noreferrer">Pay / Book $150<span class="sr-only">, Starter, opens the Square payment page in a new tab</span></a>
         <a class="btn btn-ghost" href="#sample">See the sample</a>
@@ -118,7 +117,7 @@
         <div class="service-card">
           <h3>Donors and households</h3>
           <ul class="mark-list">
-            <li>Likely duplicate donors share a match key and a reason: same email, same name and address, or a common nickname (Bob = Robert, Peggy = Margaret).</li>
+            <li>Likely duplicate donors share a match key and a reason: same email, same name and address, or a common nickname (Jordy = Jordan, Peggy = Margaret).</li>
             <li>Rows are never merged or deleted. You decide which record wins in your donor system.</li>
             <li>Different people at one address share a household key. Jr. and Sr. stay two people.</li>
             <li>The same amount twice for one donor is flagged as a possible double entry.</li>
@@ -174,20 +173,20 @@
           </thead>
           <tbody>
             <tr>
-              <td>Robert Hale · rhale@ · 14 Laurel Ridge Rd · $250.00 · 11/02/2026</td>
-              <td>Robert Hale</td>
+              <td>Jordan Hale · jhale@ · 14 Laurel Ridge Rd · $250.00 · 11/02/2026</td>
+              <td>Jordan Hale</td>
               <td class="num">250.00</td>
               <td>2026-11-02</td>
               <td>No</td>
               <td><span class="flag-word">Flag.</span> Possible duplicate of row 2. Not merged.</td>
             </tr>
             <tr>
-              <td>bob hale · (no email) · 14 Laurel Ridge Road · $100.00 · "paid at the gala"</td>
-              <td>Bob Hale</td>
+              <td>jordy hale · (no email) · 14 Laurel Ridge Road · $100.00 · "paid at the gala"</td>
+              <td>Jordy Hale</td>
               <td class="num">100.00</td>
               <td>2026-10-15</td>
               <td>No</td>
-              <td><span class="flag-word">Flag.</span> Same name and address as row 1 (Bob = Robert?). Not merged.</td>
+              <td><span class="flag-word">Flag.</span> Same name and address as row 1 (Jordy = Jordan?). Not merged.</td>
             </tr>
             <tr>
               <td>Linda Hale · 14 Laurel Ridge Rd · $75.00 · 11/02/2026</td>
@@ -261,7 +260,7 @@
         <article class="example">
           <h3>The report, in seven lines</h3>
           <p class="label">Report says</p>
-          <p class="clean">Receipt-ready: 5 of 16 rows. Possible duplicates, not merged: Robert = Bob Hale, Margaret = Peggy O'Connor, William = Bill Chen. Households: 14 Laurel Ridge Rd, 9 Summit Ave. Gift not booked on 3 rows. Hard vs soft credit needs a person on 2. Row 6 has no donor name. Booked gifts: $7,490.00 across 13 rows.</p>
+          <p class="clean">Receipt-ready: 5 of 16 rows. Possible duplicates, not merged: Jordan = Jordy Hale, Margaret = Peggy O'Connor, William = Bill Chen. Households: 14 Laurel Ridge Rd, 9 Summit Ave. Gift not booked on 3 rows. Hard vs soft credit needs a person on 2. Row 6 has no donor name. Booked gifts: $7,490.00 across 13 rows.</p>
           <p class="why">You see what is ready, what is blocked, and why, before anyone prints a receipt.</p>
         </article>
         <article class="example">
@@ -307,7 +306,6 @@
         <p class="lede">Send a note with roughly how many rows and where the export comes from. We will reply with the package that fits. You can send 20 rows first for a free teardown. Please remove full bank or card numbers before sending a file.</p>
         <ul class="identity">
           <li><strong>Agent Ops Studio</strong></li>
-          <li>Memetic Media</li>
         </ul>
       </div>
       <div class="contact-actions">
@@ -320,8 +318,8 @@
 
 <footer class="site-footer">
   <div class="wrap">
-    <p class="copyright">© 2026 Memetic Media · Agent Ops Studio</p>
-    <p class="legal">LedgerWright / Spreadsheet Rescue is a data-desk service of Memetic Media. Examples on this page are fictional. Delivered files are for your review before use. Not accounting, tax, or legal advice.</p>
+    <p class="copyright">© 2026 Agent Ops Studio</p>
+    <p class="legal">LedgerWright / Spreadsheet Rescue is a data-desk service of Agent Ops Studio. Examples on this page are fictional. Delivered files are for your review before use. Not accounting, tax, or legal advice.</p>
     <p class="legal"><a href="mailto:robert@agentops.studio">robert@agentops.studio</a></p>
     <ul class="footer-links">
       <li><a href="/#how">How it works</a></li>

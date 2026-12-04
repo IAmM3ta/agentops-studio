@@ -2,18 +2,20 @@
 
 ## Scope
 
-Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
+Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
 ## 2026-12-04
 
 ### Changed
 
-- Brand-only public pages (owner rule of 2026-12-03: the web businesses are not publicly tied to him as a person). On `/`, `/job-cost/`, `/bookkeepers/`, `/mixed-currency/`, `/rent-roll/`, `/samples/`, `/donor-list/`, `/contact-list/`, and `/excel-formula-fix/`: `meta name="author"` is now "Agent Ops Studio"; the homepage JSON-LD drops the `founder` `Person` (the `ProfessionalService` "Agent Ops Studio" with its Memetic Media `parentOrganization` stays, JSON-LD still parses on every page); the review lines ("... reviews every file", "... reads every one", "reviewed by ...") now say "a person" (still true: AI-assisted, human-reviewed); the contact identity line reads "Agent Ops Studio / Memetic Media"; the footer legal line ends "a data-desk service of Memetic Media."; prefilled mailto bodies start "Hi," with no name. HTML comments in the source now say "owner" instead of a name, and each edited page carries a comment noting the rule. 404 and terms pages had no personal name.
-- `sitemap.xml`: lastmod 2026-12-04 for the nine edited pages. README naming rules updated.
+- Removed every parent-brand mention and link from public pages, structured data, the README, and this changelog. The header no longer has a parent-brand subtitle; the contact identity list is Agent Ops Studio only; the copyright line is "© 2026 Agent Ops Studio"; the footer legal line ends "a data-desk service of Agent Ops Studio."; homepage JSON-LD no longer has a `parentOrganization`; the "part of …" footer block is gone. A short "Related sites" list on the homepage, `/start/`, and `/dashboard-intake/` still links LedgerWright templates and MORPHOS. Prices, claims, Square links, `CNAME`, and DNS are unchanged.
+- Fictional sample donor renamed from a previously used first name to "Jordan Hale" / "Jordy Hale" (same nickname-duplicate demonstration) on `/`, `/donor-list/`, and in this README.
+- Brand-only public pages (owner rule of 2026-12-03: the web businesses are not publicly tied to him as a person). On `/`, `/job-cost/`, `/bookkeepers/`, `/mixed-currency/`, `/rent-roll/`, `/samples/`, `/donor-list/`, `/contact-list/`, and `/excel-formula-fix/`: `meta name="author"` is now "Agent Ops Studio"; the homepage JSON-LD drops the `founder` `Person` (the `ProfessionalService` "Agent Ops Studio" stays, JSON-LD still parses on every page); the review lines ("... reviews every file", "... reads every one", "reviewed by ...") now say "a person" (still true: AI-assisted, human-reviewed); prefilled mailto bodies start "Hi," with no name. HTML comments in the source now say "owner" instead of a name, and each edited page carries a comment noting the rule. 404 and terms pages had no personal name.
+- `sitemap.xml`: lastmod 2026-12-04 for the edited pages, including `/dashboard-intake/`. README naming rules updated.
 
 ### Unchanged
 
-- `robert@agentops.studio` stays as the contact mailbox. Prices (Starter $150 via Square, Standard $350, Premium $750, retainer from $750/mo email first), Square links, claims, features, the fictional "Robert Hale" donor sample, `CNAME`, Pages settings, and DNS.
+- `robert@agentops.studio` stays as the contact mailbox. Prices (Starter $150 via Square, Standard $350, Premium $750, retainer from $750/mo email first), Square links, claims, features, `CNAME`, Pages settings, and DNS.
 
 ## 2026-12-03
 
@@ -52,7 +54,7 @@ Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spre
 
 ### Fixed
 
-- Removed the dead LiTHOS footer link (`https://iamm3ta.github.io/lithos-studio/` returns 404 because the lithos-studio repo is private) from the Memetic Media network list on the homepage, `/start/`, and `/dashboard-intake/`. No other links, prices, or copy changed.
+- Removed the dead LiTHOS footer link (`https://iamm3ta.github.io/lithos-studio/` returns 404 because the lithos-studio repo is private) from the related-sites footer list on the homepage, `/start/`, and `/dashboard-intake/`. No other links, prices, or copy changed.
 
 ### Unchanged
 
@@ -197,7 +199,7 @@ Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spre
 - CI: Pages workflow split into build + deploy jobs with one delayed retry, fixing intermittent "No artifacts named github-pages" deploy failures.
 - Fix: founding-offer note text uses solid muted color instead of opacity, so the #upkeep link passes WCAG AA contrast.
 
-- Footer: "Part of Memetic Media" plus links to the Memetic Media network sites (Memetic Media, LedgerWright templates, Memetic Visuals, LiTHOS, MORPHOS) on the homepage, `/start/` and `/dashboard-intake/`. JSON-LD `parentOrganization` gains the Memetic Media URL.
+- Footer on the homepage, `/start/` and `/dashboard-intake/`: related-sites links (LedgerWright templates, and at the time also other studio sites later trimmed). (The parent-brand line and schema `parentOrganization` added that day were removed on 2026-12-04.)
 - New `#templates` section linking the standalone LedgerWright templates page (Cash Flow $14, Job-Cost $14, Bundle $24), between `#dashboards` and `#sample`.
 - Ops Dashboard Build is live (owner-approved): homepage section `#dashboards` plus a "Dashboards" nav link, with Starter $750 (https://square.link/u/GcJ8BigP) and Pro $1,500 (https://square.link/u/XYZYaCqO), both verified enabled with redirect to `/start/`. New page `/dashboard-intake/` (intake form, no backend: prefilled email; pay buttons replace the draft's placeholders). JSON-LD offers for $750 and $1,500. `/start/` gets an "Ops Dashboard" card. `sitemap.xml` adds `/dashboard-intake/`, lastmod 2026-11-23.
 - FAQ "What does the 30 days of upkeep in the Founding Bundle cover?" (`#upkeep`): two small changes (about 30 min each) or one refresh of up to about 100 rows, 48-hour business-day replies, starts at Rescue delivery, no rollover, exclusions, and how to ask by email. The Founding Bundle line under the Starter card links to it. `/start/` Founding Bundle card states the same terms.
@@ -220,7 +222,7 @@ This repository follows a daily-commit practice. Add an entry on each day the si
 
 ## 2026-11-21
 
-- First public site for Agent Ops Studio (LedgerWright / Spreadsheet Rescue), reworked from an earlier LedgerWright page and branded for Memetic Media.
+- First public site for Agent Ops Studio (LedgerWright / Spreadsheet Rescue), reworked from an earlier LedgerWright page and branded as Agent Ops Studio.
 - Job-cost catalog: Starter $150, Standard $350, Premium $750, and a monthly retainer from $750/mo.
 - Pay / Book buttons go to the Square payment link. Contact is a mailto link to robert@agentops.studio.
 - Sample before/after is labeled as fictional. Draft claims that read as measured results were removed.
