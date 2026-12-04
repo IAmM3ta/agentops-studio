@@ -8,6 +8,10 @@ Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spre
 
 ### Added
 
+### Changed
+
+- Homepage hero: added a third ghost button, "One broken formula? Fixed from $10, pay after you see it", linking `/excel-formula-fix/`. Before, the hero's only paid button was "Pay / Book" to the $150 Spreadsheet Rescue Square link, and the $10/$25/$50 pay-after-preview offer was reachable only from the teardown section and the footer. Square cannot be shown as "working" without a real payment; the four formula-fix Square links were fetched on Dec 3 and each loads a checkout with `storeIsAcceptingPayments: true` ($10 / $25 / $50 / $150). Revert: delete the one button line.
+
 - Homepage `#pricing`: a collapsible "See a SAMPLE quote (fictional rent roll and contact list, Standard $350)" under the tiers, so a visitor who is bigger than Starter sees exactly what a quote looks like before writing in: what was sent, the package and fixed price, timing, a 14-day price hold, what comes back per file, what is not included (no logging in, importing, categorizing or reconciling accounts, or advice), and the next step (a payment link for exactly that amount after a yes). Labeled SAMPLE, fictional, links `/rent-roll/#sample` and `/contact-list/#sample`. The text comes from the private engine's new offline quote drafter (`tools/quote.py`) run on the fictional samples, with file names replaced by plain labels. Reuses the teardown example styles (keyboard focus outline on the summary).
 
 ### Changed
