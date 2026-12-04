@@ -2,7 +2,18 @@
 
 ## Scope
 
-Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spreadsheet Rescue, and custom business dashboards, operated by Robert Thomas. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without Robert's OK). Cold email goes out at 2 first touches per day, sent by Robert (drafts prepared in the private kit).
+Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
+
+## 2026-12-04
+
+### Changed
+
+- Brand-only public pages (owner rule of 2026-12-03: the web businesses are not publicly tied to him as a person). On `/`, `/job-cost/`, `/bookkeepers/`, `/mixed-currency/`, `/rent-roll/`, `/samples/`, `/donor-list/`, `/contact-list/`, and `/excel-formula-fix/`: `meta name="author"` is now "Agent Ops Studio"; the homepage JSON-LD drops the `founder` `Person` (the `ProfessionalService` "Agent Ops Studio" with its Memetic Media `parentOrganization` stays, JSON-LD still parses on every page); the review lines ("... reviews every file", "... reads every one", "reviewed by ...") now say "a person" (still true: AI-assisted, human-reviewed); the contact identity line reads "Agent Ops Studio / Memetic Media"; the footer legal line ends "a data-desk service of Memetic Media."; prefilled mailto bodies start "Hi," with no name. HTML comments in the source now say "owner" instead of a name, and each edited page carries a comment noting the rule. 404 and terms pages had no personal name.
+- `sitemap.xml`: lastmod 2026-12-04 for the nine edited pages. README naming rules updated.
+
+### Unchanged
+
+- `robert@agentops.studio` stays as the contact mailbox. Prices (Starter $150 via Square, Standard $350, Premium $750, retainer from $750/mo email first), Square links, claims, features, the fictional "Robert Hale" donor sample, `CNAME`, Pages settings, and DNS.
 
 ## 2026-12-03
 
@@ -178,7 +189,7 @@ Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spre
 
 ### Out of scope
 
-- No projects have been paused or killed. Portfolio park/kill decisions remain pending Robert's review.
+- No projects have been paused or killed. Portfolio park/kill decisions remain pending owner review.
 
 ## 2026-11-23
 - Staged (not live until merged to `main`): `#templates` cards gain a "Buy on Gumroad" button next to the existing "See the … tracker" link (Cash Flow $14, Bundle $24, Job-Cost $14). Square Pay / Book links for Spreadsheet Rescue and dashboards are unchanged — those are different products. Prices unchanged.
@@ -188,16 +199,16 @@ Agent Ops Studio is the Memetic Media sub-brand for LedgerWright templates, Spre
 
 - Footer: "Part of Memetic Media" plus links to the Memetic Media network sites (Memetic Media, LedgerWright templates, Memetic Visuals, LiTHOS, MORPHOS) on the homepage, `/start/` and `/dashboard-intake/`. JSON-LD `parentOrganization` gains the Memetic Media URL.
 - New `#templates` section linking the standalone LedgerWright templates page (Cash Flow $14, Job-Cost $14, Bundle $24), between `#dashboards` and `#sample`.
-- Ops Dashboard Build is live (approved by Robert): homepage section `#dashboards` plus a "Dashboards" nav link, with Starter $750 (https://square.link/u/GcJ8BigP) and Pro $1,500 (https://square.link/u/XYZYaCqO), both verified enabled with redirect to `/start/`. New page `/dashboard-intake/` (intake form, no backend: prefilled email; pay buttons replace the draft's placeholders). JSON-LD offers for $750 and $1,500. `/start/` gets an "Ops Dashboard" card. `sitemap.xml` adds `/dashboard-intake/`, lastmod 2026-11-23.
+- Ops Dashboard Build is live (owner-approved): homepage section `#dashboards` plus a "Dashboards" nav link, with Starter $750 (https://square.link/u/GcJ8BigP) and Pro $1,500 (https://square.link/u/XYZYaCqO), both verified enabled with redirect to `/start/`. New page `/dashboard-intake/` (intake form, no backend: prefilled email; pay buttons replace the draft's placeholders). JSON-LD offers for $750 and $1,500. `/start/` gets an "Ops Dashboard" card. `sitemap.xml` adds `/dashboard-intake/`, lastmod 2026-11-23.
 - FAQ "What does the 30 days of upkeep in the Founding Bundle cover?" (`#upkeep`): two small changes (about 30 min each) or one refresh of up to about 100 rows, 48-hour business-day replies, starts at Rescue delivery, no rollover, exclusions, and how to ask by email. The Founding Bundle line under the Starter card links to it. `/start/` Founding Bundle card states the same terms.
-- Founding offers under the Starter card (approved by Robert): Founding Bundle, fix + 30 days upkeep, $295 (https://square.link/u/gGVNbm1B, first 5 clients, through Dec 1) and Founding Custom Build $500 flat with a $250 deposit (https://square.link/u/tVo4GYpe). Both added to the JSON-LD offers.
+- Founding offers under the Starter card (owner-approved): Founding Bundle, fix + 30 days upkeep, $295 (https://square.link/u/gGVNbm1B, first 5 clients, through Dec 1) and Founding Custom Build $500 flat with a $250 deposit (https://square.link/u/tVo4GYpe). Both added to the JSON-LD offers.
 - "Just paid? Send your file" strip at the top of the homepage, because the $295 and $250 links redirect to the homepage after checkout. `/start/` now has a "Which did you buy?" block for all three packages and a package field in the email subject.
 - New post-payment intake page at `/start/` (`start/index.html`, `noindex`). It tells a paid Spreadsheet Rescue buyer exactly what to send, by email to robert@agentops.studio with a prefilled subject and four questions, what happens next, and the Starter scope (one source, about 200 rows or 25 documents, one revision, not advice, no live QuickBooks/Xero edits). Square's "redirect after checkout" setting should point here (see README, "Payment-to-delivery flow").
 - Homepage: new first FAQ "I already paid. How do I send my file?" and a pricing-footnote link, both to `/start/`.
 - Homepage: Standard, Premium, and retainer buttons changed from "Pay / Book" (which opened the $150 Starter checkout and could charge the wrong amount) to "Get a quote" email links. Their JSON-LD offer `url` now points at `/#pricing` instead of the $150 Square link. The Starter, hero, and header Pay / Book buttons still go to the Square link.
 
 ## 2026-11-22
-- Public name shortened from "Robert F. Thomas" to "Robert Thomas" across the site (meta author, schema.org, copy, footer) at Robert's request.
+- Public name shortened across the site (meta author, schema.org, copy, footer) at the owner's request. (Superseded 2026-12-04: no personal name at all.)
 
 This repository follows a daily-commit practice. Add an entry on each day the site changes. Dates are the day the change is made. Newest entries go at the top.
 

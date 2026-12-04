@@ -2,7 +2,7 @@
 
 Public marketing site for [agentops.studio](https://agentops.studio).
 
-Agent Ops Studio is a sub-brand of Memetic Media, run by Robert Thomas. The site offers **LedgerWright / Spreadsheet Rescue**: AI-assisted bookkeeping and data-desk work for small businesses (contractors, trades, property managers, and similar). Supplier bills, receipts, and messy spreadsheets are cleaned, categorized, and tagged by job and cost type, then returned as CSV and Excel.
+Agent Ops Studio is a sub-brand of Memetic Media. The site offers **LedgerWright / Spreadsheet Rescue**: AI-assisted bookkeeping and data-desk work for small businesses (contractors, trades, property managers, and similar). Supplier bills, receipts, and messy spreadsheets are cleaned, categorized, and tagged by job and cost type, then returned as CSV and Excel.
 
 This repository is the website only. It is plain HTML and CSS, served free from GitHub Pages. There is no build step, no application source, and no secrets.
 
@@ -77,9 +77,11 @@ Search for `square.link` and replace each one if the link changes. As of 2026-11
 
 **Naming.** Public copy uses only these names:
 
-- Robert Thomas
-- Memetic Media
 - Agent Ops Studio
+- Memetic Media
+- LedgerWright / Spreadsheet Rescue (product names)
+
+**Brand-only (2026-12-04).** Per the owner's Dec 3, 2026 rule, the site is not publicly tied to any person. No personal name in copy, `meta name="author"` (it is "Agent Ops Studio"), schema.org (no `Person` / `founder`), or mailto greetings ("Hi,", not "Hi <name>,"). Review wording says "a person reviews every file", which stays true: the work is AI-assisted and human-reviewed. `robert@agentops.studio` stays only as the contact mailbox address. The fictional sample donor "Robert Hale" (Bob = Robert) is sample data, not a person behind the site.
 
 Do not add a phone number, a street address, testimonials, client names, statistics, or certifications. Do not add third-party scripts, fonts, or trackers. The page loads one stylesheet and no JavaScript on purpose.
 
