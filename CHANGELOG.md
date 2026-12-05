@@ -4,6 +4,19 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-05
+
+### Added
+
+- `/dash/` redirects to `/dashboard-intake/`. The short path had no file, so GitHub Pages returned the 404 page.
+- Homepage `#radar-desk`: a $19 Radar Desk card for the one-time pack at https://ledgerwright.gumroad.com/l/onowsu. Copy keeps the research-only framing: not investment advice, no picks, and Agent Ops Studio holds no positions.
+- `sitemap.xml` lists https://agentops.studio/terms/radar-desk/.
+
+### Changed
+
+- Homepage meta description, Open Graph description, and Twitter description still say From $150 and now also name the pay-after-preview formula fix from $10 at https://agentops.studio/excel-formula-fix/.
+- The footer link labeled "Terms" on the homepage and on `/terms/radar-desk/` is now "Radar Desk terms". It still points at `/terms/radar-desk/`.
+
 ## 2026-12-04
 
 ### Changed
