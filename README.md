@@ -13,6 +13,8 @@ This repository is the website only. It is plain HTML and CSS, served free from 
 | `index.html` | The whole marketing page: hero, how it works, services and pricing, sample, FAQ, contact |
 | `404.html` | Page shown for unknown addresses |
 | `dashboard-intake/index.html` | Ops Dashboard Build intake (`/dashboard-intake/`): Starter $750 / Pro $1,500 pay buttons and a no-backend form that opens a prefilled email. In the sitemap |
+| `dash/index.html` | Short address `/dash/` that redirects to `/dashboard-intake/`. Not in the sitemap |
+| `terms/radar-desk/index.html` | Radar Desk terms (`/terms/radar-desk/`). In the sitemap |
 | `rent-roll/index.html` | Rent-roll page for property managers (`/rent-roll/`, added 2026-11-23): what the LedgerWright `rentroll` profile checks, a fictional SAMPLE before/after, pricing, contact. In the sitemap. Keep claims in sync with the profile |
 | `mixed-currency/index.html` | Mixed-currency bills page (`/mixed-currency/`, added 2026-11-25): per-currency totals with no conversion, a fictional SAMPLE before/after in USD, CAD, EUR, and GBP, pricing, contact. In the sitemap. Keep claims in sync with the engine's per-currency totals |
 | `donor-list/index.html` | Donor-list page (`/donor-list/`, added 2026-11-26): nonprofit donor and gift list cleanup before year-end receipts, a fictional SAMPLE before/after from the engine's donors profile, pricing, contact, Service JSON-LD. In the sitemap. Keep claims in sync with the engine's `donors` profile |
@@ -26,7 +28,7 @@ This repository is the website only. It is plain HTML and CSS, served free from 
 | `assets/apple-touch-icon.png` | Icon for phones saving the site to the home screen |
 | `assets/og.png` | Image used when the link is shared (1200×630) |
 | `favicon.ico` | Fallback icon requested at the site root |
-| `sitemap.xml` | Sitemap: homepage, `/dashboard-intake/`, `/rent-roll/`, `/mixed-currency/` (added 2026-11-25), `/donor-list/` (added 2026-11-26), `/job-cost/` (added 2026-11-27), `/samples/` (added 2026-11-28), `/bookkeepers/`, `/contact-list/` (added 2026-12-02), and `/excel-formula-fix/` (`/start/` is noindex and left out) |
+| `sitemap.xml` | Sitemap: homepage, `/dashboard-intake/`, `/rent-roll/`, `/mixed-currency/` (added 2026-11-25), `/donor-list/` (added 2026-11-26), `/job-cost/` (added 2026-11-27), `/samples/` (added 2026-11-28), `/bookkeepers/`, `/contact-list/` (added 2026-12-02), `/excel-formula-fix/`, and `/terms/radar-desk/` (added 2026-12-05). `/start/` is noindex and left out. `/dash/` redirects to `/dashboard-intake/` and is left out |
 | `robots.txt` | Crawler rules, points at the sitemap |
 | `CNAME` | Custom domain. The file contains exactly `agentops.studio` |
 | `.github/workflows/pages.yml` | Deploys the site to GitHub Pages on every push to `main` |
@@ -101,6 +103,7 @@ Keep the scope line on `/start/` (one source, about 200 rows or 25 documents, 1 
 - Homepage section `#dashboards` (nav link "Dashboards"): Starter $750 (1 page, up to 8 KPIs) and Pro $1,500 (up to 3 pages, 20 KPIs, weekly auto-refresh); 5 to 7 business days, 1 revision, up to 3 client-exported sources, no calls.
 - Square links: Starter https://square.link/u/GcJ8BigP, Pro https://square.link/u/XYZYaCqO. Both redirect to `/start/`, which has an "Ops Dashboard" card pointing to `/dashboard-intake/`.
 - `/dashboard-intake/` cannot receive posts or files (GitHub Pages is static). On submit, an inline script builds a plain-text email to the intake address, and the buyer attaches exports in their mail app. Answers over about 1,700 characters are copied to the clipboard instead of going into the mailto URL.
+- `/dash/` is a static redirect to `/dashboard-intake/` (`dash/index.html`: instant replace, meta refresh, and a plain link). It is noindex and not in the sitemap.
 - Keep prices in three places in sync: the `#dashboards` cards, the JSON-LD offers "Ops Dashboard Build, Starter/Pro", and `/dashboard-intake/`.
 
 ## LedgerWright templates (added 2026-11-23)
