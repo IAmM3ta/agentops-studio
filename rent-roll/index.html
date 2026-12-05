@@ -46,6 +46,56 @@
 <meta name="twitter:image" content="https://agentops.studio/assets/og.png">
 <meta name="twitter:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
 <link rel="stylesheet" href="/css/styles.css">
+<!-- FAQPage structured data (added 2026-12-05). Must mirror the visible #rr-faq answers word for word. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I see it on my own file before paying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send 20 rows (dummy or masked data is fine) to robert@agentops.studio and we reply with a free before/after teardown. You decide after you have seen it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Which property-management software does this work with?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Any system or spreadsheet that exports CSV or Excel with a header row. We clean the export you send. We do not log in to or change your property-management software; you import the cleaned file after review."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will you merge duplicate units or fix short payments?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Duplicate units and tenants are pointed out on both rows and never merged. Short payments and overpayments are flagged for a person, never \"fixed.\""
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you read a scanned or photographed rent roll?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Not today. Send the CSV or Excel export from your system instead; that is what the cleanup reads."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I manage several properties?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One rent roll or tenant ledger export fits the $150 Starter. For several properties or a month of ledgers, email robert@agentops.studio with the file and row counts first; Standard is $350, Premium $750, and a monthly retainer starts at $750/mo. The Square link only charges the $150 Starter."
+      }
+    }
+  ]
+}
+</script>
+
 <!-- Service structured data (added 2026-11-29), same shape as /job-cost/ and /donor-list/. The description
      repeats only what this page and the FAQ already say the profile does. The offer is the $150 Starter, the
      only amount the Square link charges; higher tiers are email-first and not listed as offers. -->
@@ -97,7 +147,7 @@
         <li><a href="/#how">How it works</a></li>
         <li><a href="/#pricing">Pricing</a></li>
         <li><a href="#sample">Rent-roll sample</a></li>
-        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="#rr-faq">FAQ</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
@@ -295,6 +345,39 @@
         <li><strong>Monthly retainer, from $750/mo:</strong> the same cleanup on a schedule, for example before each owner report. Ask for a quote.</li>
       </ul>
       <p class="footnote">The Square link only charges the $150 Starter. For Standard, Premium, or a retainer, email <a href="mailto:robert@agentops.studio?subject=Rent%20roll%20quote">robert@agentops.studio</a> first. We clean the file you send. We do not log in to or change your property-management software, and results are for your review before use. Not accounting, tax, or legal advice.</p>
+    </div>
+  </section>
+
+  <!-- Rent-roll FAQ (added 2026-12-05). Cold emails to property managers link this page, so the
+       objections they raise are answered here instead of on the homepage. Every answer repeats only
+       what this page already states the rentroll profile does (no software logins, no merging, no
+       scanned images). Keep in sync with the FAQPage JSON-LD in the head. -->
+  <section id="rr-faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2>Rent-roll questions, answered</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Can I see it on my own file before paying?</summary>
+          <p>Yes. Send 20 rows (dummy or masked data is fine) to <a href="mailto:robert@agentops.studio?subject=Rent%20roll%20question">robert@agentops.studio</a> and we reply with a free before/after teardown. You decide after you have seen it.</p>
+        </details>
+        <details>
+          <summary>Which property-management software does this work with?</summary>
+          <p>Any system or spreadsheet that exports CSV or Excel with a header row. We clean the export you send. We do not log in to or change your property-management software; you import the cleaned file after review.</p>
+        </details>
+        <details>
+          <summary>Will you merge duplicate units or fix short payments?</summary>
+          <p>No. Duplicate units and tenants are pointed out on both rows and never merged. Short payments and overpayments are flagged for a person, never "fixed."</p>
+        </details>
+        <details>
+          <summary>Can you read a scanned or photographed rent roll?</summary>
+          <p>Not today. Send the CSV or Excel export from your system instead; that is what the cleanup reads.</p>
+        </details>
+        <details>
+          <summary>What if I manage several properties?</summary>
+          <p>One rent roll or tenant ledger export fits the $150 Starter. For several properties or a month of ledgers, email <a href="mailto:robert@agentops.studio?subject=Rent%20roll%20question">robert@agentops.studio</a> with the file and row counts first; Standard is $350, Premium $750, and a monthly retainer starts at $750/mo. The Square link only charges the $150 Starter.</p>
+        </details>
+      </div>
     </div>
   </section>
 

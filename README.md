@@ -182,6 +182,8 @@ Latest (2026-12-03): the homepage pricing section shows a collapsible SAMPLE quo
 
 ## Structured data (added 2026-11-29)
 
+2026-12-05: `/rent-roll/` also carries FAQPage JSON-LD that mirrors its visible #rr-faq section word for word; edit both together.
+
 - Homepage: `ProfessionalService` JSON-LD (offers) plus `FAQPage` JSON-LD built from the visible `#faq` entries. When you edit an FAQ answer, edit the matching `"text"` in the FAQPage block too (it must match the page). The Founding Bundle upkeep question is left out on purpose because that offer ends Dec 1, 2026.
 - `/job-cost/`, `/donor-list/`, `/rent-roll/`, `/mixed-currency/`: `Service` JSON-LD with the $150 Starter offer only. `/samples/`: `CollectionPage`. `/excel-formula-fix/`: its own offers and FAQ.
 - Check after an edit: every `application/ld+json` block must parse as JSON (`python3 -c` with `json.loads`), and the Rich Results Test at search.google.com/test/rich-results should show no errors.

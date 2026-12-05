@@ -6,6 +6,10 @@ Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom b
 
 ## 2026-12-05
 
+### Added
+
+- `/rent-roll/`: a rent-roll FAQ section (#rr-faq) answering the five questions property managers raise before sending a file (free 20-row teardown first, which software exports work, no merging or "fixing", no scanned images, multi-property pricing), plus matching FAQPage JSON-LD. The header FAQ link on that page now jumps to it. Answers repeat only what the page already says the rentroll profile does. Sitemap lastmod for /rent-roll/ set to 2026-12-05.
+
 ### Changed
 
 - Homepage "See the … tracker" buttons now open the matching LedgerWright product on https://ledgerwright.gumroad.com/ (Cash Flow, Bundle, Job-Cost). The Related sites "LedgerWright templates" link on the homepage, `/start/`, and `/dashboard-intake/` opens the shop at https://ledgerwright.gumroad.com/. Prices, labels, and other links are unchanged.
