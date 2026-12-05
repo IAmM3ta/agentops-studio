@@ -14,6 +14,7 @@ Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom b
 
 ### Changed
 
+- Homepage "See the … tracker" buttons now open the matching LedgerWright product on https://ledgerwright.gumroad.com/ (Cash Flow, Bundle, Job-Cost). The Related sites "LedgerWright templates" link on the homepage, `/start/`, and `/dashboard-intake/` opens the shop at https://ledgerwright.gumroad.com/. Those button labels and the template prices stay the same.
 - Homepage meta description, Open Graph description, and Twitter description still say From $150 and now also name the pay-after-preview formula fix from $10 at https://agentops.studio/excel-formula-fix/.
 - The footer link labeled "Terms" on the homepage and on `/terms/radar-desk/` is now "Radar Desk terms". It still points at `/terms/radar-desk/`.
 
