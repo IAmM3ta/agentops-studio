@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-05
+
+### Changed
+
+- Homepage "See the … tracker" buttons now open the matching LedgerWright product on https://ledgerwright.gumroad.com/ (Cash Flow, Bundle, Job-Cost). The Related sites "LedgerWright templates" link on the homepage, `/start/`, and `/dashboard-intake/` opens the shop at https://ledgerwright.gumroad.com/. Prices, labels, and other links are unchanged.
+
 ## 2026-12-04
 
 ### Changed
