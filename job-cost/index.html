@@ -70,6 +70,55 @@
   "offers": {"@type": "Offer", "name": "Spreadsheet Rescue Starter", "price": "150", "priceCurrency": "USD", "url": "https://square.link/u/rX4tuObB"}
 }
 </script>
+<!-- FAQPage JSON-LD (2026-12-06): keep in sync with the #jc-faq section below. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I see it on my own bills before paying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send a few bills or about 20 lines (dummy or masked data is fine) to robert@agentops.studio and we reply with a free before/after teardown. You decide after you have seen it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will you guess which job a bill belongs to?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A job is kept only when its name, number, PO, or site is written on the bill. Lines with no job are marked missing and listed in the report for you to assign by hand. A job is never picked from the vendor's name or from the bill next to it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does this work with QuickBooks or my job-costing software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We clean the bills you send and return a CSV and an Excel file with one row per bill line. We do not log in to or change your accounting or job-costing software; you review the file and import or copy it yourself."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you read scanned or photographed bills?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Text, CSV, Excel, and bills pasted from email are fine. Scanned images and PDFs without a text layer need a quote first, so email one page and we will tell you which it is."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if I have several jobs or a month of bills?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One messy pile of bills fits the $150 Starter. For several jobs or a month of bills, email robert@agentops.studio with roughly how many bills first; Standard is $350, Premium $750, and a monthly retainer starts at $750/mo. The Square link only charges the $150 Starter."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -91,7 +140,7 @@
         <li><a href="/#how">How it works</a></li>
         <li><a href="/#pricing">Pricing</a></li>
         <li><a href="#sample">Job-cost sample</a></li>
-        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="#jc-faq">FAQ</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
@@ -283,6 +332,39 @@
         <li><strong>Monthly retainer, from $750/mo:</strong> the same sort on a schedule, for example every month-end. Ask for a quote.</li>
       </ul>
       <p class="footnote">The Square link only charges the $150 Starter. For Standard, Premium, or a retainer, email <a href="mailto:robert@agentops.studio?subject=Job-cost%20quote">robert@agentops.studio</a> first. Results are for your review before use. Not accounting, tax, or legal advice.</p>
+    </div>
+  </section>
+
+  <!-- 2026-12-06: job-cost FAQ for contractors and construction bookkeepers (Foley, GC Group,
+       RAIR and similar prospects are in follow-up). Every answer repeats only what this page and the
+       jobcost profile already do: jobs kept only as written, no software logins, scans quoted first,
+       listed prices only. Keep in sync with the FAQPage JSON-LD in the head. -->
+  <section id="jc-faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2>Job-cost questions, answered</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Can I see it on my own bills before paying?</summary>
+          <p>Yes. Send a few bills or about 20 lines (dummy or masked data is fine) to <a href="mailto:robert@agentops.studio?subject=Job-cost%20question">robert@agentops.studio</a> and we reply with a free before/after teardown. You decide after you have seen it.</p>
+        </details>
+        <details>
+          <summary>Will you guess which job a bill belongs to?</summary>
+          <p>No. A job is kept only when its name, number, PO, or site is written on the bill. Lines with no job are marked missing and listed in the report for you to assign by hand. A job is never picked from the vendor's name or from the bill next to it.</p>
+        </details>
+        <details>
+          <summary>Does this work with QuickBooks or my job-costing software?</summary>
+          <p>We clean the bills you send and return a CSV and an Excel file with one row per bill line. We do not log in to or change your accounting or job-costing software; you review the file and import or copy it yourself.</p>
+        </details>
+        <details>
+          <summary>Can you read scanned or photographed bills?</summary>
+          <p>Text, CSV, Excel, and bills pasted from email are fine. Scanned images and PDFs without a text layer need a quote first, so email one page and we will tell you which it is.</p>
+        </details>
+        <details>
+          <summary>What if I have several jobs or a month of bills?</summary>
+          <p>One messy pile of bills fits the $150 Starter. For several jobs or a month of bills, email <a href="mailto:robert@agentops.studio?subject=Job-cost%20question">robert@agentops.studio</a> with roughly how many bills first; Standard is $350, Premium $750, and a monthly retainer starts at $750/mo. The Square link only charges the $150 Starter.</p>
+        </details>
+      </div>
     </div>
   </section>
 

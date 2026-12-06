@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-06
+
+### Added
+
+- `/job-cost/`: a job-cost FAQ section (#jc-faq) answering the five questions contractors and construction bookkeepers raise before sending bills (free before/after teardown first, jobs never guessed, QuickBooks/job-costing software via the exported file with no logins, scanned bills quoted first, several jobs or a month of bills priced by email first), plus matching FAQPage JSON-LD. The header FAQ link on that page now jumps to it. Sitemap lastmod for /job-cost/ set to 2026-12-06.
+
 ## 2026-12-05
 
 ### Added
