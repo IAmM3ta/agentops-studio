@@ -61,6 +61,63 @@
   "offers": {"@type": "Offer", "name": "Starter", "price": "150", "priceCurrency": "USD", "url": "https://square.link/u/rX4tuObB"}
 }
 </script>
+<!-- FAQPage structured data (added 2026-12-09). Must mirror the visible #bk-faq answers word for word. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I see it on a client file before paying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send 20 rows (dummy or masked data is fine) to robert@agentops.studio and we reply with a free before/after teardown within one business day. You decide after you have seen it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it go straight into QuickBooks or Xero?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, on purpose. We clean the export or pasted bills you send and never log in to or change QuickBooks, Xero, or any client system. Bills come back one row per line item, with the vendor, invoice number, date, and totals repeated on every row, so the file pivots and maps to an import. You import it after review."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I know no numbers were made up?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Anything the file does not say clearly stays blank and is flagged: a hedged amount, a quantity-times-price line that reads two ways, a bill with no total or date. The report lists every repair, every computed figure, and every blank left on purpose, and a person reviews every file before it comes back."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Some of my client's bills are in CAD or EUR. Is that a problem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Each bill keeps its own currency, and billed, open, and credit totals are reported separately for each currency. Nothing is converted, and EUR is never added to USD."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "We get files like this every month for several clients. How is that priced?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One client file or pile is the $150 Starter. Several files, a monthly batch, or scanned and photographed bills are quoted by email first: Standard $350, Premium $750, or a retainer from $750/mo. We confirm the amount before you pay."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is it OK to send client data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send only what the cleanup needs, and remove Social Security numbers, full card or bank numbers, and passwords first. Working copies are deleted within 14 days of delivery, or sooner if you ask, and we can sign your NDA."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -82,7 +139,7 @@
         <li><a href="/#how">How it works</a></li>
         <li><a href="/#pricing">Pricing</a></li>
         <li><a href="/samples/">Samples</a></li>
-        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="#bk-faq">FAQ</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
@@ -181,6 +238,40 @@
         <li><strong>Monthly retainer, from $750/mo:</strong> the same cleanup on a schedule, for a firm that gets these files every month. Ask for a quote.</li>
       </ul>
       <p class="footnote">The Square link only charges the $150 Starter. For Standard, Premium, or a retainer, email <a href="mailto:robert@agentops.studio?subject=Bookkeeper%20quote">robert@agentops.studio</a> first.</p>
+    </div>
+  </section>
+
+  <!-- Bookkeeper FAQ (added 2026-12-09). Answers repeat only what this page and the homepage already promise (export in, no logins, blank-and-flag, per-currency totals, listed prices, 14-day deletion, NDA). Keep the FAQPage JSON-LD in <head> word for word in sync. -->
+  <section id="bk-faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2>Bookkeeper questions, answered</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Can I see it on a client file before paying?</summary>
+          <p>Yes. Send 20 rows (dummy or masked data is fine) to <a href="mailto:robert@agentops.studio?subject=Bookkeeper%20question">robert@agentops.studio</a> and we reply with a free before/after teardown within one business day. You decide after you have seen it.</p>
+        </details>
+        <details>
+          <summary>Does it go straight into QuickBooks or Xero?</summary>
+          <p>No, on purpose. We clean the export or pasted bills you send and never log in to or change QuickBooks, Xero, or any client system. Bills come back one row per line item, with the vendor, invoice number, date, and totals repeated on every row, so the file pivots and maps to an import. You import it after review.</p>
+        </details>
+        <details>
+          <summary>How do I know no numbers were made up?</summary>
+          <p>Anything the file does not say clearly stays blank and is flagged: a hedged amount, a quantity-times-price line that reads two ways, a bill with no total or date. The report lists every repair, every computed figure, and every blank left on purpose, and a person reviews every file before it comes back.</p>
+        </details>
+        <details>
+          <summary>Some of my client&#x27;s bills are in CAD or EUR. Is that a problem?</summary>
+          <p>No. Each bill keeps its own currency, and billed, open, and credit totals are reported separately for each currency. Nothing is converted, and EUR is never added to USD.</p>
+        </details>
+        <details>
+          <summary>We get files like this every month for several clients. How is that priced?</summary>
+          <p>One client file or pile is the $150 Starter. Several files, a monthly batch, or scanned and photographed bills are quoted by email first: Standard $350, Premium $750, or a retainer from $750/mo. We confirm the amount before you pay.</p>
+        </details>
+        <details>
+          <summary>Is it OK to send client data?</summary>
+          <p>Send only what the cleanup needs, and remove Social Security numbers, full card or bank numbers, and passwords first. Working copies are deleted within 14 days of delivery, or sooner if you ask, and we can sign your NDA.</p>
+        </details>
+      </div>
     </div>
   </section>
 

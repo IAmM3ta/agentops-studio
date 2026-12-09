@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-09
+
+### Added
+
+- `/bookkeepers/`: a bookkeeper FAQ section (#bk-faq) answering the six questions bookkeepers and small accounting firms raise before sending a client file (free 20-row teardown first, QuickBooks/Xero via the export with no logins and one row per line item, nothing made up (blank-and-flag, every repair listed, person reviews), CAD/EUR bills totaled per currency and never converted, monthly multi-client work and scans quoted by email first at the listed prices, what client data to remove plus 14-day deletion and NDA), plus matching FAQPage JSON-LD. The header FAQ link on that page now jumps to it. Sitemap lastmod for /bookkeepers/ set to 2026-12-09.
+
 ## 2026-12-06
 
 ### Added
