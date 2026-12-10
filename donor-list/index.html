@@ -66,6 +66,63 @@
   "offers": {"@type": "Offer", "name": "Spreadsheet Rescue Starter", "price": "150", "priceCurrency": "USD", "url": "https://square.link/u/rX4tuObB"}
 }
 </script>
+<!-- FAQPage structured data (added 2026-12-10). Must mirror the visible #dn-faq answers word for word. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I see it on our donor list before paying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send 20 rows (dummy or masked data is fine) to robert@agentops.studio and we reply with a free before/after teardown within one business day. You decide after you have seen it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does it work with Bloomerang, DonorPerfect, or Little Green Light?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, through an export. Send the donor or gift list as CSV or Excel with the header row. We never log in to or change your donor database, and we do not import for you. You get back one row per source row with a receipt check and the reason for every row that is not ready, and you re-import after review."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will you merge our duplicate donors?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No, on purpose. Rows that look like the same person (same email, same name and address, or a common nickname such as Peggy for Margaret) share a match key with the reason, and different people at one address share a household key. Every row stays in the file, so you decide which record wins."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you send our year-end receipts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. We get the list ready for them: a row is marked receipt ready only with a donor name, an amount, a full gift date, a full mailing address, hard credit, and no open flag, and every other row lists what is missing. We do not write or send receipts or give tax advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to pledges, DAF grants, and soft credits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A pledge, a hedged amount such as \"$50 or $100?\", or two figures on one row is not booked as a gift. A row that mentions a DAF, a matching gift, \"on behalf of\", or \"recommended by\" is marked credit unclear for a person to decide. We never assign a soft credit ourselves."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Our list has thousands of donors. Who sees it, and what does it cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One donor or gift export is the $150 Starter. Several exports or a large list are quoted by email first: Standard $350, Premium $750, or a retainer from $750/mo, and we confirm the amount before you pay. Send only the columns the cleanup needs and leave out bank or card numbers. Working copies are deleted within 14 days of delivery, or sooner if you ask, and we can sign your NDA."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -87,7 +144,7 @@
         <li><a href="/#how">How it works</a></li>
         <li><a href="/#pricing">Pricing</a></li>
         <li><a href="#sample">Donor sample</a></li>
-        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="#dn-faq">FAQ</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
@@ -295,6 +352,40 @@
         <li><strong>Monthly retainer, from $750/mo:</strong> the same cleanup on a schedule, for example before each appeal or month-end. Ask for a quote.</li>
       </ul>
       <p class="footnote">The Square link only charges the $150 Starter. For Standard, Premium, or a retainer, email <a href="mailto:robert@agentops.studio?subject=Donor%20list%20quote">robert@agentops.studio</a> first. Results are for your review before use. Not accounting, tax, or legal advice.</p>
+    </div>
+  </section>
+
+  <!-- Donor/nonprofit FAQ (added 2026-12-10). Answers repeat only what this page already promises (export in, no logins or imports, never merged, receipt check not receipts, pledges/DAF/soft credits flagged, listed prices, 14-day deletion, NDA). Keep the FAQPage JSON-LD in <head> word for word in sync. -->
+  <section id="dn-faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2>Nonprofit questions, answered</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Can I see it on our donor list before paying?</summary>
+          <p>Yes. Send 20 rows (dummy or masked data is fine) to <a href="mailto:robert@agentops.studio?subject=Donor%20list%20question">robert@agentops.studio</a> and we reply with a free before/after teardown within one business day. You decide after you have seen it.</p>
+        </details>
+        <details>
+          <summary>Does it work with Bloomerang, DonorPerfect, or Little Green Light?</summary>
+          <p>Yes, through an export. Send the donor or gift list as CSV or Excel with the header row. We never log in to or change your donor database, and we do not import for you. You get back one row per source row with a receipt check and the reason for every row that is not ready, and you re-import after review.</p>
+        </details>
+        <details>
+          <summary>Will you merge our duplicate donors?</summary>
+          <p>No, on purpose. Rows that look like the same person (same email, same name and address, or a common nickname such as Peggy for Margaret) share a match key with the reason, and different people at one address share a household key. Every row stays in the file, so you decide which record wins.</p>
+        </details>
+        <details>
+          <summary>Can you send our year-end receipts?</summary>
+          <p>No. We get the list ready for them: a row is marked receipt ready only with a donor name, an amount, a full gift date, a full mailing address, hard credit, and no open flag, and every other row lists what is missing. We do not write or send receipts or give tax advice.</p>
+        </details>
+        <details>
+          <summary>What happens to pledges, DAF grants, and soft credits?</summary>
+          <p>A pledge, a hedged amount such as "$50 or $100?", or two figures on one row is not booked as a gift. A row that mentions a DAF, a matching gift, "on behalf of", or "recommended by" is marked credit unclear for a person to decide. We never assign a soft credit ourselves.</p>
+        </details>
+        <details>
+          <summary>Our list has thousands of donors. Who sees it, and what does it cost?</summary>
+          <p>One donor or gift export is the $150 Starter. Several exports or a large list are quoted by email first: Standard $350, Premium $750, or a retainer from $750/mo, and we confirm the amount before you pay. Send only the columns the cleanup needs and leave out bank or card numbers. Working copies are deleted within 14 days of delivery, or sooner if you ask, and we can sign your NDA.</p>
+        </details>
+      </div>
     </div>
   </section>
 

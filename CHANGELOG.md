@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-10
+
+### Added
+
+- `/donor-list/`: a nonprofit FAQ section (#dn-faq) answering the six questions nonprofits raise before sending a donor file in receipt season (free 20-row teardown first, Bloomerang/DonorPerfect/Little Green Light via the export with no logins or imports, duplicate donors and households never merged, receipt-ready check but no receipts written or sent and no tax advice, pledges/DAF grants/soft credits flagged and never decided for them, large lists quoted by email first at the listed prices plus 14-day deletion and NDA), plus matching FAQPage JSON-LD. The header FAQ link on that page now jumps to it. Sitemap lastmod for /donor-list/ set to 2026-12-10.
+
 ## 2026-12-09
 
 ### Added
