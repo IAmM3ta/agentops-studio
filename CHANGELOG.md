@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-11
+
+### Added
+
+- `/job-cost/`: two more FAQ answers in #jc-faq, with matching FAQPage JSON-LD (now seven questions): how jobs written several ways are grouped (only by an exact job number such as J-118, PO 2207, or Job #44, or identical text; the original text is kept on every line) and what each job cost (eight cost types, cost-by-job totals with credits subtracted, per currency, "at least" when a line can't be valued, ambiguous quantity x price flagged not computed; no estimates, budgets, or markup). Matches the jobcost profile and the desk's new contractor reply kit; no new claims, prices unchanged. Sitemap lastmod for /job-cost/ updated.
+
 ## 2026-12-10
 
 ### Added

@@ -70,7 +70,7 @@
   "offers": {"@type": "Offer", "name": "Spreadsheet Rescue Starter", "price": "150", "priceCurrency": "USD", "url": "https://square.link/u/rX4tuObB"}
 }
 </script>
-<!-- FAQPage JSON-LD (2026-12-06): keep in sync with the #jc-faq section below. -->
+<!-- FAQPage JSON-LD (2026-12-06, two questions added 2026-12-11): keep in sync with the #jc-faq section below. -->
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -106,6 +106,22 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Text, CSV, Excel, and bills pasted from email are fine. Scanned images and PDFs without a text layer need a quote first, so email one page and we will tell you which it is."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Our crews write the same job three different ways. Can you match them up?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Lines are grouped only when the job number matches exactly (J-118, PO 2207, Job #44), so \"J-118 Oakview addition\" and \"J-118\" count as the same job. A street address or a job name with no number groups only with the same text. Every line keeps the job exactly as it was written, so you can see why two lines were or were not put together."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it tell me what each job cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "From the bills you send, yes. Every line gets a cost type (materials, labor, equipment, subcontract, permit, freight, fee, or unclear), and the report adds cost-by-job totals with credits subtracted, each currency kept separate, and \"at least\" when a line could not be valued. A line where quantity times price is ambiguous is flagged, not computed. It does not compare against estimates or budgets, and it does not add your markup."
       }
     },
     {
@@ -359,6 +375,17 @@
         <details>
           <summary>Can you read scanned or photographed bills?</summary>
           <p>Text, CSV, Excel, and bills pasted from email are fine. Scanned images and PDFs without a text layer need a quote first, so email one page and we will tell you which it is.</p>
+        </details>
+        <!-- 2026-12-11: job-name grouping and cost-by-job answers, matching the desk's contractor
+             reply kit and the jobcost profile (grouping only by job id or identical text; no estimates,
+             budgets, or markup). -->
+        <details>
+          <summary>Our crews write the same job three different ways. Can you match them up?</summary>
+          <p>Lines are grouped only when the job number matches exactly (J-118, PO 2207, Job #44), so "J-118 Oakview addition" and "J-118" count as the same job. A street address or a job name with no number groups only with the same text. Every line keeps the job exactly as it was written, so you can see why two lines were or were not put together.</p>
+        </details>
+        <details>
+          <summary>Will it tell me what each job cost?</summary>
+          <p>From the bills you send, yes. Every line gets a cost type (materials, labor, equipment, subcontract, permit, freight, fee, or unclear), and the report adds cost-by-job totals with credits subtracted, each currency kept separate, and "at least" when a line could not be valued. A line where quantity times price is ambiguous is flagged, not computed. It does not compare against estimates or budgets, and it does not add your markup.</p>
         </details>
         <details>
           <summary>What if I have several jobs or a month of bills?</summary>
