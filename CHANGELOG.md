@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-12
+
+### Added
+
+- `/contact-list/`: a contact-list FAQ section (#cl-faq) with six questions venues, agencies, and real estate teams ask before sending a list (free 20-row teardown first; HubSpot/Mailchimp/CRM through an export with no logins, they import; "which emails work?" answered plainly as a format check with no mailbox or deliverability check; no lookups, repairs only from the same row; duplicates shown by match key and never merged; big multi-sheet lists quoted first at the listed prices, plus 14-day deletion and NDA), plus matching FAQPage JSON-LD. The header FAQ link on that page now jumps to it. Sitemap lastmod for /contact-list/ set to 2026-12-12. Matches the desk's new contact-list reply kit; prices unchanged.
+
 ## 2026-12-11
 
 ### Added

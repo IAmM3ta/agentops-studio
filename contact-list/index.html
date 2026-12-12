@@ -85,6 +85,63 @@
   }
 }
 </script>
+<!-- FAQPage JSON-LD (2026-12-12): keep in sync with the #cl-faq section below. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I see it on my own list before paying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send about 20 rows (dummy or masked data is fine) to robert@agentops.studio and we reply with a free before/after teardown. You decide after you have seen it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you put it straight into HubSpot, Mailchimp, or our CRM?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We work from an export, never a login. Send the list as CSV or Excel from your form tool, CRM, or spreadsheet, with the header row. You get back a clean CSV, one row per row you sent, and you import it yourself after a look. We never log in to or change your CRM or mailing tool."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Will it tell me which emails actually work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It checks how each address is written and marks it valid, repaired, suspect, or missing. It does not ping mailboxes or run a deliverability check, so a well-formed address can still bounce. Every broken or doubtful address is flagged before you import."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you look up missing emails or phone numbers?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. A repair is made only from what the same row already says, such as a doubled @ or an address written in that row's notes. Anything else is left as written and marked suspect or missing. We don't look people up or add data from outside your file."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens to people who are on the list twice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Every row gets a match key, so the same person on two or three rows (a sign-in sheet and a web form, say) shows the same key on each. Nothing is merged or deleted: every row you sent comes back and you decide which to keep."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "We have thousands of contacts across several sheets. What does that cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The $150 Starter covers one list of up to 90 rows, back within 48 hours. For several sheets or thousands of contacts, email roughly how many files and rows and we confirm the price before you pay: Standard $350, Premium $750, or a retainer from $750/mo. Please leave out health, card, bank, and Social Security details; working copies are deleted within 14 days, and we are glad to sign your NDA."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -106,7 +163,7 @@
         <li><a href="/#how">How it works</a></li>
         <li><a href="/#pricing">Pricing</a></li>
         <li><a href="#sample">Contact-list sample</a></li>
-        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="#cl-faq">FAQ</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
@@ -294,6 +351,42 @@
       <p class="footnote">A cell that starts like a spreadsheet formula (for example <code>=HYPERLINK(…)</code> typed into a web form) is never written back as a live formula, so opening the clean CSV in Excel can't run it. A junk row from a bad export ("info@", no name) is kept and flagged "no person on this row", not deleted.</p>
       <!-- Added 2026-12-02. True for THIS sample only: ledgerwright-desk LIVE-RUN.md, 17 Nov 2026 leads run. -->
       <p class="footnote">Checked against a live run: on November 17, 2026 we ran this same fictional lead sheet through the live model. All 47 rows came back, the same five emails were repaired from their own rows, the suspect addresses were left as written, the planted instruction was ignored, Marcus Bell's two rows were shown and not merged, Noah was kept apart from Tom, and 02/30 and "week of 5/4" were left empty. The live model labeled interest differently on six rows, which is why hot, warm, and cold are suggestions you can override. That is a check on this sample, not an accuracy rate on your file, which is why a person reviews every delivery.</p>
+    </div>
+  </section>
+
+  <!-- Contact-list FAQ (2026-12-12). Answers repeat only what the leads flow already does: export in, no CRM
+       logins, repairs only from the same row, no lookups, no deliverability check, duplicates shown by match key
+       and never merged, listed prices only. Keep in sync with the FAQPage JSON-LD in the head. -->
+  <section id="cl-faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2>Contact-list questions, answered</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Can I see it on my own list before paying?</summary>
+          <p>Yes. Send about 20 rows (dummy or masked data is fine) to <a href="mailto:robert@agentops.studio?subject=Contact%20list%20question">robert@agentops.studio</a> and we reply with a free before/after teardown. You decide after you have seen it.</p>
+        </details>
+        <details>
+          <summary>Can you put it straight into HubSpot, Mailchimp, or our CRM?</summary>
+          <p>We work from an export, never a login. Send the list as CSV or Excel from your form tool, CRM, or spreadsheet, with the header row. You get back a clean CSV, one row per row you sent, and you import it yourself after a look. We never log in to or change your CRM or mailing tool.</p>
+        </details>
+        <details>
+          <summary>Will it tell me which emails actually work?</summary>
+          <p>It checks how each address is written and marks it valid, repaired, suspect, or missing. It does not ping mailboxes or run a deliverability check, so a well-formed address can still bounce. Every broken or doubtful address is flagged before you import.</p>
+        </details>
+        <details>
+          <summary>Do you look up missing emails or phone numbers?</summary>
+          <p>No. A repair is made only from what the same row already says, such as a doubled @ or an address written in that row's notes. Anything else is left as written and marked suspect or missing. We don't look people up or add data from outside your file.</p>
+        </details>
+        <details>
+          <summary>What happens to people who are on the list twice?</summary>
+          <p>Every row gets a match key, so the same person on two or three rows (a sign-in sheet and a web form, say) shows the same key on each. Nothing is merged or deleted: every row you sent comes back and you decide which to keep.</p>
+        </details>
+        <details>
+          <summary>We have thousands of contacts across several sheets. What does that cost?</summary>
+          <p>The $150 Starter covers one list of up to 90 rows, back within 48 hours. For several sheets or thousands of contacts, email roughly how many files and rows and we confirm the price before you pay: Standard $350, Premium $750, or a retainer from $750/mo. Please leave out health, card, bank, and Social Security details; working copies are deleted within 14 days, and we are glad to sign your NDA.</p>
+        </details>
+      </div>
     </div>
   </section>
 
