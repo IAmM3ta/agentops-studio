@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-13
+
+### Added
+
+- `/mixed-currency/`: a mixed-currency FAQ section (#fx-faq) with six questions importers, agencies, and online shops ask before sending foreign-supplier bills (free 20-bill teardown first; "convert to USD?" answered no, totals per currency, no invented rate; European 1.450,00 amounts read and noted on the row; a bare $ kept as CAD only when CAD is written, with the plain limit that a bill with no currency is booked as USD and not flagged; deposits subtracted and credit notes kept negative in their own currency, never netted across currencies; monthly stacks quoted first at the listed prices, scans quoted first, 14-day deletion and NDA), plus matching FAQPage JSON-LD. The header FAQ link on that page now jumps to it. Sitemap lastmod for /mixed-currency/ set to 2026-12-13. Matches the desk's new mixed-currency reply kit; prices unchanged.
+
 ## 2026-12-12
 
 ### Added

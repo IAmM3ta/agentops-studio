@@ -76,6 +76,63 @@
   }
 }
 </script>
+<!-- FAQPage JSON-LD (2026-12-13): keep in sync with the #fx-faq section below. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I see it on my own bills before paying?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Send about 20 bills or rows (dummy or masked data is fine) to robert@agentops.studio and we reply with a free before/after teardown. You decide after you have seen it."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you convert everything to USD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Each bill keeps the currency it was billed in, and billed, open, and credit totals are reported separately for each currency. Nothing is converted or added across currencies, so no made-up exchange rate ends up in your books. You or your bookkeeper apply the rate you actually paid."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Our European suppliers write amounts like 1.450,00. Is that handled?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. An amount written 1.450,00 EUR is read as 1,450.00 EUR, and the row says so in its notes so you can check the reading against the bill. Prices or day rates that are not written on the bill stay blank; only the amounts on the bill are used."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Some Canadian bills just use a $ sign. Will they be counted as USD?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "When the bill says CAD anywhere, for example $612.50 CAD, it stays Canadian dollars and the row notes that the $ is not USD. One limit: a bill with no currency written anywhere is booked as USD and is not flagged. Tell us which vendors bill in CAD, or check the currency column before you rely on a total."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What about deposits and credit notes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A deposit written on a bill is subtracted from that bill's balance, with a note on when and how it was paid. A credit note stays as its own row with a negative balance in its own currency and is never netted against a bill in another currency. The report lists credits still to be applied."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "We get a few hundred foreign bills a month. What does that cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "One spreadsheet or one short stack of bills is the $150 Starter, back within 48 hours. For a monthly stack, email roughly how many bills and which currencies and we confirm the price before you pay: Standard is $350, Premium $750, and a monthly retainer starts at $750/mo. Scanned bills with no text layer are quoted first. Please remove full bank or card numbers; working copies are deleted within 14 days and we are glad to sign your NDA."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -97,7 +154,7 @@
         <li><a href="/#how">How it works</a></li>
         <li><a href="/#pricing">Pricing</a></li>
         <li><a href="#sample">Currency sample</a></li>
-        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="#fx-faq">FAQ</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
@@ -257,6 +314,43 @@
         </article>
       </div>
       <p class="footnote">We do not convert currencies, apply exchange rates, or post entries to your accounting software. If a bill doesn't show its currency, check the currency column on that row before you rely on the total.</p>
+    </div>
+  </section>
+
+  <!-- Mixed-currency FAQ (2026-12-13). Answers repeat only what the invoices flow already does: totals per
+       currency, nothing converted, European formats read and noted, CAD kept only when written (no-currency
+       bills are booked as USD and not flagged, stated plainly), credits never netted across currencies, listed
+       prices only. Keep in sync with the FAQPage JSON-LD in the head and the desk's reply_kit/mixed-currency-*. -->
+  <section id="fx-faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2>Mixed-currency questions, answered</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Can I see it on my own bills before paying?</summary>
+          <p>Yes. Send about 20 bills or rows (dummy or masked data is fine) to <a href="mailto:robert@agentops.studio?subject=Mixed-currency%20question">robert@agentops.studio</a> and we reply with a free before/after teardown. You decide after you have seen it.</p>
+        </details>
+        <details>
+          <summary>Can you convert everything to USD?</summary>
+          <p>No. Each bill keeps the currency it was billed in, and billed, open, and credit totals are reported separately for each currency. Nothing is converted or added across currencies, so no made-up exchange rate ends up in your books. You or your bookkeeper apply the rate you actually paid.</p>
+        </details>
+        <details>
+          <summary>Our European suppliers write amounts like 1.450,00. Is that handled?</summary>
+          <p>Yes. An amount written 1.450,00 EUR is read as 1,450.00 EUR, and the row says so in its notes so you can check the reading against the bill. Prices or day rates that are not written on the bill stay blank; only the amounts on the bill are used.</p>
+        </details>
+        <details>
+          <summary>Some Canadian bills just use a $ sign. Will they be counted as USD?</summary>
+          <p>When the bill says CAD anywhere, for example $612.50 CAD, it stays Canadian dollars and the row notes that the $ is not USD. One limit: a bill with no currency written anywhere is booked as USD and is not flagged. Tell us which vendors bill in CAD, or check the currency column before you rely on a total.</p>
+        </details>
+        <details>
+          <summary>What about deposits and credit notes?</summary>
+          <p>A deposit written on a bill is subtracted from that bill's balance, with a note on when and how it was paid. A credit note stays as its own row with a negative balance in its own currency and is never netted against a bill in another currency. The report lists credits still to be applied.</p>
+        </details>
+        <details>
+          <summary>We get a few hundred foreign bills a month. What does that cost?</summary>
+          <p>One spreadsheet or one short stack of bills is the $150 Starter, back within 48 hours. For a monthly stack, email roughly how many bills and which currencies and we confirm the price before you pay: Standard is $350, Premium $750, and a monthly retainer starts at $750/mo. Scanned bills with no text layer are quoted first. Please remove full bank or card numbers; working copies are deleted within 14 days and we are glad to sign your NDA.</p>
+        </details>
+      </div>
     </div>
   </section>
 
