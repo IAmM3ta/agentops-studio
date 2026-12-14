@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-14
+
+### Added
+
+- `/excel-formula-fix/`: a small-business FAQ section (#ff-faq) with six questions owners and ops people ask before sending a broken sheet (free look first: one problem in 20 rows free, PREVIEW screenshots, $10/$25/$50 paid only after the preview; what breaks are fixed, including #REF!, #N/A lookups, #VALUE!/#DIV/0!/#SPILL!, SUMIFS that miss rows, dates as text, IMPORTRANGE and links to another workbook re-pointed when the source is sent; no Microsoft 365/OneDrive/Google logins, a copy or view-only link, worked on as a copy; nothing made up, the formula is fixed and a value is never typed over it, missing lookup values and gone links named instead; bigger workbooks quoted first, $150 Starter, Standard $350, Premium $750, retainer from $750/mo by email first; data handling, person reviews every file, 7-day deletion, NDA), appended to the page's existing FAQPage JSON-LD (now 12 questions). The header FAQ link on that page now jumps to it. Sitemap lastmod for /excel-formula-fix/ set to 2026-12-14. Matches the desk's new formula-fix reply kit; prices and Square links unchanged.
+
 ## 2026-12-13
 
 ### Added

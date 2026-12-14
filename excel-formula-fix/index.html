@@ -147,6 +147,54 @@
       "@type": "Answer",
       "text": "The LedgerWright Cash Flow & Bookkeeping Tracker and Job-Cost Tracker are $14 each (both for $24), instant download, Excel and Google Sheets."
      }
+    },
+    {
+     "@type": "Question",
+     "name": "I run a small business. Can someone look at my sheet before I pay anything?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Email the file, or a Google Sheets link set to view-only, to robert@agentops.studio and say what is broken and what it should do. One problem in up to 20 rows is fixed free. For anything else you get screenshots of the fixed sheet working, marked PREVIEW, and you pay only if they show what you asked for: $10 small fix, $25 full sheet, $50 dashboard or tracker. If not, you owe nothing."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What kinds of formula breaks do you fix?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "#REF! after rows, columns, or tabs were moved or deleted; #N/A from VLOOKUP, XLOOKUP, or INDEX/MATCH (extra spaces, numbers stored as text, a range that stops short); #VALUE!, #DIV/0!, #SPILL! and circular references; SUMIFS or COUNTIFS totals that miss rows; dates that are really text; Google Sheets ARRAYFORMULA, QUERY, FILTER and IMPORTRANGE; and links to another workbook that stopped updating, re-pointed when you send the source file."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you need our Microsoft 365, OneDrive, or Google login?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. We never log in to your accounts. Send a copy of the workbook, or a Google Sheets link set to \"Anyone with the link can view\". The fix is done on a copy, and the fixed file comes back with a \"What changed\" tab so you decide whether it replaces yours."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Will you just make the totals match?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "We fix the formula, not the number. If a SUMIFS is off, we find the rows it misses and list every change on the \"What changed\" tab: cell, before, after, why. We never type a value over a formula to make a total match. If a lookup value is not in the other table, or a link points to a workbook that no longer exists, we tell you which cells instead of making numbers up."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Our workbook has a lot of tabs and several files. What does that cost?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Several tabs or files is usually the $150 Spreadsheet Rescue Starter, back within 48 hours, paid only after you see the preview. Anything bigger gets a fixed quote before any work: email roughly how many tabs, files, and rows and what is broken. Standard is $350, Premium $750, and a monthly retainer starts at $750/mo; for those, email first and we confirm the price and timing before you pay anything."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who sees the file, and how long do you keep it?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Your file is used for your fix and nothing else. Dummy data is fine for the free fix. Remove Social Security numbers and full card or bank numbers before sending. The work may be AI-assisted, and a person reviews every file before it goes back. Files are deleted 7 days after delivery, and we are glad to sign your NDA."
+     }
     }
    ]
   }
@@ -174,7 +222,7 @@
         <li><a href="/#how">How it works</a></li>
         <li><a href="/#pricing">Pricing</a></li>
         <li><a href="#how-it-works">Pay after preview</a></li>
-        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="#ff-faq">FAQ</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
@@ -315,6 +363,42 @@
         <details>
           <summary>I just need a ready-made tracker, not a fix.</summary>
           <p>The LedgerWright Cash Flow &amp; Bookkeeping Tracker and Job-Cost Tracker are $14 each (both for $24), instant download, Excel and Google Sheets.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Small-business FAQ (2026-12-14): free look first, what breaks, no logins, nothing made up,
+       bigger workbooks quoted first, data handling. Keep in sync with the FAQPage JSON-LD in <head>
+       (the six questions appended after the general ones). Prices match #prices and the homepage. -->
+  <section id="ff-faq">
+    <div class="wrap">
+      <p class="kicker">FAQ for small businesses</p>
+      <h2>Before you send the sheet</h2>
+      <div class="faq-list">
+        <details>
+          <summary>I run a small business. Can someone look at my sheet before I pay anything?</summary>
+          <p>Yes. Email the file, or a Google Sheets link set to view-only, to <a href="mailto:robert@agentops.studio">robert@agentops.studio</a> and say what is broken and what it should do. One problem in up to 20 rows is fixed free. For anything else you get screenshots of the fixed sheet working, marked PREVIEW, and you pay only if they show what you asked for: $10 small fix, $25 full sheet, $50 dashboard or tracker. If not, you owe nothing.</p>
+        </details>
+        <details>
+          <summary>What kinds of formula breaks do you fix?</summary>
+          <p>#REF! after rows, columns, or tabs were moved or deleted; #N/A from VLOOKUP, XLOOKUP, or INDEX/MATCH (extra spaces, numbers stored as text, a range that stops short); #VALUE!, #DIV/0!, #SPILL! and circular references; SUMIFS or COUNTIFS totals that miss rows; dates that are really text; Google Sheets ARRAYFORMULA, QUERY, FILTER and IMPORTRANGE; and links to another workbook that stopped updating, re-pointed when you send the source file.</p>
+        </details>
+        <details>
+          <summary>Do you need our Microsoft 365, OneDrive, or Google login?</summary>
+          <p>No. We never log in to your accounts. Send a copy of the workbook, or a Google Sheets link set to "Anyone with the link can view". The fix is done on a copy, and the fixed file comes back with a "What changed" tab so you decide whether it replaces yours.</p>
+        </details>
+        <details>
+          <summary>Will you just make the totals match?</summary>
+          <p>We fix the formula, not the number. If a SUMIFS is off, we find the rows it misses and list every change on the "What changed" tab: cell, before, after, why. We never type a value over a formula to make a total match. If a lookup value is not in the other table, or a link points to a workbook that no longer exists, we tell you which cells instead of making numbers up.</p>
+        </details>
+        <details>
+          <summary>Our workbook has a lot of tabs and several files. What does that cost?</summary>
+          <p>Several tabs or files is usually the $150 Spreadsheet Rescue Starter, back within 48 hours, paid only after you see the preview. Anything bigger gets a fixed quote before any work: email roughly how many tabs, files, and rows and what is broken. Standard is $350, Premium $750, and a monthly retainer starts at $750/mo; for those, email first and we confirm the price and timing before you pay anything.</p>
+        </details>
+        <details>
+          <summary>Who sees the file, and how long do you keep it?</summary>
+          <p>Your file is used for your fix and nothing else. Dummy data is fine for the free fix. Remove Social Security numbers and full card or bank numbers before sending. The work may be AI-assisted, and a person reviews every file before it goes back. Files are deleted 7 days after delivery, and we are glad to sign your NDA.</p>
         </details>
       </div>
     </div>
