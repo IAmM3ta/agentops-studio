@@ -164,7 +164,9 @@ The A lookup should list the four addresses above. The CNAME lookup should end a
 
 This repo follows a daily-commit practice. When you change the site, add a dated entry at the top of `CHANGELOG.md` for that day, then commit. Newest entries go first. One entry can cover several commits made on the same day.
 
-Latest (2026-12-14): `/excel-formula-fix/` has a six-question small-business FAQ (#ff-faq) appended to its FAQPage JSON-LD; keep the two in sync, and keep answers to what the page offers (free 20-row fix, PREVIEW before paying, no logins, never a value typed over a formula, bigger workbooks quoted first, 7-day deletion, listed prices).
+Latest (2026-12-15): `404.html` lists every topic page under "Looking for one of these?"; when a topic page is added or renamed, update that list along with `sitemap.xml`.
+
+Previous (2026-12-14): `/excel-formula-fix/` has a six-question small-business FAQ (#ff-faq) appended to its FAQPage JSON-LD; keep the two in sync, and keep answers to what the page offers (free 20-row fix, PREVIEW before paying, no logins, never a value typed over a formula, bigger workbooks quoted first, 7-day deletion, listed prices).
 
 Previous Latest (2026-12-13): `/mixed-currency/` has a six-question FAQ (#fx-faq) with matching FAQPage JSON-LD; keep the two in sync, and keep answers to what the invoices flow does (per-currency totals, never converted, no-currency bills booked as USD unflagged, credits never netted across currencies, listed prices).
 

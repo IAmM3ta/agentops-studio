@@ -1171,3 +1171,14 @@ section {
 .intake-form .row { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
 .intake-form .choice { font-weight: 400; display: flex; gap: 8px; align-items: baseline; margin: 6px 0; }
 .pay-row { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+
+/* 404 recovery links (2026-12-15): a short list of the topic pages under the buttons. */
+.missing-heading {
+  margin-top: 2.5rem;
+  font-size: 1.15rem;
+}
+.missing-links {
+  margin: 0.75rem 0 0;
+  padding-left: 1.2rem;
+  line-height: 1.9;
+}

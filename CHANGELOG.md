@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-15
+
+### Added
+
+- `404.html`: a "Looking for one of these?" list under the homepage/contact buttons with links to every topic page (/excel-formula-fix/, /rent-roll/, /bookkeepers/, /contact-list/, /donor-list/, /job-cost/, /mixed-currency/, /dashboard-intake/, /samples/), so a mistyped or old link from an email or reply lands one click from the right sample instead of a dead end. Plain links only; no new claims, prices, or payment links. Two small rules in `css/styles.css` (`.missing-heading`, `.missing-links`). 404 stays out of the sitemap.
+
 ## 2026-12-14
 
 ### Added
