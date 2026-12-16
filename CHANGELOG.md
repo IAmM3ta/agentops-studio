@@ -4,6 +4,22 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-16
+
+### Added
+
+- `/dash/` redirects to `/dashboard-intake/` (the short path was a 404). `/pricing/` redirects to `/#pricing` and `/teardown/` redirects to `/#teardown`. All three are `noindex` and left out of the sitemap. The header still links the homepage sections directly.
+- Homepage `#radar-desk`: a $19 one-time Radar Desk card for https://ledgerwright.gumroad.com/l/onowsu. Checked live the same day (HTTP 200, title "Radar Desk: Attention-Theme Outcome Record + Methodology (Nov 21 – Dec 3, 2026)", price $19). Copy stays research-only: not investment advice, no picks, no positions. This is the one-time pack, not the $19/month briefing in the terms.
+- `sitemap.xml` lists https://agentops.studio/terms/radar-desk/.
+- `/start/` now has Open Graph and Twitter card tags. It stays `noindex`.
+
+### Changed
+
+- Founding Bundle ($295) is off the homepage and out of the offer JSON-LD. The page and the checkout both said the window ran through December 9, 2026, and today is past that. `/start/` and the `#upkeep` answer still tell someone who already paid what they get. Square was still accepting the $295 link on this date; turning that link off is a Square dashboard step, not a file in this repo. Custom Build ($500, $250 deposit), Starter $150, Standard $350, Premium $750, retainer from $750/mo, dashboards $750 / $1,500, formula fix $10 / $25 / $50, and the template prices are unchanged.
+- Homepage meta, Open Graph, and Twitter descriptions still say From $150 and now also say a broken formula can be seen fixed before you pay, from $10.
+- The footer link labeled "Terms" on the homepage and on `/terms/radar-desk/` is now "Radar Desk terms". It still points at `/terms/radar-desk/`.
+- `404.html` recovery list adds Pricing and the free teardown.
+
 ## 2026-12-15
 
 ### Added

@@ -13,6 +13,10 @@ This repository is the website only. It is plain HTML and CSS, served free from 
 | `index.html` | The whole marketing page: hero, how it works, services and pricing, sample, FAQ, contact |
 | `404.html` | Page shown for unknown addresses |
 | `dashboard-intake/index.html` | Ops Dashboard Build intake (`/dashboard-intake/`): Starter $750 / Pro $1,500 pay buttons and a no-backend form that opens a prefilled email. In the sitemap |
+| `dash/index.html` | Short address `/dash/` that redirects to `/dashboard-intake/`. `noindex`, not in the sitemap |
+| `pricing/index.html` | Short address `/pricing/` that redirects to `/#pricing`. `noindex`, not in the sitemap. The nav still uses `/#pricing` so the click stays on the page |
+| `teardown/index.html` | Short address `/teardown/` that redirects to `/#teardown`. `noindex`, not in the sitemap |
+| `terms/radar-desk/index.html` | Radar Desk terms (`/terms/radar-desk/`). In the sitemap. The footer calls the link "Radar Desk terms" so it is not read as the terms for Spreadsheet Rescue |
 | `rent-roll/index.html` | Rent-roll page for property managers (`/rent-roll/`, added 2026-11-23): what the LedgerWright `rentroll` profile checks, a fictional SAMPLE before/after, pricing, contact. In the sitemap. Keep claims in sync with the profile |
 | `mixed-currency/index.html` | Mixed-currency bills page (`/mixed-currency/`, added 2026-11-25): per-currency totals with no conversion, a fictional SAMPLE before/after in USD, CAD, EUR, and GBP, pricing, contact. In the sitemap. Keep claims in sync with the engine's per-currency totals |
 | `donor-list/index.html` | Donor-list page (`/donor-list/`, added 2026-11-26): nonprofit donor and gift list cleanup before year-end receipts, a fictional SAMPLE before/after from the engine's donors profile, pricing, contact, Service JSON-LD. In the sitemap. Keep claims in sync with the engine's `donors` profile |
@@ -26,7 +30,7 @@ This repository is the website only. It is plain HTML and CSS, served free from 
 | `assets/apple-touch-icon.png` | Icon for phones saving the site to the home screen |
 | `assets/og.png` | Image used when the link is shared (1200×630) |
 | `favicon.ico` | Fallback icon requested at the site root |
-| `sitemap.xml` | Sitemap: homepage, `/dashboard-intake/`, `/rent-roll/`, `/mixed-currency/` (added 2026-11-25), `/donor-list/` (added 2026-11-26), `/job-cost/` (added 2026-11-27), `/samples/` (added 2026-11-28), `/bookkeepers/`, `/contact-list/` (added 2026-12-02), and `/excel-formula-fix/` (`/start/` is noindex and left out) |
+| `sitemap.xml` | Sitemap: homepage, `/dashboard-intake/`, `/rent-roll/`, `/mixed-currency/`, `/donor-list/`, `/job-cost/`, `/samples/`, `/bookkeepers/`, `/contact-list/`, `/excel-formula-fix/`, and `/terms/radar-desk/` (added 2026-12-16). `/start/`, `/dash/`, `/pricing/`, and `/teardown/` are noindex and left out |
 | `robots.txt` | Crawler rules, points at the sitemap |
 | `CNAME` | Custom domain. The file contains exactly `agentops.studio` |
 | `.github/workflows/pages.yml` | Deploys the site to GitHub Pages on every push to `main` |
@@ -91,7 +95,7 @@ Package blurbs (what "a short stack" or "a larger desk" means) are the public de
 1. Buyer clicks **Pay / Book** and pays $150 on the Square payment link.
 2. Square redirects to **`https://agentops.studio/start/`**. This needs one setting in Square Dashboard: Payments > Payment links > (the Spreadsheet Rescue link) > Edit > *Redirect to a website after checkout* = `https://agentops.studio/start/`. Square's help notes some link types only offer the redirect in the Dashboard; if the existing link does not show the toggle, create a new "Collect a payment" link for $150 with the redirect on, then replace every `square.link` URL in this repo.
 3. `/start/` tells the buyer to email the file to `robert@agentops.studio` with a prefilled subject (`Rescue intake - <name on Square receipt>`) and four questions. GitHub Pages cannot accept uploads, which is why intake is email, not a form.
-4. The $295 Founding Bundle (https://square.link/u/gGVNbm1B) and $250 Custom Build deposit (https://square.link/u/tVo4GYpe) redirect to the homepage root; the red "Just paid?" strip at the top of `index.html` sends those buyers to `/start/`. Remove the Founding Bundle line after Dec 1 or 5 clients.
+4. As of 2026-12-16 every live Square link on the site, including the $250 Custom Build deposit (https://square.link/u/tVo4GYpe), redirects to `/start/`. The red "Just paid?" strip on the homepage still points there. The $295 Founding Bundle (https://square.link/u/gGVNbm1B) was taken off the page on 2026-12-16 because its own copy said "through December 9, 2026." Square was still accepting that $295 payment on the check date. Turn that link off in the Square dashboard. Do not put it back on the site. People who already paid still have instructions on `/start/` and in the `#upkeep` FAQ.
 5. The homepage FAQ "I already paid. How do I send my file?" and the pricing footnote link to `/start/` for buyers who skip the redirect.
 
 Keep the scope line on `/start/` (one source, about 200 rows or 25 documents, 1 revision, no advice, no live QuickBooks/Xero edits) in sync with the Starter card and the private delivery playbook.
@@ -101,12 +105,13 @@ Keep the scope line on `/start/` (one source, about 200 rows or 25 documents, 1 
 - Homepage section `#dashboards` (nav link "Dashboards"): Starter $750 (1 page, up to 8 KPIs) and Pro $1,500 (up to 3 pages, 20 KPIs, weekly auto-refresh); 5 to 7 business days, 1 revision, up to 3 client-exported sources, no calls.
 - Square links: Starter https://square.link/u/GcJ8BigP, Pro https://square.link/u/XYZYaCqO. Both redirect to `/start/`, which has an "Ops Dashboard" card pointing to `/dashboard-intake/`.
 - `/dashboard-intake/` cannot receive posts or files (GitHub Pages is static). On submit, an inline script builds a plain-text email to the intake address, and the buyer attaches exports in their mail app. Answers over about 1,700 characters are copied to the clipboard instead of going into the mailto URL.
+- `/dash/` is a static redirect to `/dashboard-intake/` (`dash/index.html`: instant replace, meta refresh, and a plain link). It is noindex and not in the sitemap.
 - Keep prices in three places in sync: the `#dashboards` cards, the JSON-LD offers "Ops Dashboard Build, Starter/Pro", and `/dashboard-intake/`.
 
 ## LedgerWright templates (added 2026-11-23)
 
 - Footer on the homepage, `/start/`, and `/dashboard-intake/`: a "Related sites" list to LedgerWright templates and MORPHOS. Do not add a parent-brand line or a link that ties the business to a person.
-- `index.html#templates` (between `#dashboards` and `#sample`): teaser for the do-it-yourself templates (Cash Flow $14, Bundle $24, Job-Cost $14). Each card has a "Buy on Gumroad" button and a "See the … tracker" link to the same product (Cash Flow https://ledgerwright.gumroad.com/l/cashflow-tracker, Bundle https://ledgerwright.gumroad.com/l/ledgerwright-bundle, Job-Cost https://ledgerwright.gumroad.com/l/job-cost-tracker). The Related sites "LedgerWright templates" link on the homepage, `/start/`, and `/dashboard-intake/` opens https://ledgerwright.gumroad.com/. These are not the Square Spreadsheet Rescue / dashboard links; do not place template Gumroad buttons next to those Square checkouts. Prices stay $14 / $24 / $14. GitHub Pages publishes only from `main`.
+- `index.html#templates` (between `#dashboards` and `#radar-desk`): teaser for the do-it-yourself templates (Cash Flow $14, Bundle $24, Job-Cost $14). Each card has a "Buy on Gumroad" button and a "See the … tracker" link to the same product (Cash Flow https://ledgerwright.gumroad.com/l/cashflow-tracker, Bundle https://ledgerwright.gumroad.com/l/ledgerwright-bundle, Job-Cost https://ledgerwright.gumroad.com/l/job-cost-tracker). The Related sites "LedgerWright templates" link on the homepage, `/start/`, and `/dashboard-intake/` opens https://ledgerwright.gumroad.com/. These are not the Square Spreadsheet Rescue / dashboard links; do not place template Gumroad buttons next to those Square checkouts. Prices stay $14 / $24 / $14. GitHub Pages publishes only from `main`.
 - As of 2026-11-24, homepage `makesOffer` also lists the three Gumroad templates (same names, prices, and URLs as the `#templates` buttons). Square service offers stay in that list too. JSON-LD has no `parentOrganization`.
 - Social preview meta (2026-11-24): homepage and `/rent-roll/` have `twitter:image:alt` matching `og:image:alt`. `/dashboard-intake/` has Open Graph and Twitter card tags (it previously had none).
 
@@ -164,7 +169,9 @@ The A lookup should list the four addresses above. The CNAME lookup should end a
 
 This repo follows a daily-commit practice. When you change the site, add a dated entry at the top of `CHANGELOG.md` for that day, then commit. Newest entries go first. One entry can cover several commits made on the same day.
 
-Latest (2026-12-15): `404.html` lists every topic page under "Looking for one of these?"; when a topic page is added or renamed, update that list along with `sitemap.xml`.
+Latest (2026-12-16): `/pricing/`, `/teardown/`, and `/dash/` are real pages (the first two jump to the homepage sections, `/dash/` jumps to `/dashboard-intake/`). The $295 Founding Bundle is off the page because its window ended December 9, 2026. Homepage `#radar-desk` sells the $19 one-time pack. `/terms/radar-desk/` is in the sitemap.
+
+Previous (2026-12-15): `404.html` lists every topic page under "Looking for one of these?"; when a topic page is added or renamed, update that list along with `sitemap.xml`.
 
 Previous (2026-12-14): `/excel-formula-fix/` has a six-question small-business FAQ (#ff-faq) appended to its FAQPage JSON-LD; keep the two in sync, and keep answers to what the page offers (free 20-row fix, PREVIEW before paying, no logins, never a value typed over a formula, bigger workbooks quoted first, 7-day deletion, listed prices).
 
@@ -194,6 +201,6 @@ Previous (2026-12-10): `/donor-list/` has a six-question FAQ (#dn-faq) with matc
 
 2026-12-05: `/rent-roll/` also carries FAQPage JSON-LD that mirrors its visible #rr-faq section word for word; edit both together.
 
-- Homepage: `ProfessionalService` JSON-LD (offers) plus `FAQPage` JSON-LD built from the visible `#faq` entries. When you edit an FAQ answer, edit the matching `"text"` in the FAQPage block too (it must match the page). The Founding Bundle upkeep question is left out on purpose because that offer ends Dec 1, 2026.
+- Homepage: `ProfessionalService` JSON-LD (offers) plus `FAQPage` JSON-LD built from the visible `#faq` entries. When you edit an FAQ answer, edit the matching `"text"` in the FAQPage block too (it must match the page). The Founding Bundle upkeep question stays out of that block. New sales closed December 9, 2026; the visible answer is only for people who already paid.
 - `/job-cost/`, `/donor-list/`, `/rent-roll/`, `/mixed-currency/`: `Service` JSON-LD with the $150 Starter offer only. `/samples/`: `CollectionPage`. `/excel-formula-fix/`: its own offers and FAQ.
 - Check after an edit: every `application/ld+json` block must parse as JSON (`python3 -c` with `json.loads`), and the Rich Results Test at search.google.com/test/rich-results should show no errors.
