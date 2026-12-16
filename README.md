@@ -169,7 +169,9 @@ The A lookup should list the four addresses above. The CNAME lookup should end a
 
 This repo follows a daily-commit practice. When you change the site, add a dated entry at the top of `CHANGELOG.md` for that day, then commit. Newest entries go first. One entry can cover several commits made on the same day.
 
-Latest (2026-12-16): `/pricing/`, `/teardown/`, and `/dash/` are real pages (the first two jump to the homepage sections, `/dash/` jumps to `/dashboard-intake/`). The $295 Founding Bundle is off the page because its window ended December 9, 2026. Homepage `#radar-desk` sells the $19 one-time pack. `/terms/radar-desk/` is in the sitemap.
+Latest (2026-12-16, later): `/dashboard-intake/` has a "Before you pay" FAQ (`#dash-faq`) with matching FAQPage JSON-LD; keep the two word-for-word in sync and only restate what the page already promises.
+
+Earlier (2026-12-16): `/pricing/`, `/teardown/`, and `/dash/` are real pages (the first two jump to the homepage sections, `/dash/` jumps to `/dashboard-intake/`). The $295 Founding Bundle is off the page because its window ended December 9, 2026. Homepage `#radar-desk` sells the $19 one-time pack. `/terms/radar-desk/` is in the sitemap.
 
 Previous (2026-12-15): `404.html` lists every topic page under "Looking for one of these?"; when a topic page is added or renamed, update that list along with `sitemap.xml`.
 

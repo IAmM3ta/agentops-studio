@@ -35,6 +35,72 @@
 <meta name="twitter:image" content="https://agentops.studio/assets/og.png">
 <meta name="twitter:image:alt" content="Agent Ops Studio. Messy bills in. A clean job-cost file out. LedgerWright, Spreadsheet Rescue.">
 <link rel="stylesheet" href="/css/styles.css">
+<!-- FAQPage structured data (added 2026-12-16). Must mirror the visible #dash-faq answers word for word;
+     every answer restates only what this page already says (prices, scope, timing, no logins). -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Do you need a login to my QuickBooks, Square or Shopify?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. You export the data and attach it to the intake email, or share a view-only link. We never log in to your systems."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between Starter and Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Starter ($750) is 1 page with up to 8 KPIs as a one-time snapshot. Pro ($1,500) is up to 3 pages with up to 20 KPIs and a weekly auto-refresh from a new export you drop into a shared Google Drive folder or Sheet each week."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Not sure which package fits?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Send the form first. We will tell you which package fits before you pay."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How long does it take?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "5 to 7 business days after this intake and your data arrive. One revision is included, and no calls are needed."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is it built in, and who owns it?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Google Sheets model plus a Looker Studio dashboard, set up for the Google account you name in the form."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is this accounting or tax advice?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. It is a reporting build from the numbers in your exports, not accounting or tax advice."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What should I take out of my files first?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Social Security numbers, full card or bank numbers, and passwords. The KPIs only need the business figures."
+      }
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -51,7 +117,7 @@
       <ul>
         <li><a href="/#dashboards">Dashboards</a></li>
         <li><a href="/#pricing">Pricing</a></li>
-        <li><a href="/#faq">FAQ</a></li>
+        <li><a href="#dash-faq">FAQ</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
     </nav>
@@ -161,6 +227,45 @@
 
         <div><button class="btn" type="submit">Open my email with these answers</button></div>
       </form>
+    </div>
+  </section>
+  <!-- Dashboard FAQ (added 2026-12-16). This is the highest-priced page ($750/$1,500) and it had no FAQ,
+       so the questions a buyer asks before paying (logins, Starter vs Pro, timing, ownership) were unanswered
+       next to the pay buttons. Keep in sync with the FAQPage JSON-LD in the head and the homepage #dashboards. -->
+  <section id="dash-faq" class="band">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2>Before you pay</h2>
+      <div class="faq-list">
+        <details>
+          <summary>Do you need a login to my QuickBooks, Square or Shopify?</summary>
+          <p>No. You export the data and attach it to the intake email, or share a view-only link. We never log in to your systems.</p>
+        </details>
+        <details>
+          <summary>What is the difference between Starter and Pro?</summary>
+          <p>Starter ($750) is 1 page with up to 8 KPIs as a one-time snapshot. Pro ($1,500) is up to 3 pages with up to 20 KPIs and a weekly auto-refresh from a new export you drop into a shared Google Drive folder or Sheet each week.</p>
+        </details>
+        <details>
+          <summary>Not sure which package fits?</summary>
+          <p>Send the form first. We will tell you which package fits before you pay.</p>
+        </details>
+        <details>
+          <summary>How long does it take?</summary>
+          <p>5 to 7 business days after this intake and your data arrive. One revision is included, and no calls are needed.</p>
+        </details>
+        <details>
+          <summary>What is it built in, and who owns it?</summary>
+          <p>A Google Sheets model plus a Looker Studio dashboard, set up for the Google account you name in the form.</p>
+        </details>
+        <details>
+          <summary>Is this accounting or tax advice?</summary>
+          <p>No. It is a reporting build from the numbers in your exports, not accounting or tax advice.</p>
+        </details>
+        <details>
+          <summary>What should I take out of my files first?</summary>
+          <p>Social Security numbers, full card or bank numbers, and passwords. The KPIs only need the business figures.</p>
+        </details>
+      </div>
     </div>
   </section>
 </main>

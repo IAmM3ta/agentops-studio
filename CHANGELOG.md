@@ -6,6 +6,10 @@ Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom b
 
 ## 2026-12-16
 
+### Added (later, daily launch routine)
+
+- `/dashboard-intake/`: a "Before you pay" FAQ (`#dash-faq`, 7 questions) under the intake form, plus matching FAQPage JSON-LD in the head. It was the highest-priced page ($750 / $1,500) and the only topic page with no FAQ. Answers restate only what the page already says: no logins (exports or a view-only link), Starter vs Pro scope, send the form first if unsure, 5 to 7 business days with one revision and no calls, Google Sheets + Looker Studio set up for the Google account named in the form, not accounting or tax advice, and what to strip from files. The page's header "FAQ" link now jumps to `#dash-faq` instead of leaving for `/#faq`.
+
 ### Added
 
 - `/dash/` redirects to `/dashboard-intake/` (the short path was a 404). `/pricing/` redirects to `/#pricing` and `/teardown/` redirects to `/#teardown`. All three are `noindex` and left out of the sitemap. The header still links the homepage sections directly.
