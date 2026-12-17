@@ -4,6 +4,15 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-17
+
+### Changed
+
+- Titles and meta descriptions now fit a search result: every `<title>` is 60 characters or fewer, and every meta description is 160 or fewer. Open Graph and Twitter titles and descriptions that were over those limits were shortened with them. Wording stays on the same offer (what gets cleaned, the limit, the price).
+- `/samples/` no longer calls the work Spreadsheet Rescue. The title, description, intro, legal line, and structured data name Agent Ops Studio, matching the brand on the rest of the site.
+- Job-cost, donor-list, rent-roll, mixed-currency, contact-list, formula-fix, bookkeepers, and dashboard intake each link `/samples/` from the page body, next to the sample they already show.
+- Mailto links are wrapped in Cloudflare's `email_off` comments. Email obfuscation on the live zone rewrites `mailto:` into `/cdn-cgi/l/email-protection`, and both that path and the decode script return 404. The comments leave a real mailto in the HTML. Prices, Square links, and claims are unchanged.
+
 ## 2026-12-16
 
 ### Added (later, daily launch routine)

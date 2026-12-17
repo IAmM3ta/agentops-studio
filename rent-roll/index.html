@@ -5,8 +5,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rent Roll Cleanup in Excel &amp; CSV for Property Managers | Agent Ops Studio</title>
-<meta name="description" content="Messy rent rolls and tenant ledgers cleaned for property managers: rent vs paid checked per unit, duplicate units flagged, ended leases never rolled to month-to-month by guesswork. CSV and Excel from $150.">
+<title>Rent Roll Cleanup for Property Managers | Agent Ops Studio</title>
+<meta name="description" content="Rent rolls and tenant ledgers cleaned for property managers. Rent vs paid per unit, duplicates flagged, ended leases never guessed. CSV and Excel from $150.">
 <!--
   Rent-roll page (added 2026-11-23). Every claim here must match what the LedgerWright
   `rentroll` profile actually does (ledgerwright-desk: profiles/rentroll.py, PROFILES.md).
@@ -33,7 +33,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Agent Ops Studio">
 <meta property="og:url" content="https://agentops.studio/rent-roll/">
-<meta property="og:title" content="Rent Roll Cleanup in Excel &amp; CSV for Property Managers | Agent Ops Studio">
+<meta property="og:title" content="Rent Roll Cleanup for Property Managers | Agent Ops Studio">
 <meta property="og:description" content="Rent vs paid checked per unit, duplicate units flagged, doubtful figures left blank. A fictional before/after sample, CSV and Excel from $150.">
 <meta property="og:image" content="https://agentops.studio/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -41,7 +41,7 @@
 <meta property="og:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Rent Roll Cleanup in Excel &amp; CSV for Property Managers | Agent Ops Studio">
+<meta name="twitter:title" content="Rent Roll Cleanup for Property Managers | Agent Ops Studio">
 <meta name="twitter:description" content="Rent vs paid checked per unit, duplicate units flagged, doubtful figures left blank. CSV and Excel from $150.">
 <meta name="twitter:image" content="https://agentops.studio/assets/og.png">
 <meta name="twitter:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
@@ -128,6 +128,10 @@
 </script>
 </head>
 <body>
+<!-- Cloudflare email obfuscation turns mailto links into a path that 404s
+     on this zone (its decode script 404s too). The comments below keep a real
+     mailto. Do not remove them. -->
+<!--email_off-->
 <a class="skip" href="#main">Skip to content</a>
 
 <!-- Same header as the homepage. Nav targets are root-absolute. -->
@@ -218,6 +222,7 @@
       <p class="kicker">Sample · Property managers</p>
       <h2>A fictional rent roll, before and after</h2>
       <p class="sub">SAMPLE: 15 rows from a made-up building, run through the same rent-roll rules we use on client files. Tenants, units, emails, and amounts are fictional. Not a client file. The result: 15 rows, 14 units (1 vacant), 12 rows flagged for a person, nothing merged, 3 rows ready to import as-is.</p>
+      <p class="sub">Job-cost bills, donor lists, contact lists, and mixed-currency invoices have the same kind of before-and-after on the <a href="/samples/">samples page</a>.</p>
       <p class="scroll-hint">On a small screen, swipe the table sideways to read every column.</p>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Sample rent roll. Fictional. Scroll sideways for more columns.">
         <table class="sheet">
@@ -419,5 +424,6 @@
     </ul>
   </div>
 </footer>
+<!--/email_off-->
 </body>
 </html>

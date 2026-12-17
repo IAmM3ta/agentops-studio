@@ -5,8 +5,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Overflow Spreadsheet Cleanup for Bookkeepers: Vendor Lists, Bills, Client Exports | Agent Ops Studio</title>
-<meta name="description" content="For bookkeepers with a messy client file: vendor lists, pasted bills, and contact exports cleaned into import-ready CSV and Excel in 48 hours. Duplicates flagged, never merged. Nothing guessed. Free 20-row teardown. From $150.">
+<title>Spreadsheet Cleanup for Bookkeepers | Agent Ops Studio</title>
+<meta name="description" content="Vendor lists, pasted bills, and client exports cleaned into CSV and Excel in 48 hours. Duplicates flagged, never merged. Free 20-row teardown. From $150.">
 <!--
   Bookkeepers page (added 2026-12-01). Most of the cold-email list is small bookkeeping and
   accounting firms, and the touch-2 follow-ups go out this week, so a bookkeeper who clicks
@@ -35,7 +35,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Agent Ops Studio">
 <meta property="og:url" content="https://agentops.studio/bookkeepers/">
-<meta property="og:title" content="Overflow Spreadsheet Cleanup for Bookkeepers | Agent Ops Studio">
+<meta property="og:title" content="Spreadsheet Cleanup for Bookkeepers | Agent Ops Studio">
 <meta property="og:description" content="Messy client vendor lists, bills, and exports cleaned into import-ready CSV and Excel in 48 hours. Nothing guessed. Free 20-row teardown. From $150.">
 <meta property="og:image" content="https://agentops.studio/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -43,7 +43,7 @@
 <meta property="og:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Overflow Spreadsheet Cleanup for Bookkeepers | Agent Ops Studio">
+<meta name="twitter:title" content="Spreadsheet Cleanup for Bookkeepers | Agent Ops Studio">
 <meta name="twitter:description" content="Messy client vendor lists, bills, and exports cleaned into import-ready CSV and Excel in 48 hours. Nothing guessed. Free 20-row teardown. From $150.">
 <meta name="twitter:image" content="https://agentops.studio/assets/og.png">
 <meta name="twitter:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
@@ -120,6 +120,10 @@
 </script>
 </head>
 <body>
+<!-- Cloudflare email obfuscation turns mailto links into a path that 404s
+     on this zone (its decode script 404s too). The comments below keep a real
+     mailto. Do not remove them. -->
+<!--email_off-->
 <a class="skip" href="#main">Skip to content</a>
 
 <!-- Same header as the homepage. Nav targets are root-absolute. -->
@@ -197,6 +201,7 @@
           <p><a href="/rent-roll/#sample">See the rent-roll sample</a></p>
         </article>
       </div>
+      <p class="footnote">All six samples, including contact lists and the formula fix, are on the <a href="/samples/">samples page</a>.</p>
     </div>
   </section>
 
@@ -315,5 +320,6 @@
     </ul>
   </div>
 </footer>
+<!--/email_off-->
 </body>
 </html>

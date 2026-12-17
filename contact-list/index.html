@@ -6,7 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lead &amp; Contact List Cleanup in CSV | Agent Ops Studio</title>
-<meta name="description" content="Messy lead sheets and contact lists cleaned into one CSV: emails repaired only from the same row, bad addresses left as suspect, duplicates shown and never merged, impossible dates left blank. A fictional before/after, from $150.">
+<meta name="description" content="Lead sheets and contact lists cleaned into one CSV. Emails repaired only from the same row, duplicates shown and never merged, bad dates left blank. From $150.">
 <!--
   Contact-list page (added 2026-12-02) for the next cold-email targets: event venues, marketing
   agencies, real estate teams, and small offices whose lead or contact sheets come from forms,
@@ -144,6 +144,10 @@
 </script>
 </head>
 <body>
+<!-- Cloudflare email obfuscation turns mailto links into a path that 404s
+     on this zone (its decode script 404s too). The comments below keep a real
+     mailto. Do not remove them. -->
+<!--email_off-->
 <a class="skip" href="#main">Skip to content</a>
 
 <!-- Same header as the homepage. Nav targets are root-absolute. -->
@@ -247,6 +251,7 @@
       <p class="kicker">Sample · Lead and contact lists</p>
       <h2>A fictional lead sheet, before and after</h2>
       <p class="sub">SAMPLE: 47 rows from a made-up lead sheet, run through the same rules we use on client files. People, companies, emails, and phone numbers are fictional (the addresses end in .example). Not a client file. The result: 47 rows in and 47 rows out, nothing deleted. 5 emails repaired from their own row, 4 left as suspect, 3 missing, and one person who appears twice, shown on both rows and not merged.</p>
+      <p class="sub">Job-cost bills, rent rolls, donor lists, and mixed-currency invoices have the same kind of before-and-after on the <a href="/samples/">samples page</a>.</p>
       <p class="scroll-hint">On a small screen, swipe the table sideways to read every column.</p>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Sample lead sheet. Fictional. Scroll sideways for more columns.">
         <table class="sheet">
@@ -443,5 +448,6 @@
     </ul>
   </div>
 </footer>
+<!--/email_off-->
 </body>
 </html>
