@@ -5,8 +5,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mixed-Currency Invoice Cleanup: USD, EUR, GBP, CAD Totals Kept Separate | Agent Ops Studio</title>
-<meta name="description" content="Supplier bills in USD, EUR, GBP and CAD cleaned into one CSV and Excel file. Open balances totaled per currency, never converted, never added together. Fictional before/after sample. From $150.">
+<title>Multi-Currency Invoice Cleanup | Agent Ops Studio</title>
+<meta name="description" content="Supplier bills in USD, EUR, GBP, and CAD cleaned into one file. Totals kept per currency, never converted and never added together. From $150.">
 <!--
   Mixed-currency invoices page (added 2026-11-25). Every claim here must match what the
   LedgerWright core invoice pipeline actually does (ledgerwright-desk: ledgerwright.py
@@ -33,7 +33,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Agent Ops Studio">
 <meta property="og:url" content="https://agentops.studio/mixed-currency/">
-<meta property="og:title" content="Mixed-Currency Invoice Cleanup: USD, EUR, GBP, CAD Totals Kept Separate | Agent Ops Studio">
+<meta property="og:title" content="Multi-Currency Invoice Cleanup | Agent Ops Studio">
 <meta property="og:description" content="Open balances totaled per currency, never converted, never added together. A fictional before/after sample, CSV and Excel from $150.">
 <meta property="og:image" content="https://agentops.studio/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -41,7 +41,7 @@
 <meta property="og:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Mixed-Currency Invoice Cleanup: USD, EUR, GBP, CAD Totals Kept Separate | Agent Ops Studio">
+<meta name="twitter:title" content="Multi-Currency Invoice Cleanup | Agent Ops Studio">
 <meta name="twitter:description" content="Open balances totaled per currency, never converted, never added together. A fictional before/after sample, CSV and Excel from $150.">
 <meta name="twitter:image" content="https://agentops.studio/assets/og.png">
 <meta name="twitter:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
@@ -135,6 +135,10 @@
 </script>
 </head>
 <body>
+<!-- Cloudflare email obfuscation turns mailto links into a path that 404s
+     on this zone (its decode script 404s too). The comments below keep a real
+     mailto. Do not remove them. -->
+<!--email_off-->
 <a class="skip" href="#main">Skip to content</a>
 
 <!-- Same header as the homepage. Nav targets are root-absolute. -->
@@ -224,6 +228,7 @@
       <p class="kicker">Sample · Bills in four currencies</p>
       <h2>A fictional payables pile, before and after</h2>
       <p class="sub">SAMPLE: six made-up documents from a small design studio, run through the same invoice rules we use on client files. Vendors, invoice numbers, and amounts are fictional. Not a client file. The headline: <strong>6 documents, $320.00, 612.50 CAD, 950.00 EUR, and 780.00 GBP still open.</strong></p>
+      <p class="sub">Job-cost bills, rent rolls, donor lists, and contact lists have the same kind of before-and-after on the <a href="/samples/">samples page</a>.</p>
       <p class="scroll-hint">On a small screen, swipe the table sideways to read every column.</p>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Sample bills in four currencies. Fictional. Scroll sideways for more columns.">
         <table class="sheet">
@@ -406,5 +411,6 @@
     </ul>
   </div>
 </footer>
+<!--/email_off-->
 </body>
 </html>

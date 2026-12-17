@@ -5,8 +5,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Job Costing for Contractors: Supplier Bills Sorted by Job, Nothing Guessed | Agent Ops Studio</title>
-<meta name="description" content="Contractor supplier bills, yard tickets, sub invoices, and texted bills sorted into one job-cost CSV and Excel file. Jobs kept only where written; untagged lines flagged to assign by hand. Fictional before/after sample. From $150.">
+<title>Job-Cost Cleanup for Contractors | Agent Ops Studio</title>
+<meta name="description" content="Contractor bills, yard tickets, and sub invoices sorted into one job-cost CSV and Excel file. Jobs kept only where written. Untagged lines flagged. From $150.">
 <!--
   Job-cost page (added 2026-11-27), for contractors, HVAC/plumbing/electrical shops,
   remodelers, and the bookkeepers who do their job costing. Every claim here must match the
@@ -44,7 +44,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Agent Ops Studio">
 <meta property="og:url" content="https://agentops.studio/job-cost/">
-<meta property="og:title" content="Job Costing for Contractors: Supplier Bills Sorted by Job, Nothing Guessed | Agent Ops Studio">
+<meta property="og:title" content="Job-Cost Cleanup for Contractors | Agent Ops Studio">
 <meta property="og:description" content="Supplier bills sorted by job. A job is kept only where the bill says it. Untagged lines are flagged, not guessed. Fictional sample, from $150.">
 <meta property="og:image" content="https://agentops.studio/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -52,7 +52,7 @@
 <meta property="og:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Job Costing for Contractors: Supplier Bills Sorted by Job, Nothing Guessed | Agent Ops Studio">
+<meta name="twitter:title" content="Job-Cost Cleanup for Contractors | Agent Ops Studio">
 <meta name="twitter:description" content="Supplier bills sorted by job. A job is kept only where the bill says it. Untagged lines are flagged, not guessed. Fictional sample, from $150.">
 <meta name="twitter:image" content="https://agentops.studio/assets/og.png">
 <meta name="twitter:image:alt" content="Agent Ops Studio. Messy files in, a clean file out. LedgerWright, Spreadsheet Rescue.">
@@ -137,6 +137,10 @@
 </script>
 </head>
 <body>
+<!-- Cloudflare email obfuscation turns mailto links into a path that 404s
+     on this zone (its decode script 404s too). The comments below keep a real
+     mailto. Do not remove them. -->
+<!--email_off-->
 <a class="skip" href="#main">Skip to content</a>
 
 <!-- Same header as the homepage. Nav targets are root-absolute. -->
@@ -226,6 +230,7 @@
       <p class="kicker">Sample · Supplier bills, one month</p>
       <h2>A fictional pile of contractor bills, before and after</h2>
       <p class="sub">SAMPLE: five made-up bills for a small remodeling and service company, run through the same job-cost rules we use on client files. Vendors, jobs, and amounts are fictional. Not a client file. The result: <strong>5 documents, 4 jobs, 2 lines with no job written (assign by hand), nothing guessed.</strong></p>
+      <p class="sub">Donor lists, rent rolls, contact lists, and bills in more than one currency have the same kind of before-and-after on the <a href="/samples/">samples page</a>.</p>
       <p class="scroll-hint">On a small screen, swipe the table sideways to read every column.</p>
       <div class="table-scroll" tabindex="0" role="region" aria-label="Sample contractor bills sorted by job. Fictional. Scroll sideways for more columns.">
         <table class="sheet">
@@ -433,5 +438,6 @@
     </ul>
   </div>
 </footer>
+<!--/email_off-->
 </body>
 </html>

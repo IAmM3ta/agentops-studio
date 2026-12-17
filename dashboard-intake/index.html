@@ -5,8 +5,8 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Google Sheets KPI Dashboard Build: Intake Form | Agent Ops Studio</title>
-<meta name="description" content="Get a one-page Google Sheets and Looker Studio KPI dashboard built from the exports you already have. Tell us your data and the numbers you want. Starter $750, Pro $1,500.">
+<title>Google Sheets KPI Dashboard Intake | Agent Ops Studio</title>
+<meta name="description" content="A one-page Google Sheets and Looker Studio KPI dashboard from the exports you already have. Tell us the numbers you want. Starter $750, Pro $1,500.">
 <!-- Ops Dashboard Build intake page (live since 2026-11-23). Source draft: ledgerwright-marketing/packages/ops-dashboard-intake.html.
      Pay buttons go to the two Square links below; both redirect to /start/ after checkout.
      Keep prices and scope in sync with the homepage #dashboards section and its JSON-LD offers. -->
@@ -22,7 +22,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Agent Ops Studio">
 <meta property="og:url" content="https://agentops.studio/dashboard-intake/">
-<meta property="og:title" content="Google Sheets KPI Dashboard Build: Intake Form | Agent Ops Studio">
+<meta property="og:title" content="Google Sheets KPI Dashboard Intake | Agent Ops Studio">
 <meta property="og:description" content="Get a one-page Google Sheets and Looker Studio KPI dashboard built from the exports you already have. Starter $750, Pro $1,500.">
 <meta property="og:image" content="https://agentops.studio/assets/og.png">
 <meta property="og:image:width" content="1200">
@@ -30,7 +30,7 @@
 <meta property="og:image:alt" content="Agent Ops Studio. Messy bills in. A clean job-cost file out. LedgerWright, Spreadsheet Rescue.">
 <meta property="og:locale" content="en_US">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Google Sheets KPI Dashboard Build: Intake Form | Agent Ops Studio">
+<meta name="twitter:title" content="Google Sheets KPI Dashboard Intake | Agent Ops Studio">
 <meta name="twitter:description" content="Get a one-page Google Sheets and Looker Studio KPI dashboard built from the exports you already have. Starter $750, Pro $1,500.">
 <meta name="twitter:image" content="https://agentops.studio/assets/og.png">
 <meta name="twitter:image:alt" content="Agent Ops Studio. Messy bills in. A clean job-cost file out. LedgerWright, Spreadsheet Rescue.">
@@ -103,6 +103,10 @@
 </script>
 </head>
 <body>
+<!-- Cloudflare email obfuscation turns mailto links into a path that 404s
+     on this zone (its decode script 404s too). The comments below keep a real
+     mailto. Do not remove them. -->
+<!--email_off-->
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap header-bar">
@@ -135,7 +139,7 @@
         <a class="btn" href="https://square.link/u/GcJ8BigP" target="_blank" rel="noopener noreferrer">Pay Starter $750<span class="sr-only">, opens Square in a new tab</span></a>
         <a class="btn btn-ghost" href="https://square.link/u/XYZYaCqO" target="_blank" rel="noopener noreferrer">Pay Pro $1,500<span class="sr-only">, opens Square in a new tab</span></a>
       </div>
-      <p class="fine">Not sure which? Send the form first and we will tell you which package fits before you pay.</p>
+      <p class="fine">Not sure which? Send the form first and we will tell you which package fits before you pay. For a cleaned spreadsheet instead, see the <a href="/samples/">before-and-after samples</a>.</p>
     </div>
   </section>
 
@@ -304,5 +308,6 @@ document.getElementById('intake').addEventListener('submit', function (e) {
   location.href = 'mailto:robert@agentops.studio?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
 });
 </script>
+<!--/email_off-->
 </body>
 </html>
