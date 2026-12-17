@@ -171,7 +171,9 @@ The A lookup should list the four addresses above. The CNAME lookup should end a
 
 This repo follows a daily-commit practice. When you change the site, add a dated entry at the top of `CHANGELOG.md` for that day, then commit. Newest entries go first. One entry can cover several commits made on the same day.
 
-Latest (2026-12-17): titles are 60 characters or fewer and meta descriptions are 160 or fewer. `/samples/` names Agent Ops Studio, and the service pages link it from the body. Mailto links stay inside `<!--email_off-->` so Cloudflare does not turn them into a 404.
+Latest (2026-12-17, later): `/rent-roll/` links a downloadable full SAMPLE output CSV (`samples/SAMPLE-rent-roll-cleaned-fictional.csv`, fictional, regenerated from the LedgerWright sample). Keep it fictional; never put a client file in `samples/`.
+
+Earlier (2026-12-17): titles are 60 characters or fewer and meta descriptions are 160 or fewer. `/samples/` names Agent Ops Studio, and the service pages link it from the body. Mailto links stay inside `<!--email_off-->` so Cloudflare does not turn them into a 404.
 
 Earlier (2026-12-16, later): `/dashboard-intake/` has a "Before you pay" FAQ (`#dash-faq`) with matching FAQPage JSON-LD; keep the two word-for-word in sync and only restate what the page already promises.
 

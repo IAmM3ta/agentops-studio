@@ -6,6 +6,10 @@ Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom b
 
 ## 2026-12-17
 
+### Added (later, daily launch routine)
+
+- `/rent-roll/`: a download link under the sample table for the full fictional output file, `samples/SAMPLE-rent-roll-cleaned-fictional.csv` (15 rows, every column the tool writes). Prospects can open it in Excel or Sheets before sending a real file. It comes from today`s LedgerWright rent-roll update: the lead-only `source` and `interest` columns are now blank instead of "unknown" on every tenant row. Fictional data only; no prices, claims, or Square links changed.
+
 ### Changed
 
 - Titles and meta descriptions now fit a search result: every `<title>` is 60 characters or fewer, and every meta description is 160 or fewer. Open Graph and Twitter titles and descriptions that were over those limits were shortened with them. Wording stays on the same offer (what gets cleaned, the limit, the price).
