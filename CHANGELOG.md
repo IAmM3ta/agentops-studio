@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-18
+
+### Added
+
+- `/job-cost/`: a download link under the sample table for the full fictional output file, `samples/SAMPLE-job-cost-cleaned-fictional.csv` (11 fictional line items across 5 supplier bills, all 21 columns the tool writes, including `job`, `job_key`, `job_status`, `cost_type`, `flags`, and `needs_review`). Contractors can open it in Excel or Google Sheets before sending a real file. Fictional data only; no prices, claims, or Square links changed.
+
 ## 2026-12-17
 
 ### Added (later, daily launch routine)
