@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-21
+
+### Added
+
+- `/donor-list/`: a download link under the sample table for the full fictional output file, `samples/SAMPLE-donor-list-cleaned-fictional.csv` (16 fictional gift rows, all 26 columns the tool writes, including `credit_type`, `receipt_ready`, `receipt_blockers`, `household_key`, `match_reason`, and `needs_review`, with no `unknown` lead-only columns after today's LedgerWright update). Nonprofits can open it in Excel or Google Sheets before sending a real file. Fictional data only; no prices, claims, or Square links changed.
+
 ## 2026-12-18
 
 ### Added

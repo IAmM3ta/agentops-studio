@@ -171,7 +171,9 @@ The A lookup should list the four addresses above. The CNAME lookup should end a
 
 This repo follows a daily-commit practice. When you change the site, add a dated entry at the top of `CHANGELOG.md` for that day, then commit. Newest entries go first. One entry can cover several commits made on the same day.
 
-Latest (2026-12-18): `/job-cost/` links a downloadable full SAMPLE output CSV (`samples/SAMPLE-job-cost-cleaned-fictional.csv`, 11 fictional line items across 5 bills, copied from the LedgerWright `jobcost` sample). Keep it fictional; never put a client file in `samples/`.
+Latest (2026-12-21): `/donor-list/` links a downloadable full SAMPLE output CSV (`samples/SAMPLE-donor-list-cleaned-fictional.csv`, 16 fictional gift rows, regenerated from the LedgerWright `donors` sample with the page's Jordan/Jordy Hale fictional donor rename). Keep it fictional; never put a client file in `samples/`.
+
+Earlier (2026-12-18): `/job-cost/` links a downloadable full SAMPLE output CSV (`samples/SAMPLE-job-cost-cleaned-fictional.csv`, 11 fictional line items across 5 bills, copied from the LedgerWright `jobcost` sample). Keep it fictional; never put a client file in `samples/`.
 
 Earlier (2026-12-17, later): `/rent-roll/` links a downloadable full SAMPLE output CSV (`samples/SAMPLE-rent-roll-cleaned-fictional.csv`, fictional, regenerated from the LedgerWright sample). Keep it fictional; never put a client file in `samples/`.
 
