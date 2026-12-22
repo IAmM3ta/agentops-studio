@@ -295,6 +295,13 @@
           </tbody>
         </table>
       </div>
+      <!-- 2026-12-22: the full fictional SAMPLE output file, so a prospect with foreign-vendor
+           bills can open every column (vendor, invoice_number, issued_on, currency, status,
+           description, quantity, unit_price, amount, subtotal, tax, total, amount_paid,
+           balance_due, flags, needs_review) in Excel or Google Sheets before sending a real file.
+           Copied from ledgerwright-desk sample_output/currency/cleaned.csv (fictional data).
+           Never put a client file here. -->
+      <p class="sub"><a href="/samples/SAMPLE-mixed-currency-cleaned-fictional.csv" download>Download the full SAMPLE output (CSV, 6 fictional bills across 4 currencies, every column)</a>. Open it in Excel or Google Sheets to see exactly what you get back: each bill kept in its own currency (USD, EUR, GBP, CAD) with European formats noted, CAD $ disambiguated, unstated rates left blank, and credits stored as negative balances. Fictional data, not a client file.</p>
 
       <div class="examples">
         <article class="example">

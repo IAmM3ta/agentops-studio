@@ -1,0 +1,7 @@
+vendor,invoice_number,issued_on,bill_to,currency,status,description,quantity,unit_price,amount,subtotal,tax,total,amount_paid,balance_due,flags,needs_review
+Lumen Stock Photo,LS-2201,2026-05-04,,USD,unpaid,Image license pack (10 images),,,320.00,320.00,,320.00,0.00,320.00,Marked not paid yet | Balance computed from total minus amount paid.,
+Atelier Nordlicht GmbH,AN-1187,2026-05-06,,EUR,partial,"Illustration, spring campaign",,,1450.00,1450.00,,1450.00,500.00,950.00,"European number format: 1.450,00 read as 1,450.00 EUR | Deposit of 500,00 EUR received by bank transfer 12.05. | Subtotal computed from line amounts. | Balance computed from total minus amount paid.",
+Fernway Studios Ltd,FW-0332,2026-05-14,,GBP,unpaid,"Motion edit, 3 days",3,,,,,780.00,0.00,780.00,Day rate not written; only the 780.00 GBP total is | Terms 30 days | Balance computed from total minus amount paid.,
+Northline Print Co.,NP-5521,2026-05-19,,CAD,unpaid,Trade show banners,,,612.50,612.50,,612.50,0.00,612.50,"Written as $612.50 CAD: the $ sign is Canadian dollars, not USD | Subtotal computed from line amounts. | Balance computed from total minus amount paid.",
+Lumen Stock Photo,CM-0078,2026-05-21,,USD,credit,Duplicate image in LS-2190,,,-45.00,-45.00,,-45.00,,-45.00,Credit for a duplicate image on LS-2190 | Subtotal computed from line amounts. | Credit stored as a negative balance.,
+Brightdesk,BD-90412,2026-05-28,,USD,paid,"Team plan, monthly",1,99.00,99.00,99.00,,99.00,99.00,0.00,Paid by card | Subtotal computed from line amounts.,

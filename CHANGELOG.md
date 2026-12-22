@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-22
+
+### Added
+
+- `/mixed-currency/`: a download link under the sample table for the full fictional output file, `samples/SAMPLE-mixed-currency-cleaned-fictional.csv` (6 fictional bills across USD, EUR, GBP, and CAD, all 17 columns the tool writes, including `currency`, `status`, `amount_paid`, `balance_due`, `flags`, and `needs_review`). Prospects paying foreign vendors can open it in Excel or Google Sheets before sending a real file. Fictional data only; no prices, claims, or Square links changed.
+
 ## 2026-12-21
 
 ### Added
