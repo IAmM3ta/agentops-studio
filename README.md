@@ -171,7 +171,9 @@ The A lookup should list the four addresses above. The CNAME lookup should end a
 
 This repo follows a daily-commit practice. When you change the site, add a dated entry at the top of `CHANGELOG.md` for that day, then commit. Newest entries go first. One entry can cover several commits made on the same day.
 
-Latest (2026-12-22): `/mixed-currency/` links a downloadable full SAMPLE output CSV (`samples/SAMPLE-mixed-currency-cleaned-fictional.csv`, 6 fictional bills across 4 currencies, copied from the LedgerWright `currency` sample). Keep it fictional; never put a client file in `samples/`.
+Latest (2026-12-23): `/contact-list/` links a downloadable full SAMPLE output CSV (`samples/SAMPLE-contact-list-cleaned-fictional.csv`, 47 fictional lead rows, copied from the LedgerWright `leads` sample), completing downloadable fictional SAMPLE CSVs across all five LedgerWright sample pages. Keep it fictional; never put a client file in `samples/`.
+
+Earlier (2026-12-22): `/mixed-currency/` links a downloadable full SAMPLE output CSV (`samples/SAMPLE-mixed-currency-cleaned-fictional.csv`, 6 fictional bills across 4 currencies, copied from the LedgerWright `currency` sample). Keep it fictional; never put a client file in `samples/`.
 
 Earlier (2026-12-21): `/donor-list/` links a downloadable full SAMPLE output CSV (`samples/SAMPLE-donor-list-cleaned-fictional.csv`, 16 fictional gift rows, regenerated from the LedgerWright `donors` sample with the page's Jordan/Jordy Hale fictional donor rename). Keep it fictional; never put a client file in `samples/`.
 

@@ -4,6 +4,12 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-23
+
+### Added
+
+- `/contact-list/`: a download link under the sample table for the full fictional output file, `samples/SAMPLE-contact-list-cleaned-fictional.csv` (47 fictional lead rows, all 13 columns the tool writes, including `email_status`, `issues`, and `match_key`). Completes downloadable fictional SAMPLE CSVs across all five LedgerWright sample pages so prospects can open the exact output format in Excel or Google Sheets before sending a real file. Fictional data only; no prices, claims, or Square links changed.
+
 ## 2026-12-22
 
 ### Added
