@@ -10,8 +10,10 @@
 <!--
   Samples hub (added 2026-11-28). One place to send a prospect: every fictional SAMPLE
   before/after on the site, a one-line "who it's for" each, how a Starter job runs, pricing,
-  and contact. It holds no sample data of its own; each card links the #sample section of a
-  page that already shows the before/after. Keep every card's claim in sync with that page
+  and contact. It holds no inline sample tables of its own; each card links the #sample section of a
+  page that shows the before/after, and (added 2026-12-24) the five LedgerWright cards also
+  link directly to their full fictional SAMPLE output CSVs in /samples/ so prospects can open
+  any profile's output in Excel or Google Sheets in one click. Never put a client file here. Keep every card's claim in sync with that page
   (and so with the LedgerWright profile behind it). The "checked against a live run" note is
   true only for job-cost (2026-11-21), donor-list (2026-11-26), rent-roll (2026-11-27), and
   contact-list (2026-11-17 leads run; card added 2026-12-02);
@@ -127,6 +129,8 @@
           <p>Supplier bills, yard tickets, and a texted rental bill turned into one job-cost file. A job is kept only where the bill writes it; lines with no job are flagged for you to assign.</p>
           <p class="fine">Checked against a live run on this sample.</p>
           <p><a href="/job-cost/#sample">See the job-cost sample</a></p>
+          <!-- Direct fictional SAMPLE CSV download (added 2026-12-24) -->
+          <p class="fine"><a href="/samples/SAMPLE-job-cost-cleaned-fictional.csv" download>Download full SAMPLE CSV</a> (11 fictional rows, 21 columns)</p>
         </article>
         <article class="service-card">
           <h3>Donor list before year-end receipts</h3>
@@ -134,6 +138,8 @@
           <p>Likely duplicate donors and households are linked with a reason, never merged. Pledges and unclear amounts stay blank. Every row says whether it is ready for a receipt.</p>
           <p class="fine">Checked against a live run on this sample.</p>
           <p><a href="/donor-list/#sample">See the donor-list sample</a></p>
+          <!-- Direct fictional SAMPLE CSV download (added 2026-12-24) -->
+          <p class="fine"><a href="/samples/SAMPLE-donor-list-cleaned-fictional.csv" download>Download full SAMPLE CSV</a> (16 fictional rows, 26 columns)</p>
         </article>
         <article class="service-card">
           <h3>Rent roll for property managers</h3>
@@ -141,12 +147,16 @@
           <p>Rent checked against paid for every unit. Duplicate units and tenants are pointed out, never merged. An ended lease is never rolled to month-to-month, and a deposit is never read as rent.</p>
           <p class="fine">Checked against a live run on this sample.</p>
           <p><a href="/rent-roll/#sample">See the rent-roll sample</a></p>
+          <!-- Direct fictional SAMPLE CSV download (added 2026-12-24) -->
+          <p class="fine"><a href="/samples/SAMPLE-rent-roll-cleaned-fictional.csv" download>Download full SAMPLE CSV</a> (15 fictional rows, 26 columns)</p>
         </article>
         <article class="service-card">
           <h3>Bills in four currencies</h3>
           <p><strong>Who it's for:</strong> Studios and small teams paying suppliers or freelancers abroad.</p>
           <p>Bills in USD, CAD, EUR, and GBP in one file, with open, billed, and credit totals kept separate for each currency. Nothing is converted, and EUR is never added to USD.</p>
           <p><a href="/mixed-currency/#sample">See the mixed-currency sample</a></p>
+          <!-- Direct fictional SAMPLE CSV download (added 2026-12-24) -->
+          <p class="fine"><a href="/samples/SAMPLE-mixed-currency-cleaned-fictional.csv" download>Download full SAMPLE CSV</a> (6 fictional bills, 17 columns)</p>
         </article>
         <!-- Added 2026-12-02: /contact-list/ (lead sheets, 17 Nov live run of the same fictional file). -->
         <article class="service-card">
@@ -154,6 +164,8 @@
           <p><strong>Who it's for:</strong> Event venues, marketing agencies, real estate teams, and small offices with lists from forms, ads, shows, and sign-in sheets.</p>
           <p>47 fictional rows: emails repaired only from their own row, bad addresses left as suspect, the same person on two rows shown and not merged, 02/30 left blank. Checked against a live run.</p>
           <p><a href="/contact-list/#sample">See the contact-list sample</a></p>
+          <!-- Direct fictional SAMPLE CSV download (added 2026-12-24) -->
+          <p class="fine"><a href="/samples/SAMPLE-contact-list-cleaned-fictional.csv" download>Download full SAMPLE CSV</a> (47 fictional rows, 13 columns)</p>
         </article>
         <article class="service-card">
           <h3>Excel and Google Sheets formula fix</h3>
