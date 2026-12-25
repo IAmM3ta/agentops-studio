@@ -1,0 +1,16 @@
+source_row,vendor_name,dba,street,city,state,zip,email,tin,tin_kind,entity_type,ytd_paid,filing_hint,flags,match_key,possible_duplicate,duplicate_rows,notes
+2,Apex Plumbing & Heating LLC,,412 Maple St Ste 2,Riverbend,NC,28801,ap@apexplumbing.example,56-1234987,EIN,llc,4250.00,likely 1099-NEC,reportable_1099_nec | possible_duplicate,name:apex plumbing and heating,yes,3,
+3,Apex Plumbing and Heating,,412 Maple St Ste 2,Riverbend,NC,28801,,56-1234987,EIN,unknown,,review amount,missing_ytd | possible_duplicate,name:apex plumbing and heating,yes,2,same vendor paid by card?
+4,Marta Quintero,Quintero Bookkeeping,88 Orchard Ln,Fairhaven,NC,28704,marta.q@example,,,sole_prop,1850.00,likely 1099-NEC,missing_w9_or_tin | email_malformed | reportable_1099_nec,,,,W-9 requested 12/2
+5,Bright Harbor Design Inc.,,PO Box 4417,Lakeview,SC,29501,billing@brightharbor.example,57-9876543,EIN,corporation,12400.00,"corporation: may be exempt, confirm W-9",reportable_1099_nec | corp_exempt_review,,,,
+6,"'=HYPERLINK(""http://example.invalid"")",,19 Dock St,Lakeview,SC,29501,,,,unknown,-75.00,review amount,missing_w9_or_tin | negative_ytd_review,,,,refund
+7,Jonas Feld Law Office PLLC,,300 Court Ave,Riverbend,NC,28801,jonas@feldesq.example,XXX-XX4412,,attorney,3100.00,attorney: reportable even if incorporated,masked_tin_review | reportable_1099_nec | attorney_review,,,,
+8,Cedar & Stone Landscaping,,"77 Pine Rd, Asheboro",Cedar Falls,NC,,cedar@stone.example,12-345,,llc,2200.00,likely 1099-NEC,malformed_tin | missing_address | reportable_1099_nec,,,,
+9,Northline Electric Co,,5 Industrial Way,Fairhaven,MA,02134,northline@example,04-7654321,EIN,corporation,9875.50,"corporation: may be exempt, confirm W-9",zip_leading_zero_restored | email_malformed | reportable_1099_nec | corp_exempt_review,,,,
+10,Blue Heron Studio LLC,,210 River Rd,Riverbend,NC,28805,blueheron.example,83-4567890,EIN,llc,599.99,below $600 on this row,email_malformed | below_600_threshold | possible_duplicate | duplicate_combined_over_600_review,name:blue heron studio,yes,11,
+11,Blue Heron Studio,,210 River Rd,Riverbend,NC,28805,,83-4567890,EIN,llc,150.00,below $600 on this row,below_600_threshold | possible_duplicate | duplicate_combined_over_600_review,name:blue heron studio,yes,10,
+12,'@Summit Print Works,,64 Hilltop Dr,Lakeview,SC,29501,print@summit.example,000000000,,unknown,1020.00,"likely 1099-NEC, confirm entity type on W-9",malformed_tin | reportable_1099_nec | entity_type_unknown,,,,
+13,Harper Legal Group Inc,,900 Main St,Riverbend,NC,28801,harper@legal.example,26-1112223,EIN,attorney,7600.00,attorney: reportable even if incorporated,reportable_1099_nec | attorney_review,,,,
+14,Lakeshore Consulting LLC,,33 Lake Shore Dr,Fairhaven,NC,28704,lake@example,45-6789012,EIN,llc,600.00,likely 1099-NEC,email_malformed | reportable_1099_nec,,,,
+15,Rivera Painting,Rivera Coatings,150 Elm St,,NC,28803,,98-2223334,EIN,sole_prop,,review amount,missing_address | unreadable_ytd,,,,
+16,Tamsin Cole Photography,,'+ extra parking note,Cedar Falls,NC,28704,tamsin@example,321-54-9876,SSN,individual,425.00,below $600 on this row,email_malformed | below_600_threshold,,,,

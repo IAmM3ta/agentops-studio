@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1099-NEC Vendor List Cleanup in CSV | Agent Ops Studio</title>
+<meta name="description" content="Vendor master lists cleaned before January 31 1099-NEC filing: missing or bad TINs flagged, duplicate vendors linked without merging, $600 threshold checked, leading-zero ZIPs restored. From $150.">
+<!--
+  1099-NEC vendor cleanup page (added 2026-12-25) for bookkeeping, CAS, and fractional CFO firms
+  preparing client vendor exports ahead of the January 31 IRS 1099-NEC deadline.
+  Every claim must match what LedgerWright's offline vendors1099 profile does today
+  (ledgerwright-desk: profiles/vendors1099.py, samples/vendors1099_export.csv, 15 fictional rows,
+  sample_output/vendors1099/cleaned.csv, 18 columns).
+  Claims this page relies on: deterministic offline pass (no API key or third-party LLM required
+  for the cleanup script); normalizes vendor names and splits out DBA clauses; restores leading
+  zeros dropped from 5-digit ZIP codes; formats 9-digit TINs as EIN or SSN only when the kind is
+  known and flags missing, malformed, or masked TINs without inventing digits; flags $600
+  reportability, corp-exempt review, attorney review (reportable even if incorporated), missing
+  or negative/unreadable YTD, missing address, malformed email, and split duplicate rows whose
+  combined YTD crosses $600; links possible duplicates under a shared match_key without merging
+  or deleting rows; escapes formula-like cells (csv_safe).
+  Do not claim: IRS e-filing, IRS TIN Matching API lookup, W-9 collection from vendors,
+  QuickBooks/Xero login or sync, or tax/legal advice.
+  Prices must match homepage #pricing and JSON-LD: Starter $150 (only amount the Square link
+  charges), Standard $350, Premium $750, retainer from $750/mo (email first).
+-->
+<meta name="author" content="Agent Ops Studio">
+<!-- Brand-only (owner rule 2026-12-03, applied 2026-12-04): no personal name on public pages. -->
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#9f2d20">
+<meta name="color-scheme" content="light">
+<meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://agentops.studio/1099-vendor-cleanup/">
+<link rel="icon" href="/favicon.ico" sizes="32x32">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Agent Ops Studio">
+<meta property="og:url" content="https://agentops.studio/1099-vendor-cleanup/">
+<meta property="og:title" content="1099-NEC Vendor List Cleanup in CSV | Agent Ops Studio">
+<meta property="og:description" content="Missing or bad TINs flagged, duplicate vendors linked without merging, split rows over $600 caught, leading-zero ZIPs restored. Fictional sample, from $150.">
+<meta property="og:image" content="https://agentops.studio/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Agent Ops Studio — Spreadsheet Rescue and LedgerWright before/after samples">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="1099-NEC Vendor List Cleanup in CSV | Agent Ops Studio">
+<meta name="twitter:description" content="Vendor master lists cleaned before 1099-NEC filing: missing/bad TINs flagged, duplicates linked without merging, $600 threshold checked. From $150.">
+<meta name="twitter:image" content="https://agentops.studio/assets/og.png">
+<link rel="stylesheet" href="/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "1099-NEC Vendor List Cleanup",
+      "provider": {
+        "@type": "Organization",
+        "name": "Agent Ops Studio",
+        "url": "https://agentops.studio/"
+      },
+      "areaServed": "US",
+      "serviceType": "Vendor master spreadsheet cleanup before 1099-NEC filing",
+      "url": "https://agentops.studio/1099-vendor-cleanup/",
+      "offers": {
+        "@type": "Offer",
+        "name": "Starter",
+        "price": "150",
+        "priceCurrency": "USD",
+        "url": "https://square.link/u/rX4tuObB"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you e-file 1099-NEC forms or log into QuickBooks or Xero?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. You send a CSV export of the vendor list and we return a cleaned, flagged CSV and one-page HTML report for your team to review and import into your filing workflow. We never ask for accounting logins and do not e-file forms."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you verify TINs against the IRS TIN Matching database?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The cleanup checks format and completeness offline: missing TINs, wrong digit counts, placeholder sequences like 000000000, and masked values like XXX-XX4412 are flagged for W-9 review, without inventing digits or calling external databases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can we mask or remove Social Security numbers before sending the export?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. If you mask TINs (for example XXX-XX-1234) or omit SSNs before sending, the script flags those rows as masked or missing for your internal W-9 check while still cleaning names, addresses, ZIP codes, duplicates, entity flags, and $600 thresholds."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle duplicate vendors whose split payments cross $600?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rows that share a normalized vendor name or TIN are linked with a shared match_key and duplicate_rows reference and are never merged or deleted. If two rows are each under $600 on their own but combine to $600 or more, both rows receive the duplicate_combined_over_600_review flag."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does pricing work for a bookkeeping firm with multiple client lists?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "One vendor list fits the $150 Starter (which you can check out directly on Square). For several client files, a larger backlog, or a firm batch, email robert@agentops.studio first so we can confirm Standard ($350), Premium ($750), or a retainer (from $750/mo) before you pay."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<!-- Cloudflare email obfuscation turns mailto links into a path that 404s
+     on this zone (its decode script 404s too). The comments below keep a real
+     mailto. Do not remove them. -->
+<!--email_off-->
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="brand" href="/">
+      <svg class="brand-mark" width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+        <rect width="32" height="32" rx="7" fill="currentColor"/>
+        <path d="M8 11.5h16M8 16h16M8 20.5h11" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/>
+      </svg>
+      <span>
+        <span class="brand-name">Agent Ops Studio</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul>
+        <li><a href="/#how">How it works</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
+        <li><a href="#sample">1099 sample</a></li>
+        <li><a href="#v1099-faq">FAQ</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-small header-cta" href="https://square.link/u/rX4tuObB" target="_blank" rel="noopener noreferrer">Pay / Book<span class="sr-only">, opens the Square payment page for the $150 Starter in a new tab</span></a>
+  </div>
+</header>
+
+<main id="main">
+  <header class="hero">
+    <div class="wrap">
+      <p class="kicker">LedgerWright · Spreadsheet Rescue · 1099-NEC vendor lists</p>
+      <h1>Send the messy vendor export. Get back a 1099-ready review sheet in 48 hours.</h1>
+      <p class="lede">Before January 31, client vendor lists turn up with the same problems: duplicate payees split across two rows, missing or mistyped TINs, Excel-stripped leading zeros on Northeast ZIP codes, missing street addresses, and corporations mixed in with law firms. We run a deterministic offline cleanup on the CSV export you already have: one row out for every row in, every exception flagged in plain language, nothing guessed, nothing merged, and a person reviews every file before it comes back.</p>
+      <div class="hero-actions">
+        <a class="btn" href="https://square.link/u/rX4tuObB" target="_blank" rel="noopener noreferrer">Pay / Book $150<span class="sr-only">, Starter, opens the Square payment page in a new tab</span></a>
+        <a class="btn btn-ghost" href="#sample">See the sample</a>
+      </div>
+      <p class="fine">One vendor list fits the $150 Starter. For multiple client files, email <a href="mailto:robert@agentops.studio?subject=1099%20vendor%20batch%20quote">robert@agentops.studio</a> first for a firm batch quote.</p>
+    </div>
+  </header>
+
+  <section class="band" id="who">
+    <div class="wrap">
+      <p class="kicker">Who sends these</p>
+      <h2>Bookkeeping teams staring down a stack of client vendor lists</h2>
+      <ul class="mark-list">
+        <li><strong>Bookkeeping and CAS firms:</strong> cleaning 5 to 30 client vendor exports before handing them to a tax preparer or 1099 filing tool.</li>
+        <li><strong>Fractional CFOs and controllers:</strong> catching split vendor duplicates and missing W-9s before year-end close.</li>
+        <li><strong>Small businesses:</strong> contractors, agencies, and property managers exporting vendor totals from QuickBooks, Xero, or Excel.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="what">
+    <div class="wrap">
+      <p class="kicker">What the cleanup does</p>
+      <h2>Checked deterministically offline, with every exception flagged</h2>
+      <div class="service-grid">
+        <div class="service-card">
+          <h3>Cleaned and normalized</h3>
+          <ul class="mark-list">
+            <li>Vendor names trimmed and <code>dba</code> clauses split into their own column.</li>
+            <li>Leading zeros restored on 5-digit ZIP codes Excel dropped (for example <code>2134</code> → <code>02134</code>, flagged <code>zip_leading_zero_restored</code>).</li>
+            <li>9-digit TINs formatted as EIN (<code>XX-XXXXXXX</code>) or SSN (<code>XXX-XX-XXXX</code>) only when the kind is known; no digits are ever invented.</li>
+            <li>Every cell escaped against spreadsheet formula injection (<code>=HYPERLINK(...)</code>, leading <code>@</code>, <code>+</code>, or <code>-</code>).</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Flagged for a person to decide</h3>
+          <ul class="mark-list">
+            <li>Missing, malformed, placeholder (<code>000000000</code>), or masked TINs (<code>XXX-XX4412</code>).</li>
+            <li>Reportability at the $600 threshold, plus missing, unreadable, or negative YTD amounts.</li>
+            <li>Possible duplicate vendors linked by shared <code>match_key</code> and row numbers — never merged — including split rows under $600 that combine to $600 or more.</li>
+            <li>Corporations flagged for W-9 exemption review; attorneys flagged as reportable even when incorporated.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="footnote">We do not e-file 1099s, call the IRS TIN Matching API, chase vendors for W-9s, or log into your accounting software. Results are for your review before filing. Not accounting, tax, or legal advice.</p>
+    </div>
+  </section>
+
+  <section class="band" id="sample">
+    <div class="wrap">
+      <p class="kicker">Fictional before and after</p>
+      <h2>Sample 1099-NEC vendor cleanup (15 fictional vendors)</h2>
+      <p class="lede">Below are six rows from our 15-vendor fictional sample export (<code>samples/vendors1099_export.csv</code>) after running LedgerWright's offline <code>vendors1099</code> profile. Headline summary from the run: <strong>15 vendor rows: 9 at or over $600, 2 missing TIN/W-9, 3 bad or masked TIN, 2 missing address, 2 possible duplicate groups.</strong></p>
+
+      <!-- Fictional sample table derived directly from sample_output/vendors1099/cleaned.csv (audited 2026-12-25) -->
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Sample 1099-NEC vendor cleanup. Fictional. Scroll sideways for more columns.">
+        <table class="sheet">
+          <caption>SAMPLE rows, fictional. Not a client file.</caption>
+          <thead>
+            <tr>
+              <th scope="col">Row</th>
+              <th scope="col">Vendor (cleaned)</th>
+              <th scope="col">TIN</th>
+              <th scope="col">YTD paid</th>
+              <th scope="col">Filing hint</th>
+              <th scope="col">Flags</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>2 &amp; 3</td>
+              <td>Apex Plumbing &amp; Heating LLC / Apex Plumbing and Heating</td>
+              <td>56-1234987 (EIN)</td>
+              <td>$4,250.00 / <em>blank</em></td>
+              <td>likely 1099-NEC / review amount</td>
+              <td><span class="flag-word">Flag.</span> Linked as possible duplicates (rows 2 &amp; 3), never merged; row 3 missing YTD.</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Marta Quintero (DBA: Quintero Bookkeeping)</td>
+              <td><em>blank</em></td>
+              <td>$1,850.00</td>
+              <td>likely 1099-NEC</td>
+              <td><span class="flag-word">Flag.</span> <code>missing_w9_or_tin</code>, <code>email_malformed</code>, <code>reportable_1099_nec</code>.</td>
+            </tr>
+            <tr>
+              <td>6</td>
+              <td><code>'=HYPERLINK("http://example.invalid")</code></td>
+              <td><em>blank</em></td>
+              <td>-$75.00</td>
+              <td>review amount</td>
+              <td><span class="flag-word">Flag.</span> Formula neutralized; <code>missing_w9_or_tin</code>, <code>negative_ytd_review</code>.</td>
+            </tr>
+            <tr>
+              <td>7</td>
+              <td>Jonas Feld Law Office PLLC</td>
+              <td>XXX-XX4412</td>
+              <td>$3,100.00</td>
+              <td>attorney: reportable even if incorporated</td>
+              <td><span class="flag-word">Flag.</span> <code>masked_tin_review</code>, <code>reportable_1099_nec</code>, <code>attorney_review</code>.</td>
+            </tr>
+            <tr>
+              <td>9</td>
+              <td>Northline Electric Co (MA <code>02134</code>)</td>
+              <td>04-7654321 (EIN)</td>
+              <td>$9,875.50</td>
+              <td>corporation: may be exempt, confirm W-9</td>
+              <td><span class="flag-word">Flag.</span> <code>zip_leading_zero_restored</code>, <code>email_malformed</code>, <code>corp_exempt_review</code>.</td>
+            </tr>
+            <tr>
+              <td>10 &amp; 11</td>
+              <td>Blue Heron Studio LLC / Blue Heron Studio</td>
+              <td>83-4567890 (EIN)</td>
+              <td>$599.99 / $150.00</td>
+              <td>below $600 on this row</td>
+              <td><span class="flag-word">Flag.</span> <code>possible_duplicate</code> + <code>duplicate_combined_over_600_review</code> ($749.99 combined).</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Direct fictional SAMPLE CSV download (added 2026-12-25) -->
+      <p class="sample-download"><a class="btn btn-ghost" href="/samples/SAMPLE-1099-vendor-cleanup-fictional.csv" download>Download full SAMPLE CSV (15 fictional rows, 18 columns)</a></p>
+      <p class="footnote">Open the CSV directly in Excel or Google Sheets to inspect all 18 columns (<code>source_row</code>, <code>vendor_name</code>, <code>dba</code>, <code>street</code>, <code>city</code>, <code>state</code>, <code>zip</code>, <code>email</code>, <code>tin</code>, <code>tin_kind</code>, <code>entity_type</code>, <code>ytd_paid</code>, <code>filing_hint</code>, <code>flags</code>, <code>match_key</code>, <code>possible_duplicate</code>, <code>duplicate_rows</code>, <code>notes</code>). Every vendor name, address, email, TIN, and dollar amount is fictional.</p>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="wrap">
+      <p class="kicker">Pricing</p>
+      <h2>Fixed prices, same catalog as the rest of Agent Ops Studio</h2>
+      <ul class="mark-list">
+        <li><strong>Starter, $150:</strong> one vendor list (cleaned CSV + one-page HTML report back within 48 hours). Pay / Book checks out this package on Square.</li>
+        <li><strong>Standard, $350:</strong> several client vendor lists brought into clean filing-review sheets. Email first; we confirm scope before you pay.</li>
+        <li><strong>Premium, $750:</strong> a larger or messier multi-client backlog and a closer pass. Email first.</li>
+        <li><strong>Monthly retainer, from $750/mo:</strong> ongoing vendor and spreadsheet cleanups on a schedule. Email for a quote.</li>
+      </ul>
+      <p class="footnote">The Square link only charges the $150 Starter. For Standard, Premium, a multi-client 1099 firm batch, or a retainer, email <a href="mailto:robert@agentops.studio?subject=1099%20vendor%20cleanup%20quote">robert@agentops.studio</a> first.</p>
+    </div>
+  </section>
+
+  <section class="band" id="v1099-faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2>Common questions before sending a vendor export</h2>
+      <dl class="faq-list">
+        <dt>Do you e-file 1099-NEC forms or log into QuickBooks or Xero?</dt>
+        <dd>No. Send a CSV export of the vendor list and we return a cleaned, flagged CSV and one-page HTML report for your team to review and import into your filing workflow. We never ask for accounting logins.</dd>
+        <dt>Do you verify TINs against the IRS TIN Matching database?</dt>
+        <dd>No. The cleanup runs offline and checks format and completeness: missing TINs, wrong digit counts, placeholder sequences like <code>000000000</code>, and masked values like <code>XXX-XX4412</code> are flagged for W-9 review, without inventing digits.</dd>
+        <dt>Can we mask or remove Social Security numbers before sending the file?</dt>
+        <dd>Yes. If you mask TINs or remove SSNs before sending, those rows are flagged as masked or missing for your internal W-9 check while we still clean names, DBAs, addresses, leading-zero ZIPs, duplicates, entity flags, and $600 thresholds.</dd>
+        <dt>How do you handle duplicate vendors whose split payments cross $600?</dt>
+        <dd>Rows sharing a normalized vendor name or TIN are linked with a shared <code>match_key</code> and <code>duplicate_rows</code> reference and are never merged or deleted. If two rows are each under $600 on their own but combine to $600 or more, both receive <code>duplicate_combined_over_600_review</code>.</dd>
+        <dt>Can we test it on one messy file before committing to a firm batch?</dt>
+        <dd>Yes. Email <a href="mailto:robert@agentops.studio?subject=Free%2020-row%201099%20vendor%20teardown">robert@agentops.studio</a> with up to 20 sample rows (fictional or redacted is fine) for a free teardown, or book one file on the $150 Starter.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="kicker">Contact</p>
+        <h2>Ready to clear a 1099 vendor backlog?</h2>
+        <p class="lede">Send a note with how many client vendor lists you have and roughly how many rows. We will reply with the package that fits, or start with a free 20-row teardown.</p>
+        <ul class="identity">
+          <li><strong>Agent Ops Studio</strong></li>
+        </ul>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-light" href="mailto:robert@agentops.studio?subject=1099%20vendor%20cleanup">Email robert@agentops.studio</a>
+        <p>Already paid? Use <a href="/start/">the send-your-file page</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="copyright">© 2026 Agent Ops Studio</p>
+    <p class="legal">This sample is from Agent Ops Studio. All vendors, addresses, TINs, and amounts on this page are fictional. Delivered files are for your review before filing. Not accounting, tax, or legal advice.</p>
+    <p class="legal"><a href="mailto:robert@agentops.studio">robert@agentops.studio</a></p>
+    <ul class="footer-links">
+      <li><a href="/#how">How it works</a></li>
+      <li><a href="/#pricing">Pricing</a></li>
+      <li><a href="/1099-vendor-cleanup/">1099 vendor lists</a></li>
+      <li><a href="/job-cost/">Job-cost bills</a></li>
+      <li><a href="/donor-list/">Donor lists</a></li>
+      <li><a href="/rent-roll/">Rent rolls</a></li>
+      <li><a href="/contact-list/">Contact lists</a></li>
+      <li><a href="/mixed-currency/">Mixed-currency bills</a></li>
+      <li><a href="/excel-formula-fix/">Excel formula fix</a></li>
+      <li><a href="/samples/">All samples</a></li>
+      <li><a href="/bookkeepers/">For bookkeepers</a></li>
+      <li><a href="/#faq">FAQ</a></li>
+      <li><a href="/#contact">Contact</a></li>
+    </ul>
+  </div>
+</footer>
+<!--/email_off-->
+</body>
+</html>

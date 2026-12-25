@@ -121,8 +121,17 @@
   <section id="samples">
     <div class="wrap">
       <p class="kicker">Samples</p>
-      <h2>Six samples, one line on who each is for</h2>
+      <h2>Seven samples, one line on who each is for</h2>
       <div class="service-grid">
+        <!-- Added 2026-12-25: /1099-vendor-cleanup/ (offline deterministic vendors1099 profile, 15 fictional vendors). -->
+        <article class="service-card">
+          <h3>1099-NEC vendor list cleanup</h3>
+          <p><strong>Who it's for:</strong> Bookkeeping, CAS, and fractional CFO firms cleaning client vendor exports before January 31.</p>
+          <p>15 fictional vendors: missing or bad TINs flagged without guessing, duplicate vendors linked without merging (including split rows combining over $600), leading-zero ZIPs restored, attorneys flagged even if incorporated. Deterministic offline pass.</p>
+          <p><a href="/1099-vendor-cleanup/#sample">See the 1099 vendor sample</a></p>
+          <!-- Direct fictional SAMPLE CSV download (added 2026-12-25) -->
+          <p class="fine"><a href="/samples/SAMPLE-1099-vendor-cleanup-fictional.csv" download>Download full SAMPLE CSV</a> (15 fictional rows, 18 columns)</p>
+        </article>
         <article class="service-card">
           <h3>Contractor bills sorted by job</h3>
           <p><strong>Who it's for:</strong> Contractors, trade shops, remodelers, and their bookkeepers.</p>
@@ -244,6 +253,7 @@
       <li><a href="/#how">How it works</a></li>
       <li><a href="/#pricing">Pricing</a></li>
       <li><a href="/#sample">Job-cost sample</a></li>
+      <li><a href="/1099-vendor-cleanup/">1099 vendor lists</a></li>
       <li><a href="/job-cost/">Job-cost bills</a></li>
       <li><a href="/donor-list/">Donor lists</a></li>
       <li><a href="/rent-roll/">Rent rolls</a></li>

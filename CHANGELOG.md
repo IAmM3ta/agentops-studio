@@ -4,6 +4,14 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-25
+
+### Added
+
+- `/1099-vendor-cleanup/`: dedicated landing page for LedgerWright's offline `vendors1099` profile (1099-NEC vendor master cleanup for bookkeeping, CAS, and fractional CFO firms ahead of Jan 31), featuring a fictional before/after table, 5-question FAQ with `FAQPage` JSON-LD, consistent catalog pricing (Starter $150 on Square; Standard $350, Premium $750, Retainer from $750/mo via `robert@agentops.studio`), and no overstated claims (offline format/completeness checks only; no IRS e-filing or TIN Matching API).
+- `samples/SAMPLE-1099-vendor-cleanup-fictional.csv`: full fictional 15-vendor, 18-column output CSV audited against `ledgerwright-desk/sample_output/vendors1099/cleaned.csv`, linked for direct download on `/1099-vendor-cleanup/` and on a new seventh card on `/samples/`.
+- Added `https://agentops.studio/1099-vendor-cleanup/` to `sitemap.xml` and updated `/samples/` `lastmod` to `2026-12-25`.
+
 ## 2026-12-24
 
 ### Added
