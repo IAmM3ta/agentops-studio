@@ -170,6 +170,8 @@ The A lookup should list the four addresses above. The CNAME lookup should end a
 
 ## Changelog
 
+- 2026-12-28: printable SAMPLE one-pager at `/1099-vendor-cleanup/sample-one-pager.html` (from ledgerwright-desk proposal pack) linked from the 1099 page; FAQPage JSON-LD synced to all five visible FAQ entries.
+
 This repo follows a daily-commit practice. When you change the site, add a dated entry at the top of `CHANGELOG.md` for that day, then commit. Newest entries go first. One entry can cover several commits made on the same day.
 
 Latest (2026-12-24): `/samples/` hub cards now link directly to all five downloadable fictional SAMPLE output CSVs (`job-cost`, `donor-list`, `rent-roll`, `mixed-currency`, `contact-list`) so prospects can open any profile's output in Excel or Google Sheets in one click. Keep them fictional; never put a client file in `samples/`.
