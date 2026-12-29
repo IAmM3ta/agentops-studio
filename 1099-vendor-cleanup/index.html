@@ -6,7 +6,7 @@
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>1099-NEC Vendor List Cleanup in CSV | Agent Ops Studio</title>
-<meta name="description" content="Vendor master lists cleaned before January 31 1099-NEC filing: missing or bad TINs flagged, duplicate vendors linked without merging, $600 threshold checked, leading-zero ZIPs restored. From $150.">
+<meta name="description" content="Vendor master lists cleaned before January 31 1099-NEC filing: missing or bad TINs flagged, duplicate vendors linked without merging, $2,000 threshold (2026 payments) checked, leading-zero ZIPs restored. From $150.">
 <!--
   1099-NEC vendor cleanup page (added 2026-12-25) for bookkeeping, CAS, and fractional CFO firms
   preparing client vendor exports ahead of the January 31 IRS 1099-NEC deadline.
@@ -16,10 +16,10 @@
   Claims this page relies on: deterministic offline pass (no API key or third-party LLM required
   for the cleanup script); normalizes vendor names and splits out DBA clauses; restores leading
   zeros dropped from 5-digit ZIP codes; formats 9-digit TINs as EIN or SSN only when the kind is
-  known and flags missing, malformed, or masked TINs without inventing digits; flags $600
+  known and flags missing, malformed, or masked TINs without inventing digits; flags the tax-year threshold ($2,000 for 2026 payments)
   reportability, corp-exempt review, attorney review (reportable even if incorporated), missing
   or negative/unreadable YTD, missing address, malformed email, and split duplicate rows whose
-  combined YTD crosses $600; links possible duplicates under a shared match_key without merging
+  combined YTD crosses that threshold; links possible duplicates under a shared match_key without merging
   or deleting rows; escapes formula-like cells (csv_safe).
   Do not claim: IRS e-filing, IRS TIN Matching API lookup, W-9 collection from vendors,
   QuickBooks/Xero login or sync, or tax/legal advice.
@@ -40,14 +40,14 @@
 <meta property="og:site_name" content="Agent Ops Studio">
 <meta property="og:url" content="https://agentops.studio/1099-vendor-cleanup/">
 <meta property="og:title" content="1099-NEC Vendor List Cleanup in CSV | Agent Ops Studio">
-<meta property="og:description" content="Missing or bad TINs flagged, duplicate vendors linked without merging, split rows over $600 caught, leading-zero ZIPs restored. Fictional sample, from $150.">
+<meta property="og:description" content="Missing or bad TINs flagged, duplicate vendors linked without merging, split rows over the $2,000 threshold caught, leading-zero ZIPs restored. Fictional sample, from $150.">
 <meta property="og:image" content="https://agentops.studio/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Agent Ops Studio — Spreadsheet Rescue and LedgerWright before/after samples">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="1099-NEC Vendor List Cleanup in CSV | Agent Ops Studio">
-<meta name="twitter:description" content="Vendor master lists cleaned before 1099-NEC filing: missing/bad TINs flagged, duplicates linked without merging, $600 threshold checked. From $150.">
+<meta name="twitter:description" content="Vendor master lists cleaned before 1099-NEC filing: missing/bad TINs flagged, duplicates linked without merging, $2,000 threshold (2026 payments) checked. From $150.">
 <meta name="twitter:image" content="https://agentops.studio/assets/og.png">
 <link rel="stylesheet" href="/css/styles.css">
 <script type="application/ld+json">
@@ -97,15 +97,23 @@
           "name": "Can we mask or remove Social Security numbers before sending the export?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes. If you mask TINs (for example XXX-XX-1234) or omit SSNs before sending, the script flags those rows as masked or missing for your internal W-9 check while still cleaning names, addresses, ZIP codes, duplicates, entity flags, and $600 thresholds."
+            "text": "Yes. If you mask TINs (for example XXX-XX-1234) or omit SSNs before sending, the script flags those rows as masked or missing for your internal W-9 check while still cleaning names, addresses, ZIP codes, duplicates, entity flags, and the 1099-NEC threshold."
           }
         },
         {
           "@type": "Question",
-          "name": "How do you handle duplicate vendors whose split payments cross $600?",
+          "name": "Which threshold do you use, $600 or $2,000?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Rows that share a normalized vendor name or TIN are linked with a shared match_key and duplicate_rows reference and are never merged or deleted. If two rows are each under $600 on their own but combine to $600 or more, both rows receive the duplicate_combined_over_600_review flag."
+            "text": "Payments made in 2026 (the 1099-NEC forms due January 31, 2027) are checked against the $2,000 threshold that applies to payments made after December 31, 2025. If you are catching up on 2025 or earlier, we run it at $600. The flags are a starting point for your firm's review, not tax advice."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle duplicate vendors whose split payments cross the threshold?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rows that share a normalized vendor name or TIN are linked with a shared match_key and duplicate_rows reference and are never merged or deleted. If two rows are each under the threshold ($2,000 for 2026 payments) on their own but combine to the threshold or more, both rows receive the duplicate_combined_over_threshold_review flag."
           }
         },
         {
@@ -205,8 +213,8 @@
           <h3>Flagged for a person to decide</h3>
           <ul class="mark-list">
             <li>Missing, malformed, placeholder (<code>000000000</code>), or masked TINs (<code>XXX-XX4412</code>).</li>
-            <li>Reportability at the $600 threshold, plus missing, unreadable, or negative YTD amounts.</li>
-            <li>Possible duplicate vendors linked by shared <code>match_key</code> and row numbers — never merged — including split rows under $600 that combine to $600 or more.</li>
+            <li>Reportability at the threshold for the tax year ($2,000 for payments made in 2026; $600 for 2025 and earlier), plus missing, unreadable, or negative YTD amounts.</li>
+            <li>Possible duplicate vendors linked by shared <code>match_key</code> and row numbers — never merged — including split rows under the threshold that combine to it or more.</li>
             <li>Corporations flagged for W-9 exemption review; attorneys flagged as reportable even when incorporated.</li>
           </ul>
         </div>
@@ -219,9 +227,9 @@
     <div class="wrap">
       <p class="kicker">Fictional before and after</p>
       <h2>Sample 1099-NEC vendor cleanup (15 fictional vendors)</h2>
-      <p class="lede">Below are six rows from our 15-vendor fictional sample export (<code>samples/vendors1099_export.csv</code>) after running LedgerWright's offline <code>vendors1099</code> profile. Headline summary from the run: <strong>15 vendor rows: 9 at or over $600, 2 missing TIN/W-9, 3 bad or masked TIN, 2 missing address, 2 possible duplicate groups.</strong></p>
+      <p class="lede">Below are six rows from our 15-vendor fictional sample export (<code>samples/vendors1099_export.csv</code>) after running LedgerWright's offline <code>vendors1099</code> profile. Headline summary from the run: <strong>15 vendor rows: 6 at or over $2,000, 2 missing TIN/W-9, 3 bad or masked TIN, 2 missing address, 2 possible duplicate groups.</strong></p>
 
-      <!-- Fictional sample table derived directly from sample_output/vendors1099/cleaned.csv (audited 2026-12-25) -->
+      <!-- Fictional sample table derived directly from sample_output/vendors1099/cleaned.csv (audited 2026-12-25; re-run 2026-12-29 at the $2,000 threshold for 2026 payments) -->
       <div class="table-scroll" tabindex="0" role="region" aria-label="Sample 1099-NEC vendor cleanup. Fictional. Scroll sideways for more columns.">
         <table class="sheet">
           <caption>SAMPLE rows, fictional. Not a client file.</caption>
@@ -249,8 +257,8 @@
               <td>Marta Quintero (DBA: Quintero Bookkeeping)</td>
               <td><em>blank</em></td>
               <td>$1,850.00</td>
-              <td>likely 1099-NEC</td>
-              <td><span class="flag-word">Flag.</span> <code>missing_w9_or_tin</code>, <code>email_malformed</code>, <code>reportable_1099_nec</code>.</td>
+              <td>below $2,000 on this row</td>
+              <td><span class="flag-word">Flag.</span> <code>missing_w9_or_tin</code>, <code>email_malformed</code>, <code>below_threshold</code>.</td>
             </tr>
             <tr>
               <td>6</td>
@@ -281,8 +289,8 @@
               <td>Blue Heron Studio LLC / Blue Heron Studio</td>
               <td>83-4567890 (EIN)</td>
               <td>$599.99 / $150.00</td>
-              <td>below $600 on this row</td>
-              <td><span class="flag-word">Flag.</span> <code>possible_duplicate</code> + <code>duplicate_combined_over_600_review</code> ($749.99 combined).</td>
+              <td>below $2,000 on this row</td>
+              <td><span class="flag-word">Flag.</span> <code>possible_duplicate</code>, linked by shared <code>match_key</code>, never merged ($749.99 combined, still under $2,000).</td>
             </tr>
           </tbody>
         </table>
@@ -321,9 +329,12 @@
         <dt>Do you verify TINs against the IRS TIN Matching database?</dt>
         <dd>No. The cleanup runs offline and checks format and completeness: missing TINs, wrong digit counts, placeholder sequences like <code>000000000</code>, and masked values like <code>XXX-XX4412</code> are flagged for W-9 review, without inventing digits.</dd>
         <dt>Can we mask or remove Social Security numbers before sending the file?</dt>
-        <dd>Yes. If you mask TINs or remove SSNs before sending, those rows are flagged as masked or missing for your internal W-9 check while we still clean names, DBAs, addresses, leading-zero ZIPs, duplicates, entity flags, and $600 thresholds.</dd>
-        <dt>How do you handle duplicate vendors whose split payments cross $600?</dt>
-        <dd>Rows sharing a normalized vendor name or TIN are linked with a shared <code>match_key</code> and <code>duplicate_rows</code> reference and are never merged or deleted. If two rows are each under $600 on their own but combine to $600 or more, both receive <code>duplicate_combined_over_600_review</code>.</dd>
+        <dd>Yes. If you mask TINs or remove SSNs before sending, those rows are flagged as masked or missing for your internal W-9 check while we still clean names, DBAs, addresses, leading-zero ZIPs, duplicates, entity flags, and the 1099-NEC threshold.</dd>
+        <!-- 2026-12-29: threshold FAQ (synced with FAQPage JSON-LD) -->
+        <dt>Which threshold do you use, $600 or $2,000?</dt>
+        <dd>Payments made in 2026 (the 1099-NEC forms due January 31, 2027) are checked against the $2,000 threshold that applies to payments made after December 31, 2025. If you are catching up on 2025 or earlier, we run it at $600. The flags are a starting point for your firm's review, not tax advice.</dd>
+        <dt>How do you handle duplicate vendors whose split payments cross the threshold?</dt>
+        <dd>Rows sharing a normalized vendor name or TIN are linked with a shared <code>match_key</code> and <code>duplicate_rows</code> reference and are never merged or deleted. If two rows are each under the threshold ($2,000 for 2026 payments) on their own but combine to the threshold or more, both receive <code>duplicate_combined_over_threshold_review</code>.</dd>
         <dt>Can we test it on one messy file before committing to a firm batch?</dt>
         <dd>Yes. Email <a href="mailto:robert@agentops.studio?subject=Free%2020-row%201099%20vendor%20teardown">robert@agentops.studio</a> with up to 20 sample rows (fictional or redacted is fine) for a free teardown, or book one file on the $150 Starter.</dd>
       </dl>

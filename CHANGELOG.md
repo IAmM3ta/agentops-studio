@@ -4,6 +4,18 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-29
+
+### Fixed
+
+- 1099 threshold: `/1099-vendor-cleanup/` said $600 throughout. Payments made in 2026 (forms due January 31, 2027) use the $2,000 1099-NEC threshold, so the page copy, meta/OG/Twitter descriptions, FAQ (visible and JSON-LD), sample headline (now "6 at or over $2,000"), sample table rows, the downloadable SAMPLE CSV, and the printable one-pager were all re-run from ledgerwright-desk at the tax-year threshold. `/samples/` card updated to match.
+
+### Added
+
+- New FAQ "Which threshold do you use, $600 or $2,000?" on `/1099-vendor-cleanup/` (visible and FAQPage JSON-LD).
+- Homepage `#season-1099` callout linking the 1099 page and SAMPLE CSV, the only deadline-driven offer, which had no homepage entry point. Time-boxed: remove after January 31, 2027.
+- sitemap.xml lastmod bumped for / and /1099-vendor-cleanup/.
+
 ## 2026-12-28
 
 ### Added
