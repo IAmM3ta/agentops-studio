@@ -205,6 +205,31 @@
     </div>
   </section>
 
+  <!-- 2026-12-30: give bookkeepers a direct route to the 1099-NEC vendor cleanup before Jan 31, 2027. -->
+  <section id="vendor-1099" aria-labelledby="vendor-1099-heading">
+    <div class="wrap">
+      <p class="kicker">1099-NEC forms due January 31, 2027</p>
+      <h2 id="vendor-1099-heading">Client vendor lists, checked before 1099 filing</h2>
+      <p class="lede">Send a CSV vendor export and get back a cleaned CSV with flags for missing TINs, incomplete addresses, unclear yearly payments, and possible duplicates. No rows are merged. Payments made in 2026 are checked against the $2,000 1099-NEC threshold. Your firm decides what to file; we do not prepare or file tax forms.</p>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="SAMPLE 1099 vendor before and after, fictional. Scroll sideways for more columns.">
+        <table class="sheet">
+          <caption>SAMPLE before and after. Three rows from a fictional 15-vendor list, not a client file.</caption>
+          <thead><tr><th scope="col">Vendor</th><th scope="col">Before</th><th scope="col">After</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Northline Electric Co</th><td>ZIP: 2134</td><td>ZIP: 02134, flagged as a restored leading zero</td></tr>
+            <tr><th scope="row">Rivera Painting</th><td>Yearly payments: about 700</td><td>Amount left blank and flagged for your review</td></tr>
+            <tr><th scope="row">Marta Quintero dba Quintero Bookkeeping</th><td>DBA written inside the vendor name; no TIN</td><td>Marta Quintero, with Quintero Bookkeeping in the DBA column; missing TIN flagged</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>One vendor list of up to about 200 rows is $150. For multiple client files, email <a href="mailto:robert@agentops.studio?subject=1099%20vendor%20batch%20quote">robert@agentops.studio</a> first for a quote.</p>
+      <div class="hero-actions">
+        <a class="btn" href="/1099-vendor-cleanup/#sample">See the full 1099 SAMPLE</a>
+        <a class="btn btn-ghost" href="/1099-vendor-cleanup/#prepare-export">Prepare your vendor export</a>
+      </div>
+    </div>
+  </section>
+
   <section class="band" id="workflow">
     <div class="wrap">
       <p class="kicker">How it fits your work</p>

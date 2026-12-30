@@ -170,6 +170,7 @@ The A lookup should list the four addresses above. The CNAME lookup should end a
 
 ## Changelog
 
+- 2026-12-30: 1099 vendor export checklist and blank CSV template on `/1099-vendor-cleanup/#prepare-export`; new 1099 SAMPLE section on `/bookkeepers/` linking to that service.
 - 2026-12-29: 1099 page corrected to the $2,000 threshold for 2026 payments (copy, FAQ + JSON-LD, sample table, SAMPLE CSV, one-pager); new threshold FAQ; homepage 1099-season callout (remove after Jan 31, 2027).
 - 2026-12-28: printable SAMPLE one-pager at `/1099-vendor-cleanup/sample-one-pager.html` (from ledgerwright-desk proposal pack) linked from the 1099 page; FAQPage JSON-LD synced to all five visible FAQ entries.
 

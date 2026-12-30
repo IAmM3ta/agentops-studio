@@ -4,6 +4,13 @@
 
 Agent Ops Studio offers LedgerWright templates, Spreadsheet Rescue, and custom business dashboards. Public pages are brand-only (no personal name, no parent-brand link) since 2026-12-04. Constraints: $0 spend freeze (free Vercel and Neon tiers only; no paid services, domains, or API runs without the owner's OK). Cold email goes out at 2 first touches per day, sent by the owner (drafts prepared in the private kit).
 
+## 2026-12-30
+
+### Added
+
+- `/1099-vendor-cleanup/#prepare-export`: checklist for exporting a vendor list, required and optional columns, privacy reminders, a downloadable blank CSV template (`samples/1099-vendor-export-template.csv`), and a prefilled free-teardown email link. Hero link added to the checklist.
+- `/bookkeepers/#vendor-1099`: 1099-NEC vendor cleanup section with three fictional SAMPLE before/after rows, linking to the 1099 sample and export checklist. The bookkeepers page previously had no link to this service. Sitemap lastmod updated for both pages.
+
 ## 2026-12-29
 
 ### Fixed

@@ -178,6 +178,8 @@
       <div class="hero-actions">
         <a class="btn" href="https://square.link/u/rX4tuObB" target="_blank" rel="noopener noreferrer">Pay / Book $150<span class="sr-only">, Starter, opens the Square payment page in a new tab</span></a>
         <a class="btn btn-ghost" href="#sample">See the sample</a>
+        <!-- 2026-12-30: shortcut from the hero to the export checklist. -->
+        <a class="btn btn-ghost" href="#prepare-export">What to send</a>
       </div>
       <p class="fine">One vendor list fits the $150 Starter. For multiple client files, email <a href="mailto:robert@agentops.studio?subject=1099%20vendor%20batch%20quote">robert@agentops.studio</a> first for a firm batch quote.</p>
     </div>
@@ -302,6 +304,41 @@
            (reply variant) from the same fictional 15-vendor sample; before/after, flagged rows shaded. -->
       <p class="sample-download"><a class="btn btn-ghost" href="/1099-vendor-cleanup/sample-one-pager.html">Open the printable SAMPLE one-pager (before and after on one page)</a></p>
       <p class="footnote">Open the CSV directly in Excel or Google Sheets to inspect all 18 columns (<code>source_row</code>, <code>vendor_name</code>, <code>dba</code>, <code>street</code>, <code>city</code>, <code>state</code>, <code>zip</code>, <code>email</code>, <code>tin</code>, <code>tin_kind</code>, <code>entity_type</code>, <code>ytd_paid</code>, <code>filing_hint</code>, <code>flags</code>, <code>match_key</code>, <code>possible_duplicate</code>, <code>duplicate_rows</code>, <code>notes</code>). Every vendor name, address, email, TIN, and dollar amount is fictional.</p>
+    </div>
+  </section>
+
+  <!-- 2026-12-30: pre-purchase export checklist lowers the effort of sending a file.
+       Columns match the recognized headers in ledgerwright-desk profiles/vendors1099.py:
+       vendor name and YTD paid are required; all other columns are optional. -->
+  <section id="prepare-export" aria-labelledby="prepare-export-heading">
+    <div class="wrap">
+      <p class="kicker">Before you send a file</p>
+      <h2 id="prepare-export-heading">Export your vendor list. Leave the cleanup to us.</h2>
+      <p class="lede">Your existing CSV export is usually enough. Only a vendor-name column and a yearly payments column are required. If your export doesn't have those together, use the blank template below.</p>
+      <div class="service-grid">
+        <div class="service-card">
+          <h3>One client, one tax year</h3>
+          <ul class="mark-list">
+            <li>Save the file as CSV, with one row per vendor and the column names on the first row.</li>
+            <li>Include the year-to-date amount paid to each vendor, and tell us which tax year the payments are for.</li>
+            <li>Keep different clients in separate files.</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Remove private information first</h3>
+          <ul class="mark-list">
+            <li>Remove Social Security numbers or mask TINs before emailing. Those rows are flagged for your own W-9 check.</li>
+            <li>Do not attach W-9 forms, tax returns, bank details, or passwords.</li>
+            <li>You can leave duplicates, missing addresses, and unclear amounts as they are. We flag them without merging rows or inventing values.</li>
+          </ul>
+        </div>
+      </div>
+      <!-- Blank header-only CSV (2026-12-30): no fictional or client rows remain to delete before use. -->
+      <p class="sample-download"><a class="btn btn-ghost" href="/samples/1099-vendor-export-template.csv" download>Download blank vendor CSV template</a></p>
+      <p>Want to try a few rows first? Send up to 20 fictional or redacted rows for a free teardown. Multiple client files or more than about 200 rows? Email us first for a written quote.</p>
+      <div class="hero-actions">
+        <a class="btn" href="mailto:robert@agentops.studio?subject=Free%2020-row%201099%20vendor%20teardown&amp;body=Tax%20year%20of%20the%20payments%3A%202026%0AApproximate%20number%20of%20vendors%3A%0ANumber%20of%20client%20files%3A%0A%0A(Attach%20up%20to%2020%20fictional%20or%20redacted%20rows.%20Remove%20Social%20Security%20numbers%20first.)">Request a free 1099 vendor teardown</a>
+      </div>
     </div>
   </section>
 
